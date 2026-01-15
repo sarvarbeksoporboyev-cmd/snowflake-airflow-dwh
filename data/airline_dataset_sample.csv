@@ -1,0 +1,1001 @@
+Unnamed: 0,Passenger ID,First Name,Last Name,Gender,Age,Nationality,Airport Name,Airport Country Code,Country Name,Airport Continent,Continents,Departure Date,Arrival Airport,Pilot Name,Flight Status,Ticket Type,Passenger Status
+0,ABVWIg,Edithe,Leggis,Female,62,Japan,Coldfoot Airport,US,United States,NAM,North America,6/28/2022,CXF,Edithe Leggis,On Time,Business,On Time
+1,jkXXAX,Elwood,Catt,Male,62,Nicaragua,Kugluktuk Airport,CA,Canada,NAM,North America,12/26/2022,YCO,Elwood Catt,On Time,Business,On Time
+2,CdUz2g,Darby,Felgate,Male,67,Russia,Grenoble-Isère Airport,FR,France,EU,Europe,1/18/2022,GNB,Darby Felgate,On Time,Business,On Time
+3,BRS38V,Dominica,Pyle,Female,71,China,Ottawa / Gatineau Airport,CA,Canada,NAM,North America,9/16/2022,YND,Dominica Pyle,Delayed,Business,On Time
+4,9kvTLo,Bay,Pencost,Male,21,China,Gillespie Field,US,United States,NAM,North America,2/25/2022,SEE,Bay Pencost,On Time,Business,On Time
+5,nMJKVh,Lora,Durbann,Female,55,Brazil,Coronel Horácio de Mattos Airport,BR,Brazil,SAM,South America,6/10/2022,LEC,Lora Durbann,On Time,Business,On Time
+6,8IPFPE,Rand,Bram,Male,73,Ivory Coast,Duxford Aerodrome,GB,United Kingdom,EU,Europe,10/30/2022,QFO,Rand Bram,Cancelled,Business,On Time
+7,pqixbY,Perceval,Dallosso,Male,36,Vietnam,Maestro Wilson Fonseca Airport,BR,Brazil,SAM,South America,4/7/2022,STM,Perceval Dallosso,Cancelled,Business,On Time
+8,QNAs2R,Aleda,Pigram,Female,35,Palestinian Territory,Venice Marco Polo Airport,IT,Italy,EU,Europe,8/20/2022,VCE,Aleda Pigram,On Time,Business,On Time
+9,3jmudz,Burlie,Schustl,Male,13,Thailand,Vermilion Airport,CA,Canada,NAM,North America,4/6/2022,YVG,Burlie Schustl,On Time,Business,On Time
+10,2P41gZ,Porty,Jori,Male,39,Tunisia,Nuevo Casas Grandes Airport,MX,Mexico,NAM,North America,5/27/2022,NCG,Porty Jori,Cancelled,Business,On Time
+11,sBf524,Briant,De La Haye,Male,71,Russia,Ruben Cantu Airport,PA,Panama,NAM,North America,2/6/2022,SYP,Briant De La Haye,Delayed,Business,On Time
+12,PlwJZT,Kalie,Scoble,Female,47,Sweden,Loralai Airport,PK,Pakistan,AS,Asia,3/19/2022,LRG,Kalie Scoble,Delayed,Business,On Time
+13,iU75x3,Catriona,Beaument,Female,77,Russia,Cudal Airport,AU,Australia,OC,Oceania,3/24/2022,CUG,Catriona Beaument,Delayed,Business,On Time
+14,GUta6R,Amberly,Handling,Female,32,China,Farmington Regional Airport,US,United States,NAM,North America,3/7/2022,FAM,Amberly Handling,Delayed,Business,On Time
+15,8qA80a,Dyna,De'Vere - Hunt,Female,22,China,Oudtshoorn Airport,ZA,South Africa,AF,Africa,7/18/2022,OUH,Dyna De'Vere - Hunt,Cancelled,Business,On Time
+16,2haCDu,Janella,Hardaker,Female,28,Colombia,Zaraza Airport,VE,"Venezuela, Bolivarian Republic of",SAM,South America,9/23/2022,ZRZ,Janella Hardaker,On Time,Business,On Time
+17,WiVl8o,Alvin,Wenzel,Male,12,Greece,Enshi Airport,CN,China,AS,Asia,3/29/2022,ENH,Alvin Wenzel,Delayed,Business,On Time
+18,e0H5LI,Jerrine,Peeters,Female,87,Philippines,Thompson Airport,CA,Canada,NAM,North America,11/3/2022,YTH,Jerrine Peeters,Cancelled,Business,On Time
+19,nL8kyD,Warner,Driutti,Male,62,China,Guilin Liangjiang International Airport,CN,China,AS,Asia,9/5/2022,KWL,Warner Driutti,Cancelled,Business,On Time
+20,9iT79e,Paige,Hayhow,Male,24,Sweden,Crested Butte Airpark,US,United States,NAM,North America,2/19/2022,CSE,Paige Hayhow,Delayed,Business,On Time
+21,kEARqP,Dorisa,Skill,Female,19,Ukraine,St Augustin Airport,CA,Canada,NAM,North America,11/5/2022,YIF,Dorisa Skill,Cancelled,Business,On Time
+22,dx3NWh,Bobbye,Patmore,Female,45,China,Port Bergé Airport,MG,Madagascar,AF,Africa,8/24/2022,WPB,Bobbye Patmore,On Time,Business,On Time
+23,Dpafly,Jayme,Dairton,Female,29,Indonesia,Hato Corozal Airport,CO,Colombia,SAM,South America,8/6/2022,HTZ,Jayme Dairton,Delayed,Business,On Time
+24,WV3aXu,Sayre,Stroyan,Male,87,Indonesia,Elkhart Municipal Airport,US,United States,NAM,North America,3/20/2022,EKI,Sayre Stroyan,Cancelled,Business,On Time
+25,f27tyG,Joellyn,Stutter,Female,8,Croatia,Timbedra Airport,MR,Mauritania,AF,Africa,2/19/2022,TMD,Joellyn Stutter,On Time,Business,On Time
+26,g2jtbv,Julietta,Delahunt,Female,14,Democratic Republic of the Congo,Bagan Airport,MM,Myanmar,AS,Asia,10/3/2022,NYU,Julietta Delahunt,Delayed,Business,On Time
+27,KQmI30,Halie,Jewar,Female,53,France,Wiley Post Will Rogers Memorial Airport,US,United States,NAM,North America,12/5/2022,BRW,Halie Jewar,Delayed,Business,On Time
+28,uoKrdd,Jessamyn,Buddles,Female,6,Peru,Gamboma Airport,CG,Congo,AF,Africa,4/9/2022,GMM,Jessamyn Buddles,Delayed,Business,On Time
+29,BhLqLM,Clevie,Clubbe,Male,35,China,Kasaba Bay Airport,ZM,Zambia,AF,Africa,4/14/2022,ZKB,Clevie Clubbe,Delayed,Business,On Time
+30,jy543k,Magdalen,Claiden,Female,14,China,Faleolo International Airport,WS,Samoa,OC,Oceania,7/22/2022,APW,Magdalen Claiden,Delayed,Business,On Time
+31,ow3B76,Celina,Boothebie,Female,58,Latvia,Gorge Harbour Seaplane Base,CA,Canada,NAM,North America,8/5/2022,YGE,Celina Boothebie,Cancelled,Business,On Time
+32,sP3mCk,Murvyn,Duff,Male,19,Germany,Nesson Airport,NC,New Caledonia,OC,Oceania,3/25/2022,HLU,Murvyn Duff,Cancelled,Business,On Time
+33,yewgFO,Lyndsie,Dyball,Female,22,Czech Republic,Malabo Airport,GQ,Equatorial Guinea,AF,Africa,9/23/2022,SSG,Lyndsie Dyball,Delayed,Business,On Time
+34,m3EzMU,Ashlie,Rotham,Female,44,Ireland,Zahn's Airport,US,United States,NAM,North America,11/23/2022,AYZ,Ashlie Rotham,Delayed,Business,On Time
+35,L0fKMv,Gardiner,Ferbrache,Male,9,Sweden,Gora Airstrip,PG,Papua New Guinea,OC,Oceania,6/25/2022,GOC,Gardiner Ferbrache,On Time,Business,On Time
+36,CCMELG,Rudolph,Housbie,Male,74,Iran,Campbell River Airport,CA,Canada,NAM,North America,7/22/2022,YBL,Rudolph Housbie,Delayed,Business,On Time
+37,xzTlBZ,Dun,Craythorn,Male,32,China,Moki Airport,PG,Papua New Guinea,OC,Oceania,12/21/2022,MJJ,Dun Craythorn,Cancelled,Business,On Time
+38,HKk0Wz,Dasha,Eppson,Female,37,Indonesia,Bairnsdale Airport,AU,Australia,OC,Oceania,1/11/2022,BSJ,Dasha Eppson,On Time,Business,On Time
+39,HyzgMb,Bibby,Evershed,Female,73,Indonesia,Colonel Hill Airport,BS,Bahamas,NAM,North America,12/11/2022,CRI,Bibby Evershed,Delayed,Business,On Time
+40,m0Y9PX,Ransom,Chippindale,Male,54,Peru,Minlaton Airport,AU,Australia,OC,Oceania,12/15/2022,XML,Ransom Chippindale,On Time,Business,On Time
+41,Dp1Yk1,Zelig,Brinded,Male,61,Brazil,Cincinnati Northern Kentucky International Airport,US,United States,NAM,North America,6/16/2022,CVG,Zelig Brinded,On Time,Business,On Time
+42,qBeyHc,Rosalyn,Vondrys,Female,56,China,Rar Gwamar Airport,ID,Indonesia,AS,Asia,7/8/2022,DOB,Rosalyn Vondrys,Delayed,Business,On Time
+43,nUcxxq,Lamond,Ahmed,Male,21,Croatia,Sawyer International Airport,US,United States,NAM,North America,5/17/2022,MQT,Lamond Ahmed,Cancelled,Business,On Time
+44,E3lxE1,Anders,Treadger,Male,62,Madagascar,Mirny Airport,RU,Russian Federation,AS,Asia,2/21/2022,MJZ,Anders Treadger,On Time,Business,On Time
+45,gieC4F,Haroun,holmes,Male,54,United States,Susanville Municipal Airport,US,United States,NAM,North America,3/21/2022,SVE,Haroun holmes,On Time,Business,On Time
+46,N9wtod,Kristan,Metzing,Female,37,Peru,Wichita Eisenhower National Airport,US,United States,NAM,North America,11/8/2022,ICT,Kristan Metzing,Delayed,Business,On Time
+47,2GBRsN,Willie,Netherwood,Male,85,Russia,Kavieng Airport,PG,Papua New Guinea,OC,Oceania,6/22/2022,KVG,Willie Netherwood,On Time,Business,On Time
+48,FaU9VX,Aldon,Ridsdell,Male,24,Ghana,Arapiraca Airport,BR,Brazil,SAM,South America,4/26/2022,APQ,Aldon Ridsdell,Delayed,Business,On Time
+49,kqtQSY,Chrotoem,Abels,Male,62,Russia,Port Lincoln Airport,AU,Australia,OC,Oceania,3/6/2022,PLO,Chrotoem Abels,On Time,Business,On Time
+50,IsAutB,Andy,Kettleson,Male,50,China,Roboré Airport,BO,"Bolivia, Plurinational State of",SAM,South America,5/13/2022,RBO,Andy Kettleson,Cancelled,Business,On Time
+51,38dxcj,Dredi,Curd,Female,45,Russia,Gaspé (Michel-Pouliot) Airport,CA,Canada,NAM,North America,5/15/2022,YGP,Dredi Curd,Cancelled,Business,On Time
+52,fXol41,Tessy,Athelstan,Female,83,Sweden,Kenmore Air Harbor Seaplane Base,US,United States,NAM,North America,12/8/2022,LKE,Tessy Athelstan,On Time,Business,On Time
+53,09lGmv,Tamas,Vigneron,Male,58,Mali,Diamantina Lakes Airport,AU,Australia,OC,Oceania,11/23/2022,DYM,Tamas Vigneron,Delayed,Business,On Time
+54,ZEtA0W,Gnni,Chaperling,Female,17,Brazil,Quzhou Airport,CN,China,AS,Asia,9/22/2022,JUZ,Gnni Chaperling,On Time,Business,On Time
+55,teCvT2,Margaux,Lattin,Female,76,Guatemala,McGhee Tyson Airport,US,United States,NAM,North America,2/7/2022,TYS,Margaux Lattin,Delayed,Business,On Time
+56,2Fdmm7,Anabella,Tutchings,Female,51,China,Mulika Lodge Airport,KE,Kenya,AF,Africa,7/27/2022,JJM,Anabella Tutchings,Cancelled,Business,On Time
+57,z50jvE,Joeann,Gotcliff,Female,77,Kyrgyzstan,Badu Island Airport,AU,Australia,OC,Oceania,11/24/2022,BDD,Joeann Gotcliff,Delayed,Business,On Time
+58,NvdMpW,Peri,Battram,Female,16,Peru,Putao Airport,MM,Myanmar,AS,Asia,12/18/2022,PBU,Peri Battram,Cancelled,Business,On Time
+59,Zf643n,Eugenius,Headon,Male,77,Ukraine,Ouahigouya Airport,BF,Burkina Faso,AF,Africa,4/29/2022,OUG,Eugenius Headon,On Time,Business,On Time
+60,sF1bgv,Erwin,Baise,Male,12,Haiti,Tahsis Seaplane Base,CA,Canada,NAM,North America,1/31/2022,ZTS,Erwin Baise,Cancelled,Business,On Time
+61,0auTO9,Leta,Tartt,Female,62,Afghanistan,Albert Lea Municipal Airport,US,United States,NAM,North America,7/5/2022,AEL,Leta Tartt,On Time,Business,On Time
+62,2MwBUd,Lilli,Sarath,Female,87,Sweden,White Mountain Airport,US,United States,NAM,North America,7/20/2022,WMO,Lilli Sarath,Delayed,Business,On Time
+63,F6FIhA,Franz,Roset,Male,23,Greece,Southwest Florida International Airport,US,United States,NAM,North America,3/24/2022,RSW,Franz Roset,Cancelled,Business,On Time
+64,fFCRXo,Natalya,Offner,Female,23,Czech Republic,South Galway Airport,AU,Australia,OC,Oceania,11/10/2022,ZGL,Natalya Offner,Cancelled,Business,On Time
+65,MR979m,Genevra,Shipperbottom,Female,41,Ethiopia,Doini Airport,PG,Papua New Guinea,OC,Oceania,7/6/2022,DOI,Genevra Shipperbottom,On Time,Business,On Time
+66,HOUKta,Francine,Adolfsen,Female,54,Indonesia,Nanjing Lukou Airport,CN,China,AS,Asia,10/11/2022,NKG,Francine Adolfsen,Cancelled,Business,On Time
+67,ycRswR,Cairistiona,Tummond,Female,52,Tanzania,Mundo Maya International Airport,GT,Guatemala,NAM,North America,5/25/2022,FRS,Cairistiona Tummond,Cancelled,Business,On Time
+68,swq47m,Kelci,Colliver,Female,39,China,Matsu Nangan Airport,TW,"Taiwan, Province of China",AS,Asia,10/27/2022,LZN,Kelci Colliver,On Time,Business,On Time
+69,rUPU18,Denys,Endricci,Male,33,Nigeria,Biju Patnaik Airport,IN,India,AS,Asia,7/22/2022,BBI,Denys Endricci,Delayed,Business,On Time
+70,k2G45D,Findley,Godleman,Male,89,Indonesia,Tamchakett Airport,MR,Mauritania,AF,Africa,10/25/2022,THT,Findley Godleman,Delayed,Business,On Time
+71,udSiKS,Fidelio,Guerry,Male,3,China,Yuruf Airport,ID,Indonesia,AS,Asia,5/2/2022,RUF,Fidelio Guerry,Delayed,Business,On Time
+72,zaa5OO,Krishnah,Dabels,Male,54,Russia,Monte Carmelo Airport,BR,Brazil,SAM,South America,9/14/2022,0,Krishnah Dabels,On Time,Business,On Time
+73,ZE7IB5,Diannne,Samter,Female,73,Cameroon,Vadsø Airport,NO,Norway,EU,Europe,11/25/2022,VDS,Diannne Samter,Cancelled,Business,On Time
+74,llbqHF,Inge,Hewins,Female,30,Morocco,Fakfak Airport,ID,Indonesia,AS,Asia,4/9/2022,FKQ,Inge Hewins,Cancelled,Business,On Time
+75,MQFk2E,Dermot,Stainburn,Male,54,Armenia,Islita Airport,CR,Costa Rica,NAM,North America,7/15/2022,PBP,Dermot Stainburn,Cancelled,Business,On Time
+76,3CAHBo,Ajay,Durward,Female,26,Russia,João Paulo II Airport,PT,Portugal,EU,Europe,8/26/2022,PDL,Ajay Durward,On Time,Business,On Time
+77,KTegxQ,Constancy,Darke,Female,51,China,Batticaloa Airport,LK,Sri Lanka,AS,Asia,2/12/2022,BTC,Constancy Darke,Cancelled,Business,On Time
+78,hXhRFH,Cy,Servante,Male,78,China,Omar N Bradley Airport,US,United States,NAM,North America,5/19/2022,MBY,Cy Servante,Cancelled,Business,On Time
+79,RXha8e,Lennard,Giorgi,Male,43,Peru,Lihue Airport,US,United States,NAM,North America,1/31/2022,LIH,Lennard Giorgi,On Time,Business,On Time
+80,phfnHI,Cordie,Rosenberger,Female,3,Brazil,Spirit of St Louis Airport,US,United States,NAM,North America,7/17/2022,SUS,Cordie Rosenberger,On Time,Business,On Time
+81,cYDvaj,Noelyn,Penquet,Female,80,Brazil,Tahsis Seaplane Base,CA,Canada,NAM,North America,11/16/2022,ZTS,Noelyn Penquet,On Time,Business,On Time
+82,Utv847,Frank,Greenhough,Male,52,Philippines,Mururoa Atoll Airport,PF,French Polynesia,OC,Oceania,2/6/2022,UOA,Frank Greenhough,On Time,Business,On Time
+83,VxH2IW,Tan,Connold,Male,73,Sweden,Denver International Airport,US,United States,NAM,North America,5/7/2022,DEN,Tan Connold,On Time,Business,On Time
+84,odEULc,Star,Casford,Female,49,Greece,Arly Airport,BF,Burkina Faso,AF,Africa,10/29/2022,ARL,Star Casford,Cancelled,Business,On Time
+85,5fH1h6,Travers,Selwyne,Male,85,Colombia,Springfield Branson National Airport,US,United States,NAM,North America,8/9/2022,SGF,Travers Selwyne,Cancelled,Business,On Time
+86,bf9LOz,Randie,Jankin,Male,68,Mexico,Paradise Island Airport,MZ,Mozambique,AF,Africa,10/29/2022,NTC,Randie Jankin,On Time,Business,On Time
+87,OI5AwZ,Henryetta,Noice,Female,36,Chile,Merritt Airport,CA,Canada,NAM,North America,11/3/2022,YMB,Henryetta Noice,Delayed,Business,On Time
+88,lh0OoV,Fons,Schrieves,Male,14,Albania,Naval Outlying Field Imperial Beach (Ream Field),US,United States,NAM,North America,9/26/2022,NRS,Fons Schrieves,On Time,Business,On Time
+89,7K0lgK,Lissa,Thynn,Female,74,Luxembourg,In Guezzam Airport,DZ,Algeria,AF,Africa,1/20/2022,INF,Lissa Thynn,Delayed,Business,On Time
+90,8P7qZJ,Mattias,Darrell,Male,78,Honduras,Aldan Airport,RU,Russian Federation,AS,Asia,8/7/2022,ADH,Mattias Darrell,Cancelled,Business,On Time
+91,yK4MWF,Cirilo,Camoletto,Male,19,China,Bhojpur Airport,NP,Nepal,AS,Asia,12/10/2022,BHP,Cirilo Camoletto,Delayed,Business,On Time
+92,1cYnY2,Aeriela,Clarke,Female,70,Portugal,Gorna Oryahovitsa Airport,BG,Bulgaria,EU,Europe,9/25/2022,GOZ,Aeriela Clarke,On Time,Business,On Time
+93,LkZ2bb,Marjory,Franz,Female,46,Nigeria,Hattiesburg Laurel Regional Airport,US,United States,NAM,North America,7/27/2022,PIB,Marjory Franz,Cancelled,Business,On Time
+94,EhG0RS,Rodolph,Grewcock,Male,23,Kazakhstan,Nalchik Airport,RU,Russian Federation,EU,Europe,11/26/2022,NAL,Rodolph Grewcock,Delayed,Business,On Time
+95,p2BWbE,Justinn,Ishchenko,Female,54,Pakistan,Venice Municipal Airport,US,United States,NAM,North America,4/1/2022,VNC,Justinn Ishchenko,On Time,Business,On Time
+96,GkqKuy,Winne,Cowland,Female,73,France,Tanda Tula Airport,ZA,South Africa,AF,Africa,6/17/2022,TDT,Winne Cowland,Cancelled,Business,On Time
+97,nhuv0J,Gabriella,Patry,Female,65,China,Lar Airport,IR,"Iran, Islamic Republic of",AS,Asia,7/31/2022,LRR,Gabriella Patry,Delayed,Business,On Time
+98,AZ1nqj,Tann,McCroary,Male,2,Poland,Stewart International Airport,US,United States,NAM,North America,7/6/2022,SWF,Tann McCroary,Cancelled,Business,On Time
+99,vXv4QT,Ebony,Knappitt,Female,7,Russia,Genoa Cristoforo Colombo Airport,IT,Italy,EU,Europe,12/18/2022,GOA,Ebony Knappitt,On Time,Business,On Time
+100,wophuL,Piggy,Hugle,Male,39,Philippines,Buka Airport,PG,Papua New Guinea,OC,Oceania,10/29/2022,BUA,Piggy Hugle,Delayed,Business,On Time
+101,VBu4gW,Lisle,Floyd,Male,25,China,Copán Ruinas Airport,HN,Honduras,NAM,North America,7/14/2022,RUY,Lisle Floyd,On Time,Business,On Time
+102,jtdRqK,Leroi,Raeburn,Male,88,Brazil,Waycross Ware County Airport,US,United States,NAM,North America,9/17/2022,AYS,Leroi Raeburn,Cancelled,Business,On Time
+103,iM1RBR,Nicole,Gages,Female,54,South Africa,En Nahud Airport,SD,Sudan,AF,Africa,5/18/2022,NUD,Nicole Gages,Cancelled,Business,On Time
+104,CdWmHb,Mariele,Lucius,Female,33,Ukraine,Memorial Field,US,United States,NAM,North America,11/28/2022,HOT,Mariele Lucius,Cancelled,Business,On Time
+105,UOfHC1,Sherwood,Woolaston,Male,80,Portugal,Tarama Airport,JP,Japan,AS,Asia,4/13/2022,TRA,Sherwood Woolaston,On Time,Business,On Time
+106,56InnO,Ag,Gumby,Female,76,China,Akita Airport,JP,Japan,AS,Asia,6/3/2022,AXT,Ag Gumby,Delayed,Business,On Time
+107,nKTeJu,Basil,Canon,Male,18,Portugal,Hatzfeldhaven Airport,PG,Papua New Guinea,OC,Oceania,5/25/2022,HAZ,Basil Canon,Cancelled,Business,On Time
+108,jRfZM5,Care,Kearton,Male,4,Kenya,Tapini Airport,PG,Papua New Guinea,OC,Oceania,7/30/2022,TPI,Care Kearton,Cancelled,Business,On Time
+109,dkNtb8,Violetta,Francois,Female,85,Indonesia,Casa De Campo International Airport,DO,Dominican Republic,NAM,North America,4/4/2022,LRM,Violetta Francois,Delayed,Business,On Time
+110,bk2hAK,Adlai,Tilmouth,Male,49,Serbia,Owatonna Degner Regional Airport,US,United States,NAM,North America,1/4/2022,OWA,Adlai Tilmouth,On Time,Business,On Time
+111,sZQluf,Gwenore,Smaridge,Female,7,Russia,Handan Airport,CN,China,AS,Asia,3/8/2022,HDG,Gwenore Smaridge,Delayed,Business,On Time
+112,OHPtDJ,Kurt,Marling,Male,65,Indonesia,Mal Airport,PG,Papua New Guinea,OC,Oceania,10/26/2022,MMV,Kurt Marling,Delayed,Business,On Time
+113,PRT2e0,Artemus,Brewitt,Male,27,China,Fáskrúðsfjörður Airport,IS,Iceland,EU,Europe,1/13/2022,FAS,Artemus Brewitt,On Time,Business,On Time
+114,Avxiy6,Sergio,Edmonson,Male,10,Sweden,Omora Airport,PG,Papua New Guinea,OC,Oceania,8/1/2022,OSE,Sergio Edmonson,On Time,Business,On Time
+115,tAltei,Maia,Kidwell,Female,45,Philippines,Fort Mcpherson Airport,CA,Canada,NAM,North America,12/4/2022,ZFM,Maia Kidwell,Delayed,Business,On Time
+116,FExnPN,Reinaldo,Caines,Male,76,Indonesia,Newcastle Airport,GB,United Kingdom,EU,Europe,3/17/2022,NCL,Reinaldo Caines,On Time,Business,On Time
+117,94BCfr,Lincoln,Casburn,Male,6,Vietnam,Guanghan Airport,CN,China,AS,Asia,2/24/2022,GHN,Lincoln Casburn,Cancelled,Business,On Time
+118,nHu1FR,Kelsy,Danhel,Female,21,Indonesia,Pureni Airport,PG,Papua New Guinea,OC,Oceania,8/15/2022,PUI,Kelsy Danhel,Delayed,Business,On Time
+119,Reruzb,Des,Sutehall,Male,65,Indonesia,Long Island Airport,PG,Papua New Guinea,OC,Oceania,10/23/2022,LSJ,Des Sutehall,Cancelled,Business,On Time
+120,LxyKQp,Darnall,Comfort,Male,72,Russia,Xinzhou Wutaishan Airport,CN,China,AS,Asia,4/27/2022,WUT,Darnall Comfort,Cancelled,Business,On Time
+121,iFQFjC,Bernardo,Bigland,Male,79,Philippines,Bandar Lengeh Airport,IR,"Iran, Islamic Republic of",AS,Asia,12/5/2022,BDH,Bernardo Bigland,Cancelled,Business,On Time
+122,SyeYeN,Cymbre,Steeden,Female,55,Russia,Canarana Airport,BR,Brazil,SAM,South America,9/26/2022,CQA,Cymbre Steeden,Cancelled,Business,On Time
+123,60NAQu,Leandra,Demer,Female,6,Colombia,Cà Mau Airport,VN,Viet Nam,AS,Asia,1/13/2022,CAH,Leandra Demer,Cancelled,Business,On Time
+124,YeE54F,Shermy,Gatchell,Male,66,Colombia,Tezu Airport,IN,India,AS,Asia,5/23/2022,TEI,Shermy Gatchell,Delayed,Business,On Time
+125,87HYfh,Bryn,Pratley,Female,56,Maldives,Krasnoselkup Airport,RU,Russian Federation,EU,Europe,8/19/2022,KKQ,Bryn Pratley,On Time,Business,On Time
+126,D2t44Q,Eran,Summerill,Female,62,Afghanistan,Monte Dourado Airport,BR,Brazil,SAM,South America,12/28/2022,MEU,Eran Summerill,On Time,Business,On Time
+127,d8vBfU,Arlena,Ridwood,Female,65,Ireland,Awaba Airport,PG,Papua New Guinea,OC,Oceania,10/28/2022,AWB,Arlena Ridwood,Delayed,Business,On Time
+128,2X9Cw7,Rozelle,Neubigin,Female,74,China,Al Thaurah Airport,SY,Syrian Arab Republic,AS,Asia,11/15/2022,SOR,Rozelle Neubigin,Delayed,Business,On Time
+129,tv0aXR,Jacenta,Linner,Female,38,Argentina,Sibiu International Airport,RO,Romania,EU,Europe,12/24/2022,SBZ,Jacenta Linner,Cancelled,Business,On Time
+130,oWtYRe,Mariann,Wilshin,Female,80,China,Panguitch Municipal Airport,US,United States,NAM,North America,10/19/2022,PNU,Mariann Wilshin,Delayed,Business,On Time
+131,C6kNwj,Jedidiah,Malins,Male,66,Indonesia,Cue Airport,AU,Australia,OC,Oceania,10/16/2022,CUY,Jedidiah Malins,Cancelled,Business,On Time
+132,jGK7IW,Rory,Wank,Female,84,Japan,Ilam Airport,IR,"Iran, Islamic Republic of",AS,Asia,10/21/2022,IIL,Rory Wank,Cancelled,Business,On Time
+133,7j5g5M,Modesty,Zink,Female,11,Ukraine,Soledade Airport,BR,Brazil,SAM,South America,10/3/2022,0,Modesty Zink,Cancelled,Business,On Time
+134,K4mE4H,Newton,Berni,Male,52,Argentina,Helenvale Airport,AU,Australia,OC,Oceania,5/2/2022,HLV,Newton Berni,Delayed,Business,On Time
+135,fe9vIa,Sybila,Troker,Female,8,Indonesia,Dalhart Municipal Airport,US,United States,NAM,North America,4/8/2022,DHT,Sybila Troker,On Time,Business,On Time
+136,Txixyg,Jewel,Betteney,Female,66,China,Yam Island Airport,AU,Australia,OC,Oceania,12/27/2022,XMY,Jewel Betteney,On Time,Business,On Time
+137,i8N6c7,Hobie,Skace,Male,70,China,St George Airport,AU,Australia,OC,Oceania,7/12/2022,SGO,Hobie Skace,Delayed,Business,On Time
+138,zmLs0I,Loree,Fishpond,Female,37,Ukraine,Dallas Love Field,US,United States,NAM,North America,5/31/2022,DAL,Loree Fishpond,On Time,Business,On Time
+139,HJjcbN,Gauthier,Elsip,Male,33,Uruguay,Gerrard Smith International Airport,KY,Cayman Islands,NAM,North America,6/11/2022,CYB,Gauthier Elsip,Cancelled,Business,On Time
+140,Dbnam6,Gisella,Watters,Female,35,Philippines,RAF Wildenrath,DE,Germany,EU,Europe,2/17/2022,WID,Gisella Watters,Cancelled,Business,On Time
+141,qScvIX,Flora,Delgardillo,Female,51,Philippines,General Lucio Blanco International Airport,MX,Mexico,NAM,North America,10/19/2022,REX,Flora Delgardillo,On Time,Business,On Time
+142,XGQOHz,Dorthea,Wealleans,Female,6,China,Wantoat Airport,PG,Papua New Guinea,OC,Oceania,11/30/2022,WTT,Dorthea Wealleans,On Time,Business,On Time
+143,X2Ltf0,Arlyn,Boole,Female,45,Philippines,Sofia Airport,BG,Bulgaria,EU,Europe,1/20/2022,SOF,Arlyn Boole,On Time,Business,On Time
+144,zXX2BI,Jameson,Sayce,Male,53,Brazil,Antônio Guerreiro Airport,BR,Brazil,SAM,South America,9/16/2022,GMS,Jameson Sayce,On Time,Business,On Time
+145,YLxT9W,Collin,Ciepluch,Male,54,China,Central Maine Airport of Norridgewock,US,United States,NAM,North America,4/13/2022,OWK,Collin Ciepluch,Delayed,Business,On Time
+146,pPkCA0,Francoise,Mustill,Female,76,Netherlands,Lawson Army Air Field (Fort Benning),US,United States,NAM,North America,7/21/2022,LSF,Francoise Mustill,Delayed,Business,On Time
+147,ccOroQ,Peterus,Lettson,Male,70,Botswana,Ust-Maya Airport,RU,Russian Federation,EU,Europe,11/10/2022,UMS,Peterus Lettson,Delayed,Business,On Time
+148,z2zl1t,Yuri,Crossfield,Male,38,Peru,Dalby Airport,AU,Australia,OC,Oceania,5/15/2022,DBY,Yuri Crossfield,On Time,Business,On Time
+149,D6SsuG,Kirbee,Wrenn,Female,45,Armenia,Lučenec Airport,SK,Slovakia,EU,Europe,7/27/2022,LUE,Kirbee Wrenn,On Time,Business,On Time
+150,ZzqP1s,Rici,Rein,Female,85,Russia,Meghauli Airport,NP,Nepal,AS,Asia,2/26/2022,MEY,Rici Rein,Delayed,Business,On Time
+151,V30YQC,Anestassia,Vauls,Female,20,Albania,Nikolai Airport,US,United States,NAM,North America,8/11/2022,NIB,Anestassia Vauls,On Time,Business,On Time
+152,zLM6wt,Virgil,Markussen,Male,79,Philippines,Bemidji Regional Airport,US,United States,NAM,North America,6/19/2022,BJI,Virgil Markussen,Cancelled,Business,On Time
+153,A6Rssr,Marlin,Yegorev,Male,25,Egypt,Muhammad Salahuddin Airport,ID,Indonesia,AS,Asia,8/28/2022,BMU,Marlin Yegorev,Cancelled,Business,On Time
+154,UFOM9h,Clemmie,Harbertson,Male,76,Ukraine,"Magdeburg ""City"" Airport",DE,Germany,EU,Europe,12/6/2022,ZMG,Clemmie Harbertson,Cancelled,Business,On Time
+155,YfqTxa,Happy,Jaskowicz,Female,82,Mexico,Tsletsi Airport,DZ,Algeria,AF,Africa,11/1/2022,QDJ,Happy Jaskowicz,Cancelled,Business,On Time
+156,RDnvan,Quentin,Plaschke,Male,37,Syria,Groote Eylandt Airport,AU,Australia,OC,Oceania,3/30/2022,GTE,Quentin Plaschke,On Time,Business,On Time
+157,NzdL85,Paulie,Dunnet,Male,37,Serbia,Lemhi County Airport,US,United States,NAM,North America,1/23/2022,SMN,Paulie Dunnet,Delayed,Business,On Time
+158,ivypYb,Wilma,Burdytt,Female,72,Poland,Green River Airport,PG,Papua New Guinea,OC,Oceania,7/11/2022,GVI,Wilma Burdytt,On Time,Business,On Time
+159,6mWhFX,Cobbie,Imorts,Male,18,Croatia,Kenai Municipal Airport,US,United States,NAM,North America,7/3/2022,ENA,Cobbie Imorts,Delayed,Business,On Time
+160,mrnMHX,Murry,Entreis,Male,86,Russia,Margaret River (Station) Airport,AU,Australia,OC,Oceania,12/15/2022,MGV,Murry Entreis,On Time,Business,On Time
+161,bVouYw,George,Wildber,Female,32,Brazil,Abraham Lincoln Capital Airport,US,United States,NAM,North America,4/25/2022,SPI,George Wildber,Delayed,Business,On Time
+162,IuO9ec,Bethany,Corona,Female,62,Tanzania,Shahid Sadooghi Airport,IR,"Iran, Islamic Republic of",AS,Asia,8/16/2022,AZD,Bethany Corona,Cancelled,Business,On Time
+163,wHOHxY,Carolann,Yves,Female,89,Poland,Arathusa Safari Lodge Airport,ZA,South Africa,AF,Africa,10/7/2022,ASS,Carolann Yves,Cancelled,Business,On Time
+164,iBVqbk,Benson,Hook,Male,29,Indonesia,Bewani Airport,PG,Papua New Guinea,OC,Oceania,11/29/2022,BWP,Benson Hook,On Time,Business,On Time
+165,tL5hxa,Dunstan,Fyrth,Male,42,China,Jwaneng Airport,BW,Botswana,AF,Africa,3/28/2022,JWA,Dunstan Fyrth,On Time,Business,On Time
+166,8I5hd4,Rutger,Georgeon,Male,54,Myanmar,Turaif Domestic Airport,SA,Saudi Arabia,AS,Asia,2/8/2022,TUI,Rutger Georgeon,Cancelled,Business,On Time
+167,N3KhpW,Gearalt,Bynold,Male,1,China,Nueva Loja Airport,EC,Ecuador,SAM,South America,12/17/2022,LGQ,Gearalt Bynold,Delayed,Business,On Time
+168,pN0any,Ferrel,Elphey,Male,7,Slovenia,Southern Seaplane Airport,US,United States,NAM,North America,3/26/2022,BCS,Ferrel Elphey,Cancelled,Business,On Time
+169,sGOSsK,Magda,Nealand,Female,66,United States,Wanuma Airport,PG,Papua New Guinea,OC,Oceania,9/1/2022,WNU,Magda Nealand,Cancelled,Business,On Time
+170,to75jW,Pamella,Eaden,Female,90,Indonesia,Amchitka Army Airfield,US,United States,NAM,North America,6/7/2022,AHT,Pamella Eaden,Cancelled,Business,On Time
+171,5mZhuA,Nathanil,Monan,Male,69,Brazil,Araraquara Airport,BR,Brazil,SAM,South America,3/8/2022,AQA,Nathanil Monan,On Time,Business,On Time
+172,HSAKU8,Skelly,Gopsell,Male,9,Czech Republic,Phoenix-Mesa-Gateway Airport,US,United States,NAM,North America,6/10/2022,AZA,Skelly Gopsell,On Time,Business,On Time
+173,iu8RvF,Arel,Tyson,Male,37,Spain,Orocue Airport,CO,Colombia,SAM,South America,8/12/2022,ORC,Arel Tyson,Cancelled,Business,On Time
+174,lOBd0V,Ericha,Dressel,Female,29,Sweden,Gorakhpur Airport,IN,India,AS,Asia,1/30/2022,GOP,Ericha Dressel,Cancelled,Business,On Time
+175,qVo12R,Yasmin,Findlow,Female,83,Macedonia,Moody Air Force Base,US,United States,NAM,North America,8/17/2022,VAD,Yasmin Findlow,Delayed,Business,On Time
+176,cFcmlg,Corby,Van Der Straaten,Male,75,Kazakhstan,Sangir Airport,ID,Indonesia,AS,Asia,10/1/2022,SAE,Corby Van Der Straaten,On Time,Business,On Time
+177,vnnGIf,Herbert,Billingsly,Male,56,Mongolia,Jubail Airport,SA,Saudi Arabia,AS,Asia,2/13/2022,QJB,Herbert Billingsly,Delayed,Business,On Time
+178,x6rnf2,Aprilette,Veysey,Female,13,Thailand,Trona Airport,US,United States,NAM,North America,5/28/2022,TRH,Aprilette Veysey,Cancelled,Business,On Time
+179,qaXOZb,Biddy,Rief,Female,89,Vietnam,Kribi Airport,CM,Cameroon,AF,Africa,1/13/2022,KBI,Biddy Rief,On Time,Business,On Time
+180,IT0YA7,Brunhilda,Davley,Female,16,Indonesia,Black Tickle Airport,CA,Canada,NAM,North America,2/12/2022,YBI,Brunhilda Davley,Delayed,Business,On Time
+181,Seo22L,Artair,Ondrich,Male,73,Indonesia,Pakhokku Airport,MM,Myanmar,AS,Asia,5/12/2022,PKK,Artair Ondrich,Delayed,Business,On Time
+182,vmT9g3,Marylinda,Gussie,Female,15,Poland,Khovd Airport,MN,Mongolia,AS,Asia,10/13/2022,HVD,Marylinda Gussie,Cancelled,Business,On Time
+183,Xh51tj,Gabrila,Speedin,Female,88,Portugal,Rostock-Laage Airport,DE,Germany,EU,Europe,8/23/2022,RLG,Gabrila Speedin,On Time,Business,On Time
+184,VWmlhx,Pavlov,Hadye,Male,82,Brazil,Mecheria Airport,DZ,Algeria,AF,Africa,5/12/2022,MZW,Pavlov Hadye,Cancelled,Business,On Time
+185,LNOgld,Heath,Lackmann,Male,75,China,Shuswap Regional Airport,CA,Canada,NAM,North America,10/5/2022,YSN,Heath Lackmann,On Time,Business,On Time
+186,rtn9jM,Michele,Olenchenko,Male,75,Russia,Grumman Bethpage Airport,US,United States,NAM,North America,8/21/2022,BPA,Michele Olenchenko,On Time,Business,On Time
+187,2hpdO9,Mischa,Caulwell,Male,36,Mexico,Canefield Airport,DM,Dominica,NAM,North America,5/19/2022,DCF,Mischa Caulwell,Delayed,Business,On Time
+188,xLsgtq,Carlota,Llewhellin,Female,37,China,Sultan Khairun Babullah Airport,ID,Indonesia,AS,Asia,5/11/2022,TTE,Carlota Llewhellin,Cancelled,Business,On Time
+189,wbG9e2,Edlin,Theobald,Male,70,Poland,El Dorado International Airport,CO,Colombia,SAM,South America,3/12/2022,BOG,Edlin Theobald,On Time,Business,On Time
+190,Aaf4yi,Sheridan,Casino,Male,13,Ukraine,Fuerte Olimpo Airport,PY,Paraguay,SAM,South America,7/21/2022,OLK,Sheridan Casino,Delayed,Business,On Time
+191,0RllrP,Isidor,Rundall,Male,54,Peru,Geraldton Greenstone Regional Airport,CA,Canada,NAM,North America,7/28/2022,YGQ,Isidor Rundall,Cancelled,Business,On Time
+192,cjbR6l,Heywood,Bisp,Male,40,Indonesia,Bar Yehuda Airfield,IL,Israel,AS,Asia,11/14/2022,MTZ,Heywood Bisp,On Time,Business,On Time
+193,OJ40dA,Allx,Fretter,Female,80,Brazil,Brandon Municipal Airport,CA,Canada,NAM,North America,4/14/2022,YBR,Allx Fretter,Cancelled,Business,On Time
+194,y6iGs6,Domenico,Cadman,Male,39,Ukraine,Rijeka Airport,HR,Croatia,EU,Europe,4/27/2022,RJK,Domenico Cadman,Cancelled,Business,On Time
+195,fBsNuG,Tansy,Symons,Female,48,Indonesia,Lebanon Municipal Airport,US,United States,NAM,North America,5/23/2022,LEB,Tansy Symons,Delayed,Business,On Time
+196,wFeO35,Con,Kaine,Male,85,Yemen,Valcheta Airport,AR,Argentina,SAM,South America,10/23/2022,VCF,Con Kaine,On Time,Business,On Time
+197,TZPqnL,Felizio,Kevern,Male,64,Russia,Futuna Airport,VU,Vanuatu,OC,Oceania,9/4/2022,FTA,Felizio Kevern,Cancelled,Business,On Time
+198,zuvooK,Valle,Christoforou,Male,29,Benin,Nyngan Airport,AU,Australia,OC,Oceania,1/14/2022,NYN,Valle Christoforou,On Time,Business,On Time
+199,Zlsjqw,Sydney,MacGhee,Male,90,Guatemala,El Petén Airport,GT,Guatemala,NAM,North America,5/5/2022,TKM,Sydney MacGhee,On Time,Business,On Time
+200,426yyK,Ikey,Dowty,Male,12,China,Talakan Airport,RU,Russian Federation,EU,Europe,6/12/2022,TLK,Ikey Dowty,On Time,Business,On Time
+201,6Y0FZe,Fairleigh,Hagger,Male,46,China,Amos/Magny Airport,CA,Canada,NAM,North America,4/18/2022,YEY,Fairleigh Hagger,On Time,Business,On Time
+202,e058CX,Arlee,Levine,Female,12,China,Hutchinson County Airport,US,United States,NAM,North America,7/3/2022,BGD,Arlee Levine,On Time,Business,On Time
+203,vGOv3o,Neal,Kulver,Male,69,Thailand,Kaitaia Airport,NZ,New Zealand,OC,Oceania,4/24/2022,KAT,Neal Kulver,Delayed,Business,On Time
+204,ZyoxBc,Terri,Palle,Female,68,Poland,Okmulgee Regional Airport,US,United States,NAM,North America,7/15/2022,OKM,Terri Palle,On Time,Business,On Time
+205,Fasj1x,Lorilyn,Annion,Female,17,China,Kalbarri Airport,AU,Australia,OC,Oceania,5/29/2022,KAX,Lorilyn Annion,On Time,Business,On Time
+206,aogYWd,Vernen,Ivakhnov,Male,90,China,Mullewa Airport,AU,Australia,OC,Oceania,9/10/2022,MXU,Vernen Ivakhnov,Delayed,Business,On Time
+207,4NFJfo,Rufus,Bernardini,Male,57,Peru,Elkhart Municipal Airport,US,United States,NAM,North America,11/29/2022,EKI,Rufus Bernardini,Cancelled,Business,On Time
+208,ZYCfyO,Dorothea,Rogister,Female,45,Sweden,Osijek Airport,HR,Croatia,EU,Europe,6/24/2022,OSI,Dorothea Rogister,On Time,Business,On Time
+209,Sjt3GB,Myrtie,MacScherie,Female,41,Laos,Pune Airport,IN,India,AS,Asia,2/19/2022,PNQ,Myrtie MacScherie,On Time,Business,On Time
+210,AFH4wB,Carley,Gowers,Female,19,Poland,Dien Bien Phu Airport,VN,Viet Nam,AS,Asia,8/19/2022,DIN,Carley Gowers,Delayed,Business,On Time
+211,1fOagM,Flin,Bordone,Male,87,Philippines,Leinster Airport,AU,Australia,OC,Oceania,8/21/2022,LER,Flin Bordone,Delayed,Business,On Time
+212,TtHhBl,West,Kernermann,Male,86,Norway,Valle Airport,US,United States,NAM,North America,5/19/2022,VLE,West Kernermann,Cancelled,Business,On Time
+213,Z6AUHY,Brien,Gatherer,Male,22,Poland,Etadunna Airport,AU,Australia,OC,Oceania,4/26/2022,ETD,Brien Gatherer,On Time,Business,On Time
+214,Eg2XKv,Ephrayim,Bedford,Male,6,China,Kasenga Airport,CD,"Congo, The Democratic Republic of the",AF,Africa,10/16/2022,KEC,Ephrayim Bedford,On Time,Business,On Time
+215,EdE25t,Kaitlin,Gaven,Female,30,Sao Tome and Principe,Wabush Airport,CA,Canada,NAM,North America,9/6/2022,YWK,Kaitlin Gaven,Cancelled,Business,On Time
+216,sXLYBV,Tobe,Torrejon,Female,12,Brazil,Schefferville Airport,CA,Canada,NAM,North America,4/5/2022,YKL,Tobe Torrejon,Cancelled,Business,On Time
+217,iTEytl,Trudey,Wagge,Female,7,Poland,Kalaupapa Airport,US,United States,NAM,North America,4/27/2022,LUP,Trudey Wagge,On Time,Business,On Time
+218,ffzpvV,Gene,Cottham,Male,56,Philippines,Victoria Harbour Seaplane Base,CA,Canada,NAM,North America,1/12/2022,YWH,Gene Cottham,Delayed,Business,On Time
+219,Y6UXKx,Seline,Garvill,Female,30,Philippines,Columbus Lowndes County Airport,US,United States,NAM,North America,1/13/2022,UBS,Seline Garvill,Cancelled,Business,On Time
+220,YxzFXA,Neil,McCory,Male,54,Portugal,Centralia Municipal Airport,US,United States,NAM,North America,3/24/2022,ENL,Neil McCory,Cancelled,Business,On Time
+221,sTJQEz,Burty,Blurton,Male,33,China,Mariupol International Airport,UA,Ukraine,EU,Europe,8/9/2022,MPW,Burty Blurton,On Time,Business,On Time
+222,Suny9v,Mead,Syer,Male,79,Venezuela,Jiayuguan Airport,CN,China,AS,Asia,5/29/2022,JGN,Mead Syer,On Time,Business,On Time
+223,HmBlDz,Adair,Spurman,Male,69,China,Grabtsevo Airport,RU,Russian Federation,EU,Europe,10/26/2022,KLF,Adair Spurman,Delayed,Business,On Time
+224,XRlQwE,Elana,Heisham,Female,23,Greece,Gällivare Airport,SE,Sweden,EU,Europe,5/21/2022,GEV,Elana Heisham,Delayed,Business,On Time
+225,uIBDPf,Bryna,Monson,Female,24,Poland,João Durval Carneiro Airport,BR,Brazil,SAM,South America,1/25/2022,FEC,Bryna Monson,On Time,Business,On Time
+226,iaGNot,Cordy,Plenderleith,Male,79,Sweden,Talasea Airport,PG,Papua New Guinea,OC,Oceania,7/7/2022,TLW,Cordy Plenderleith,On Time,Business,On Time
+227,4UVJoj,Ransell,Evins,Male,2,Russia,Augusto C. Sandino (Managua) International Airport,NI,Nicaragua,NAM,North America,2/2/2022,MGA,Ransell Evins,Delayed,Business,On Time
+228,xnbJeO,Chris,Body,Female,35,Sweden,University of Oklahoma Westheimer Airport,US,United States,NAM,North America,1/26/2022,OUN,Chris Body,On Time,Business,On Time
+229,JiaR1E,Virginie,Vaneev,Female,85,France,Sepulot Airport,MY,Malaysia,AS,Asia,11/1/2022,SPE,Virginie Vaneev,Cancelled,Business,On Time
+230,QZOIAH,Cos,Donnel,Male,29,Indonesia,Weeze Airport,DE,Germany,EU,Europe,2/13/2022,NRN,Cos Donnel,On Time,Business,On Time
+231,3dVNiZ,Averell,Shellsheere,Male,16,Albania,Moro Airport,PG,Papua New Guinea,OC,Oceania,5/11/2022,MXH,Averell Shellsheere,Cancelled,Business,On Time
+232,AlRBVW,Isador,Darrow,Male,39,Peru,Abingdon Downs Airport,AU,Australia,OC,Oceania,5/3/2022,ABG,Isador Darrow,On Time,Business,On Time
+233,ayCPy1,Linnell,Peepall,Female,65,China,Swift Current Airport,CA,Canada,NAM,North America,9/24/2022,YYN,Linnell Peepall,Delayed,Business,On Time
+234,BcxpgW,Jedidiah,Gercken,Male,19,Venezuela,Friedman Memorial Airport,US,United States,NAM,North America,2/26/2022,SUN,Jedidiah Gercken,Delayed,Business,On Time
+235,MnTHQV,Serge,Bendon,Male,51,China,Senanga Airport,ZM,Zambia,AF,Africa,2/13/2022,SXG,Serge Bendon,Delayed,Business,On Time
+236,6DqAX8,Fernando,Stuckes,Male,61,Mali,RAF Lyneham,GB,United Kingdom,EU,Europe,8/27/2022,LYE,Fernando Stuckes,Cancelled,Business,On Time
+237,Rrgvs0,Joni,Rays,Female,18,Palestinian Territory,Hazyview Airport,ZA,South Africa,AF,Africa,7/18/2022,HZV,Joni Rays,Delayed,Business,On Time
+238,MzobWY,Cloris,Cunradi,Female,57,United Kingdom,Waterloo Regional Airport,US,United States,NAM,North America,10/13/2022,ALO,Cloris Cunradi,On Time,Business,On Time
+239,9mjraV,Anna-maria,Voyce,Female,19,Philippines,Wilwal International Airport,ET,Ethiopia,AF,Africa,6/24/2022,JIJ,Anna-maria Voyce,Cancelled,Business,On Time
+240,xncVFb,Earlie,Pideon,Male,74,Russia,Jasper Airport,CA,Canada,NAM,North America,1/27/2022,YJA,Earlie Pideon,On Time,Business,On Time
+241,w653Jp,Patten,Merle,Male,42,China,Biała Podlaska Airfield,PL,Poland,EU,Europe,11/3/2022,BXP,Patten Merle,On Time,Business,On Time
+242,HgvA65,Lilla,Rowden,Female,13,Denmark,St Paul Island Airport,US,United States,NAM,North America,7/9/2022,SNP,Lilla Rowden,Delayed,Business,On Time
+243,cRox4v,Gwendolyn,Jacobowicz,Female,83,Afghanistan,Salt Lake City International Airport,US,United States,NAM,North America,4/24/2022,SLC,Gwendolyn Jacobowicz,On Time,Business,On Time
+244,eW5IOw,Carolynn,Blakeslee,Female,72,Dominican Republic,Wana Airport,PK,Pakistan,AS,Asia,6/25/2022,WAF,Carolynn Blakeslee,Cancelled,Business,On Time
+245,Y7u9Fj,Clio,Rainford,Female,35,Indonesia,Nevatim Air Base,IL,Israel,AS,Asia,6/20/2022,VTM,Clio Rainford,Delayed,Business,On Time
+246,YHFM0c,Tann,Lever,Male,27,Armenia,Abel Santamaria Airport,CU,Cuba,NAM,North America,10/8/2022,SNU,Tann Lever,Cancelled,Business,On Time
+247,9gY9TB,Devina,Lukehurst,Female,16,Peru,Barcelona International Airport,ES,Spain,EU,Europe,10/12/2022,BCN,Devina Lukehurst,Delayed,Business,On Time
+248,AWVSub,Worden,Patkin,Male,72,Dominican Republic,Battambang Airport,KH,Cambodia,AS,Asia,12/16/2022,BBM,Worden Patkin,On Time,Business,On Time
+249,ohyiuN,Tammy,Blachford,Female,49,North Korea,Aseki Airport,PG,Papua New Guinea,OC,Oceania,2/18/2022,AEK,Tammy Blachford,Delayed,Business,On Time
+250,btHnh8,Tam,Maysor,Male,49,Indonesia,Vila Real Airport,PT,Portugal,EU,Europe,5/30/2022,VRL,Tam Maysor,On Time,Business,On Time
+251,oQ85WQ,Dorella,Nund,Female,75,China,Jacquinot Bay Airport,PG,Papua New Guinea,OC,Oceania,6/26/2022,JAQ,Dorella Nund,Cancelled,Business,On Time
+252,OvhiLk,Shaun,Doni,Female,75,Bangladesh,Tibooburra Airport,AU,Australia,OC,Oceania,2/20/2022,TYB,Shaun Doni,Delayed,Business,On Time
+253,TyoL0R,Octavius,Giblin,Male,87,France,Mountain Village Airport,US,United States,NAM,North America,8/9/2022,MOU,Octavius Giblin,On Time,Business,On Time
+254,IdcJbf,Anastassia,Stoggles,Female,49,Indonesia,Thumrait Air Base,OM,Oman,AS,Asia,4/9/2022,TTH,Anastassia Stoggles,Delayed,Business,On Time
+255,vVKNyc,Durand,Mitchelhill,Male,14,Kazakhstan,Jorge Chávez International Airport,PE,Peru,SAM,South America,4/14/2022,LIM,Durand Mitchelhill,Delayed,Business,On Time
+256,yNxNl8,Lorene,Trustram,Female,13,France,Carutapera Airport,BR,Brazil,SAM,South America,10/16/2022,CTP,Lorene Trustram,Cancelled,Business,On Time
+257,U43yJs,Vitia,Cobbled,Female,25,Denmark,Robertson Airport,ZA,South Africa,AF,Africa,10/22/2022,ROD,Vitia Cobbled,Delayed,Business,On Time
+258,PFyHuc,Simeon,Gallanders,Male,7,China,Potchefstroom Airport,ZA,South Africa,AF,Africa,10/14/2022,PCF,Simeon Gallanders,Cancelled,Business,On Time
+259,DKLqwt,Bridget,Dmitriev,Female,3,Sweden,Nantes Atlantique Airport,FR,France,EU,Europe,9/26/2022,NTE,Bridget Dmitriev,Cancelled,Business,On Time
+260,j15iJK,Cortie,Prestwich,Male,23,Slovenia,Southwest Minnesota Regional Airport - Marshall/Ryan Field,US,United States,NAM,North America,2/3/2022,MML,Cortie Prestwich,On Time,Business,On Time
+261,BTvoJ7,Wilt,Reames,Male,3,China,RAF Wyton,GB,United Kingdom,EU,Europe,7/28/2022,QUY,Wilt Reames,On Time,Business,On Time
+262,rHLsmo,Myrtie,Foystone,Female,3,Poland,Mendi Airport,ET,Ethiopia,AF,Africa,6/15/2022,NDM,Myrtie Foystone,On Time,Business,On Time
+263,vHbj13,Mollie,O'Regan,Female,59,Indonesia,Wipim Airport,PG,Papua New Guinea,OC,Oceania,12/9/2022,WPM,Mollie O'Regan,Delayed,Business,On Time
+264,bPbo32,Carry,Hanbury,Female,29,China,Wanxian Airport,CN,China,AS,Asia,7/8/2022,WXN,Carry Hanbury,On Time,Business,On Time
+265,JSq0Np,Sallyann,Jarad,Female,23,Japan,Lauro Carneiro de Loyola Airport,BR,Brazil,SAM,South America,11/24/2022,JOI,Sallyann Jarad,Cancelled,Business,On Time
+266,OFXq2G,Dylan,Lear,Male,59,Brazil,Broken Hill Airport,AU,Australia,OC,Oceania,1/2/2022,BHQ,Dylan Lear,On Time,Business,On Time
+267,OnFLJP,Joey,Carpmile,Male,69,Portugal,Kota Airport,IN,India,AS,Asia,10/22/2022,KTU,Joey Carpmile,On Time,Business,On Time
+268,oF76yX,Kissie,Joire,Female,89,Bangladesh,Igiugig Airport,US,United States,NAM,North America,10/31/2022,IGG,Kissie Joire,Delayed,Business,On Time
+269,ZLTOMP,Kassia,Demetr,Female,33,Indonesia,Sangir Airport,ID,Indonesia,AS,Asia,6/9/2022,SAE,Kassia Demetr,On Time,Business,On Time
+270,nqd3hZ,Mason,Pineaux,Male,14,China,Westerly State Airport,US,United States,NAM,North America,4/1/2022,WST,Mason Pineaux,Delayed,Business,On Time
+271,ycwwy4,Flossy,Brogan,Female,38,Mongolia,Lethem Airport,GY,Guyana,SAM,South America,7/27/2022,LTM,Flossy Brogan,Delayed,Business,On Time
+272,vSBKbs,Titus,Meecher,Male,18,Mozambique,Rugao Air Base,CN,China,AS,Asia,4/9/2022,RUG,Titus Meecher,On Time,Business,On Time
+273,X0basI,Mariann,Moogan,Female,90,Philippines,São Miguel do Oeste Airport,BR,Brazil,SAM,South America,6/2/2022,SQX,Mariann Moogan,On Time,Business,On Time
+274,mPAgdt,Caria,Risdall,Female,50,Albania,Bandeirantes Airport,BR,Brazil,SAM,South America,10/23/2022,0,Caria Risdall,Delayed,Business,On Time
+275,Fw4YWz,Kayle,Perrigo,Female,44,Yemen,Phu Cat Airport,VN,Viet Nam,AS,Asia,2/19/2022,UIH,Kayle Perrigo,Delayed,Business,On Time
+276,fYtRlz,Otis,Scotti,Male,46,China,Oriximiná Airport,BR,Brazil,SAM,South America,5/25/2022,ORX,Otis Scotti,Cancelled,Business,On Time
+277,nmPFe7,Othelia,Lichfield,Female,71,Russia,Governor's Harbour Airport,BS,Bahamas,NAM,North America,6/23/2022,GHB,Othelia Lichfield,On Time,Business,On Time
+278,S9UgjE,Padget,O'Dempsey,Male,35,United States,Bella Union Airport,UY,Uruguay,SAM,South America,4/24/2022,BUV,Padget O'Dempsey,Cancelled,Business,On Time
+279,ydvBmF,Kristoffer,Kitchinham,Male,68,Czech Republic,Asaloyeh Airport,IR,"Iran, Islamic Republic of",AS,Asia,6/26/2022,YEH,Kristoffer Kitchinham,Delayed,Business,On Time
+280,LmDcfB,Lorrayne,Koppeck,Female,25,Portugal,Mecheria Airport,DZ,Algeria,AF,Africa,11/14/2022,MZW,Lorrayne Koppeck,Delayed,Business,On Time
+281,VtPy4E,Gavrielle,Sidsaff,Female,73,Bosnia and Herzegovina,Hermannsburg Airport,AU,Australia,OC,Oceania,8/26/2022,HMG,Gavrielle Sidsaff,Delayed,Business,On Time
+282,pNf8cs,Maye,De Zamudio,Female,18,Canada,Dachuan Airport,CN,China,AS,Asia,8/5/2022,DAX,Maye De Zamudio,On Time,Business,On Time
+283,KkWh6J,Addie,Clancey,Female,88,Indonesia,Dongji Aiport,CN,China,AS,Asia,5/29/2022,FYJ,Addie Clancey,Cancelled,Business,On Time
+284,bXrWFO,Jody,Philpin,Male,34,Thailand,Punta Colorada Airport,MX,Mexico,NAM,North America,10/14/2022,PCO,Jody Philpin,On Time,Business,On Time
+285,PolEpe,Palmer,Swindley,Male,34,Portugal,Deer Harbor SPB,US,United States,NAM,North America,12/9/2022,DHB,Palmer Swindley,On Time,Business,On Time
+286,hbZeA1,Patty,Golden of Ireland,Male,71,Indonesia,Rawalakot Airport,PK,Pakistan,AS,Asia,12/19/2022,RAZ,Patty Golden of Ireland,On Time,Business,On Time
+287,z0PbkL,Vivian,Colicot,Female,4,Indonesia,Sioux Lookout Airport,CA,Canada,NAM,North America,9/29/2022,YXL,Vivian Colicot,Delayed,Business,On Time
+288,DhXtV4,Angus,Stobbes,Male,16,China,Quinhagak Airport,US,United States,NAM,North America,11/27/2022,KWN,Angus Stobbes,Delayed,Business,On Time
+289,SGXiAU,Brose,Vinten,Male,83,Indonesia,Tengchong Tuofeng Airport,CN,China,AS,Asia,8/30/2022,TCZ,Brose Vinten,On Time,Business,On Time
+290,OmWNSh,Horton,Yakunin,Male,81,China,Rabat-Salé Airport,MA,Morocco,AF,Africa,2/20/2022,RBA,Horton Yakunin,On Time,Business,On Time
+291,tOB071,Bernardo,Andreasen,Male,42,Philippines,Lučenec Airport,SK,Slovakia,EU,Europe,6/11/2022,LUE,Bernardo Andreasen,On Time,Business,On Time
+292,WZuWIk,Lorene,Andrault,Female,78,Canada,Mendeleyevo Airport,RU,Russian Federation,AS,Asia,4/6/2022,DEE,Lorene Andrault,Cancelled,Business,On Time
+293,XNIyNH,Brooks,Braben,Female,79,Lithuania,Mahshahr Airport,IR,"Iran, Islamic Republic of",AS,Asia,12/3/2022,MRX,Brooks Braben,Delayed,Business,On Time
+294,jVxEq0,Andrea,Boutellier,Female,67,Mongolia,Alexander Bay Airport,ZA,South Africa,AF,Africa,7/9/2022,ALJ,Andrea Boutellier,Cancelled,Business,On Time
+295,R5sVI1,Luigi,Kidson,Male,14,Serbia,Baie-Johan-Beetz Water Aerodrome,CA,Canada,NAM,North America,10/22/2022,YBJ,Luigi Kidson,Cancelled,Business,On Time
+296,7pIVjr,Erin,Quibell,Male,86,China,Lowe AHP (Fort Rucker) Heliport,US,United States,NAM,North America,8/30/2022,LOR,Erin Quibell,Cancelled,Business,On Time
+297,XLgaCH,Kingsley,Westmerland,Male,72,Poland,Nambaiyufa Airport,PG,Papua New Guinea,OC,Oceania,4/18/2022,NBA,Kingsley Westmerland,Cancelled,Business,On Time
+298,4X1qef,Chip,Deniseau,Male,65,Bangladesh,Warren County Memorial Airport,US,United States,NAM,North America,1/25/2022,RNC,Chip Deniseau,Delayed,Business,On Time
+299,jHGJqV,Theobald,Posen,Male,79,France,Monywar Airport,MM,Myanmar,AS,Asia,1/16/2022,NYW,Theobald Posen,Delayed,Business,On Time
+300,vJyFud,Luther,Guise,Male,84,China,Kelafo East Airport,ET,Ethiopia,AF,Africa,2/26/2022,LFO,Luther Guise,On Time,Business,On Time
+301,k9sggu,Constantia,Morison,Female,45,Venezuela,Hartness State (Springfield) Airport,US,United States,NAM,North America,10/5/2022,VSF,Constantia Morison,On Time,Business,On Time
+302,tr6A7R,Asa,Wale,Male,5,Indonesia,Vladivostok International Airport,RU,Russian Federation,AS,Asia,11/15/2022,VVO,Asa Wale,Cancelled,Business,On Time
+303,r4NBOd,Clemens,Allington,Male,45,Colombia,Sumter Airport,US,United States,NAM,North America,11/20/2022,SUM,Clemens Allington,Delayed,Business,On Time
+304,iXiI9E,Broddy,Kelberer,Male,61,Russia,Kuressaare Airport,EE,Estonia,EU,Europe,10/23/2022,URE,Broddy Kelberer,On Time,Business,On Time
+305,ww1eTH,Thorstein,Verecker,Male,82,Russia,Ahmed Al Jaber Air Base,KW,Kuwait,AS,Asia,11/11/2022,XIJ,Thorstein Verecker,Delayed,Business,On Time
+306,LPBIqO,Odelinda,Patrick,Female,42,Russia,Larisa Airport,GR,Greece,EU,Europe,7/14/2022,LRA,Odelinda Patrick,Delayed,Business,On Time
+307,CradlQ,Gregorio,Earle,Male,37,Peru,Tho Xuan Airport,VN,Viet Nam,AS,Asia,11/8/2022,THD,Gregorio Earle,On Time,Business,On Time
+308,enS6Qk,Peirce,Pandya,Male,63,Mongolia,Kasonombe Airport,PG,Papua New Guinea,OC,Oceania,2/3/2022,KSB,Peirce Pandya,On Time,Business,On Time
+309,BEafjp,Marlo,Walwood,Female,52,Russia,Memphis International Airport,US,United States,NAM,North America,12/13/2022,MEM,Marlo Walwood,Delayed,Business,On Time
+310,ocvm4f,Whitney,McTerlagh,Female,66,Macedonia,Banfora Airport,BF,Burkina Faso,AF,Africa,10/8/2022,BNR,Whitney McTerlagh,On Time,Business,On Time
+311,fo5svk,Terri-jo,Pestridge,Female,36,Philippines,Wapekeka Airport,CA,Canada,NAM,North America,10/20/2022,YAX,Terri-jo Pestridge,Delayed,Business,On Time
+312,VhTwHG,Darius,Huntly,Male,16,Indonesia,Blaise Diagne International Airport,SN,Senegal,AF,Africa,11/5/2022,DSS,Darius Huntly,Cancelled,Business,On Time
+313,SEThgM,Lombard,Rapp,Male,40,Brazil,Rebun Airport,JP,Japan,AS,Asia,12/22/2022,RBJ,Lombard Rapp,Cancelled,Business,On Time
+314,3PydpV,Gaven,Goney,Male,43,Philippines,Theda Station Airport,AU,Australia,OC,Oceania,2/21/2022,TDN,Gaven Goney,Delayed,Business,On Time
+315,JRSc27,Erena,Pepperd,Female,66,Russia,Akieni Airport,GA,Gabon,AF,Africa,4/21/2022,AKE,Erena Pepperd,Delayed,Business,On Time
+316,wiV7Yb,Bax,Ould,Male,24,Venezuela,Port Moller Airport,US,United States,NAM,North America,12/24/2022,PML,Bax Ould,Cancelled,Business,On Time
+317,UP14Wj,Braden,Eteen,Male,2,Ivory Coast,Gardo Airport,SO,Somalia,AF,Africa,3/14/2022,GSR,Braden Eteen,Delayed,Business,On Time
+318,4t9AmH,Alisa,Dillintone,Female,70,Thailand,Crossville Memorial Whitson Field,US,United States,NAM,North America,3/7/2022,CSV,Alisa Dillintone,On Time,Business,On Time
+319,fhD57Z,Jordan,Fierman,Female,11,Sri Lanka,Yoshkar-Ola Airport,RU,Russian Federation,EU,Europe,3/30/2022,JOK,Jordan Fierman,On Time,Business,On Time
+320,bLpQx8,Orin,Knevet,Male,81,Thailand,Ocean Reef Club Airport,US,United States,NAM,North America,6/22/2022,OCA,Orin Knevet,Delayed,Business,On Time
+321,esGRRh,Hakeem,Vidler,Male,76,Belarus,Dourados Airport,BR,Brazil,SAM,South America,2/24/2022,DOU,Hakeem Vidler,Delayed,Business,On Time
+322,OnxNd7,Cassie,Sudran,Male,35,Morocco,South Molle Island Helipad,AU,Australia,OC,Oceania,12/21/2022,SOI,Cassie Sudran,Delayed,Business,On Time
+323,AtPMXD,Gabrila,Dorn,Female,86,Russia,Skövde Airport,SE,Sweden,EU,Europe,9/20/2022,KVB,Gabrila Dorn,Delayed,Business,On Time
+324,dcwNBk,Jeniffer,Obispo,Female,37,China,Odienne Airport,CI,Côte d'Ivoire,AF,Africa,12/28/2022,KEO,Jeniffer Obispo,Delayed,Business,On Time
+325,VAzgGu,Nance,Fildes,Female,83,Russia,Bronson Creek Airport,CA,Canada,NAM,North America,4/24/2022,YBM,Nance Fildes,Delayed,Business,On Time
+326,oI5PX2,Cloe,Durtnall,Female,23,Colombia,Hachijojima Airport,JP,Japan,AS,Asia,2/20/2022,HAC,Cloe Durtnall,Delayed,Business,On Time
+327,NLCKED,Dinny,Sibbit,Female,4,Philippines,Mount Pleasant Airport,FK,Falkland Islands (Malvinas),SAM,South America,11/11/2022,MPN,Dinny Sibbit,Delayed,Business,On Time
+328,jKwtKg,Maryjo,Ollarenshaw,Female,66,Pakistan,Bazhong Enyang Airport,CN,China,AS,Asia,1/20/2022,BZX,Maryjo Ollarenshaw,On Time,Business,On Time
+329,bR4Mpp,Matelda,Collymore,Female,54,China,Alejandro Velasco Astete International Airport,PE,Peru,SAM,South America,9/16/2022,CUZ,Matelda Collymore,On Time,Business,On Time
+330,gOFlCp,Felicio,McCory,Male,9,Russia,Avu Avu Airport,SB,Solomon Islands,OC,Oceania,8/23/2022,AVU,Felicio McCory,Delayed,Business,On Time
+331,IyE3uz,Devina,Vittet,Female,24,Democratic Republic of the Congo,Maroantsetra Airport,MG,Madagascar,AF,Africa,2/6/2022,WMN,Devina Vittet,Delayed,Business,On Time
+332,4l3QX9,Loretta,Weblin,Female,81,China,Pangsuma Airport,ID,Indonesia,AS,Asia,1/17/2022,PSU,Loretta Weblin,On Time,Business,On Time
+333,U1YPjM,Alvie,Mitkin,Male,46,Afghanistan,Baudette International Airport,US,United States,NAM,North America,3/5/2022,BDE,Alvie Mitkin,Cancelled,Business,On Time
+334,U8dcDH,Magda,Reichelt,Female,17,United States,Nelson Ribeiro Guimarães Airport,BR,Brazil,SAM,South America,3/17/2022,CLV,Magda Reichelt,Cancelled,Business,On Time
+335,PskI8w,Alaine,Ace,Female,39,Croatia,Coventry Airport,GB,United Kingdom,EU,Europe,6/21/2022,CVT,Alaine Ace,On Time,Business,On Time
+336,Ac2Ks4,Clareta,Darinton,Female,66,China,Ioannina Airport,GR,Greece,EU,Europe,12/30/2022,IOA,Clareta Darinton,Delayed,Business,On Time
+337,JQnFAg,Giorgia,Cullotey,Female,48,China,Boundji Airport,CG,Congo,AF,Africa,4/16/2022,BOE,Giorgia Cullotey,Delayed,Business,On Time
+338,ARcFWT,Shalne,Malinowski,Female,12,Greece,Apple Valley Airport,US,United States,NAM,North America,4/13/2022,APV,Shalne Malinowski,Cancelled,Business,On Time
+339,vKaRxo,Joice,Blakeway,Female,69,Pakistan,Amook Bay Seaplane Base,US,United States,NAM,North America,4/30/2022,AOS,Joice Blakeway,On Time,Business,On Time
+340,2a7gnK,Kathy,Marikhin,Female,25,Indonesia,Thornhill Air Base,ZW,Zimbabwe,AF,Africa,2/5/2022,GWE,Kathy Marikhin,Cancelled,Business,On Time
+341,59pf7f,Herb,Elnough,Male,81,Bosnia and Herzegovina,Fort St John Airport,CA,Canada,NAM,North America,1/11/2022,YXJ,Herb Elnough,On Time,Business,On Time
+342,cVI06v,Muffin,Vanyard,Male,59,Portugal,Nanded Airport,IN,India,AS,Asia,3/21/2022,NDC,Muffin Vanyard,On Time,Business,On Time
+343,56YqzS,Glyn,Bruins,Male,39,Russia,Rajkot Airport,IN,India,AS,Asia,1/20/2022,RAJ,Glyn Bruins,Cancelled,Business,On Time
+344,nKf8mA,Jena,Eck,Female,85,Niger,Playa Baracoa Airport,CU,Cuba,NAM,North America,5/31/2022,UPB,Jena Eck,Cancelled,Business,On Time
+345,6Syr2f,Reube,Biddell,Male,71,Philippines,Solomon Airport,AU,Australia,OC,Oceania,8/7/2022,SLJ,Reube Biddell,Cancelled,Business,On Time
+346,XYhULH,Sylvan,Meo,Male,24,Russia,Wasu Airport,PG,Papua New Guinea,OC,Oceania,8/14/2022,WSU,Sylvan Meo,On Time,Business,On Time
+347,R03z6l,Patty,Zoppie,Female,42,Russia,Point Salines International Airport,GD,Grenada,NAM,North America,10/25/2022,GND,Patty Zoppie,Cancelled,Business,On Time
+348,NsnthG,Averyl,Galia,Female,39,Brazil,Araçatuba Airport,BR,Brazil,SAM,South America,3/4/2022,ARU,Averyl Galia,Delayed,Business,On Time
+349,gMUwrr,Crin,Chevis,Female,11,China,Viracopos International Airport,BR,Brazil,SAM,South America,10/5/2022,VCP,Crin Chevis,Cancelled,Business,On Time
+350,ldcF7d,Farly,Arnet,Male,31,France,Blosser Municipal Airport,US,United States,NAM,North America,8/15/2022,CNK,Farly Arnet,On Time,Business,On Time
+351,OcipjM,Frankie,Spurway,Male,84,Haiti,Boolgeeda,AU,Australia,OC,Oceania,9/7/2022,OCM,Frankie Spurway,On Time,Business,On Time
+352,EA2Uel,Ebenezer,Alyonov,Male,14,Brazil,Mendi Airport,ET,Ethiopia,AF,Africa,6/17/2022,NDM,Ebenezer Alyonov,Cancelled,Business,On Time
+353,ElI7AK,Peyter,Spacy,Male,38,China,Greenwood County Airport,US,United States,NAM,North America,11/26/2022,GRD,Peyter Spacy,Delayed,Business,On Time
+354,WvLfsk,Carr,Wyllcocks,Male,79,China,Upala Airport,CR,Costa Rica,NAM,North America,12/23/2022,UPL,Carr Wyllcocks,Cancelled,Business,On Time
+355,n7PF9d,Dore,Blondell,Female,67,Canada,Wollogorang Airport,AU,Australia,OC,Oceania,9/28/2022,WLL,Dore Blondell,On Time,Business,On Time
+356,d3LZf0,Galina,Almeida,Female,87,China,Lissadell Airport,AU,Australia,OC,Oceania,8/6/2022,LLL,Galina Almeida,Delayed,Business,On Time
+357,xeK7iR,Derwin,Jezzard,Male,29,Lithuania,Lambarene Airport,GA,Gabon,AF,Africa,4/12/2022,LBQ,Derwin Jezzard,Cancelled,Business,On Time
+358,N7DLfQ,Jermaine,Escott,Male,90,Portugal,Northeast Alabama Regional Airport,US,United States,NAM,North America,7/15/2022,GAD,Jermaine Escott,Delayed,Business,On Time
+359,tEPLJa,Jeanne,Moncreif,Female,71,Benin,Tarko-Sale Airport,RU,Russian Federation,AS,Asia,7/16/2022,TQL,Jeanne Moncreif,On Time,Business,On Time
+360,AadZEp,Mordecai,Regus,Male,4,China,Miramichi Airport,CA,Canada,NAM,North America,9/2/2022,YCH,Mordecai Regus,Cancelled,Business,On Time
+361,JCU3th,Kingsly,Micco,Male,89,Ireland,Sarzana-Luni Air Base,IT,Italy,EU,Europe,9/24/2022,QLP,Kingsly Micco,Cancelled,Business,On Time
+362,As7NGT,Lydia,Rathbourne,Female,7,Brazil,Moranbah Airport,AU,Australia,OC,Oceania,8/16/2022,MOV,Lydia Rathbourne,On Time,Business,On Time
+363,ADfNJA,Clayborn,Sneller,Male,3,Indonesia,Eastern WV Regional Airport/Shepherd Field,US,United States,NAM,North America,12/3/2022,MRB,Clayborn Sneller,On Time,Business,On Time
+364,7YVmmV,Claudina,Grane,Female,36,Japan,Cururupu Airport,BR,Brazil,SAM,South America,3/5/2022,CPU,Claudina Grane,On Time,Business,On Time
+365,NCpexU,Butch,Shakelade,Male,81,Uruguay,Provideniya Bay Airport,RU,Russian Federation,EU,Europe,7/10/2022,PVS,Butch Shakelade,On Time,Business,On Time
+366,WtkmGG,Risa,Elce,Female,27,Indonesia,Nakashibetsu Airport,JP,Japan,AS,Asia,11/25/2022,SHB,Risa Elce,On Time,Business,On Time
+367,Z2Pank,Suki,McVie,Female,82,Peru,Siglufjörður Airport,IS,Iceland,EU,Europe,3/3/2022,SIJ,Suki McVie,On Time,Business,On Time
+368,TKVbha,Claudian,Whytock,Male,19,Uzbekistan,Shanghai Hongqiao International Airport,CN,China,AS,Asia,10/17/2022,SHA,Claudian Whytock,Cancelled,Business,On Time
+369,1QUTSM,Fallon,Inchley,Female,44,China,Gustavo Artunduaga Paredes Airport,CO,Colombia,SAM,South America,8/13/2022,FLA,Fallon Inchley,Cancelled,Business,On Time
+370,y5E9QR,Phelia,Feben,Female,55,Palestinian Territory,Ruby Airport,US,United States,NAM,North America,3/9/2022,RBY,Phelia Feben,Delayed,Business,On Time
+371,uyueRs,Borden,Cartmael,Male,31,Poland,Dongshan Airport,CN,China,AS,Asia,2/27/2022,HLD,Borden Cartmael,On Time,Business,On Time
+372,JI0IHR,Paten,Bonfield,Male,87,China,Goulburn Airport,AU,Australia,OC,Oceania,1/28/2022,GUL,Paten Bonfield,Delayed,Business,On Time
+373,RWqcMj,Bibi,Corbridge,Female,78,China,Shark Bay Airport,AU,Australia,OC,Oceania,9/17/2022,MJK,Bibi Corbridge,Cancelled,Business,On Time
+374,cZo5F2,Pet,Izachik,Female,44,China,Rimouski Airport,CA,Canada,NAM,North America,11/10/2022,YXK,Pet Izachik,On Time,Business,On Time
+375,KqxXim,Alexandro,Curwood,Male,15,Russia,Hongyuan Airport,CN,China,AS,Asia,2/21/2022,AHJ,Alexandro Curwood,Cancelled,Business,On Time
+376,2PNctg,Ermina,Ells,Female,16,Indonesia,Capitan Nicolas Rojas Airport,BO,"Bolivia, Plurinational State of",SAM,South America,3/30/2022,POI,Ermina Ells,Cancelled,Business,On Time
+377,L0UBb1,Rikki,Blaszczyk,Female,12,China,Viña del mar Airport,CL,Chile,SAM,South America,8/3/2022,KNA,Rikki Blaszczyk,On Time,Business,On Time
+378,4iEjq7,Annelise,Kinnar,Female,12,Slovenia,Aksu Airport,CN,China,AS,Asia,10/3/2022,AKU,Annelise Kinnar,Cancelled,Business,On Time
+379,2oJyva,Allis,Cale,Female,84,Spain,Cardiff International Airport,GB,United Kingdom,EU,Europe,10/30/2022,CWL,Allis Cale,Cancelled,Business,On Time
+380,iDVDFr,Adey,Treamayne,Female,7,Malaysia,Valdez Pioneer Field,US,United States,NAM,North America,3/1/2022,VDZ,Adey Treamayne,Cancelled,Business,On Time
+381,Gnxhzq,Nathalie,Bilam,Female,48,Belarus,Ryan's Creek Aerodrome,NZ,New Zealand,OC,Oceania,9/18/2022,SZS,Nathalie Bilam,Delayed,Business,On Time
+382,EYQwrW,Harmony,Gow,Female,7,Canada,Bromont (Roland Desourdy) Airport,CA,Canada,NAM,North America,9/10/2022,ZBM,Harmony Gow,Cancelled,Business,On Time
+383,riyI2j,Glen,Hearthfield,Male,6,Indonesia,North Island Naval Air Station-Halsey Field,US,United States,NAM,North America,10/24/2022,NZY,Glen Hearthfield,Cancelled,Business,On Time
+384,dCu9Li,Rina,Pitrollo,Female,81,China,Dimapur Airport,IN,India,AS,Asia,10/29/2022,DMU,Rina Pitrollo,Delayed,Business,On Time
+385,bO15vR,Reyna,Beckinsale,Female,82,Sierra Leone,Mariana Grajales Airport,CU,Cuba,NAM,North America,2/24/2022,GAO,Reyna Beckinsale,On Time,Business,On Time
+386,ljKGOg,Tessa,Bladge,Female,82,Brazil,Idaho Falls Regional Airport,US,United States,NAM,North America,7/27/2022,IDA,Tessa Bladge,Cancelled,Business,On Time
+387,vCZ2HD,Lowell,Benedit,Male,87,China,Vista Field,US,United States,NAM,North America,4/14/2022,VSK,Lowell Benedit,Delayed,Business,On Time
+388,2jtnEk,Joyce,Bridgman,Female,73,Macedonia,Tenente Lund Pressoto Airport,BR,Brazil,SAM,South America,4/27/2022,FRC,Joyce Bridgman,Delayed,Business,On Time
+389,NVclTK,Stanton,Pitrelli,Male,52,Philippines,Federico Garcia Lorca Airport,ES,Spain,EU,Europe,6/18/2022,GRX,Stanton Pitrelli,Delayed,Business,On Time
+390,nwj7KY,Kristo,Cobbin,Male,51,Brazil,Capitan FAP Carlos Martinez De Pinillos International Airport,PE,Peru,SAM,South America,8/10/2022,TRU,Kristo Cobbin,Cancelled,Business,On Time
+391,4whJ9j,Reggy,Rysom,Male,39,Indonesia,Deer Lake Airport,CA,Canada,NAM,North America,12/9/2022,YDF,Reggy Rysom,Delayed,Business,On Time
+392,Z5m811,Francyne,Shalcros,Female,49,China,Cruz Bay Seaplane Base,VI,"Virgin Islands, U.S.",NAM,North America,6/2/2022,SJF,Francyne Shalcros,Cancelled,Business,On Time
+393,Ua0i2K,Normy,Dome,Male,42,Honduras,Williamsport Regional Airport,US,United States,NAM,North America,2/21/2022,IPT,Normy Dome,Cancelled,Business,On Time
+394,ysRNXw,Bab,Ashby,Female,34,South Africa,Wollongong Airport,AU,Australia,OC,Oceania,11/28/2022,WOL,Bab Ashby,On Time,Business,On Time
+395,vcpsrj,Kale,Dunniom,Male,9,Brazil,Paranaguá Airport,BR,Brazil,SAM,South America,7/22/2022,PNG,Kale Dunniom,Delayed,Business,On Time
+396,63gA3h,Constantino,Message,Male,11,Moldova,Mukah Airport,MY,Malaysia,AS,Asia,2/4/2022,MKM,Constantino Message,On Time,Business,On Time
+397,EyOEvT,Cy,Mannagh,Male,54,Switzerland,Doris Lake,CA,Canada,NAM,North America,8/6/2022,JOJ,Cy Mannagh,Delayed,Business,On Time
+398,fZhPqR,Valdemar,Whate,Male,90,Brazil,Northeast Florida Regional Airport,US,United States,NAM,North America,10/9/2022,UST,Valdemar Whate,On Time,Business,On Time
+399,FmbrkE,Dinny,Soppit,Female,21,Nepal,Lae Island Airport,MH,Marshall Islands,OC,Oceania,5/8/2022,LML,Dinny Soppit,On Time,Business,On Time
+400,p1OAw2,Eldin,Manhood,Male,87,France,Norman Manley International Airport,JM,Jamaica,NAM,North America,6/23/2022,KIN,Eldin Manhood,Cancelled,Business,On Time
+401,g8unD1,Cleon,De Maine,Male,31,Belgium,28 de Noviembre Airport,AR,Argentina,SAM,South America,8/19/2022,RYO,Cleon De Maine,Delayed,Business,On Time
+402,Z1STt8,Kelwin,Dorward,Male,82,Argentina,Duncan Town Airport,BS,Bahamas,NAM,North America,5/26/2022,DCT,Kelwin Dorward,On Time,Business,On Time
+403,u2JfYk,Giraud,Harlin,Male,29,China,Gerrard Smith International Airport,KY,Cayman Islands,NAM,North America,11/2/2022,CYB,Giraud Harlin,On Time,Business,On Time
+404,XEsBZ6,Prescott,Vondruska,Male,41,Thailand,Moises R. Espinosa Airport,PH,Philippines,AS,Asia,3/12/2022,MBT,Prescott Vondruska,Delayed,Business,On Time
+405,hYmyE8,Alla,Peniman,Female,62,China,Yeniseysk Airport,RU,Russian Federation,AS,Asia,12/12/2022,EIE,Alla Peniman,Cancelled,Business,On Time
+406,EdCdWY,Arturo,Bonsale,Male,42,Indonesia,Arad International Airport,RO,Romania,EU,Europe,8/11/2022,ARW,Arturo Bonsale,On Time,Business,On Time
+407,U6AMCP,Carlen,Dives,Female,85,Colombia,Chandalar Lake Airport,US,United States,NAM,North America,4/27/2022,WCR,Carlen Dives,Cancelled,Business,On Time
+408,mhSUVI,Oswell,Giercke,Male,29,Indonesia,Bisbee Douglas International Airport,US,United States,NAM,North America,2/27/2022,DUG,Oswell Giercke,On Time,Business,On Time
+409,REozih,Ariel,Merrill,Male,50,Iraq,Ontario International Airport,US,United States,NAM,North America,11/8/2022,ONT,Ariel Merrill,Delayed,Business,On Time
+410,Pf3WP9,Carol,Horry,Female,10,China,Ralph C Weiser Field,US,United States,NAM,North America,6/9/2022,AGO,Carol Horry,On Time,Business,On Time
+411,R2fay6,Erminie,Ipgrave,Female,48,Spain,Yinchuan Hedong International Airport,CN,China,AS,Asia,3/23/2022,INC,Erminie Ipgrave,Delayed,Business,On Time
+412,rj6MJ6,Carlyle,Gallagher,Male,73,Sweden,Central Illinois Regional Airport at Bloomington-Normal,US,United States,NAM,North America,9/3/2022,BMI,Carlyle Gallagher,On Time,Business,On Time
+413,IMX2L3,Frederica,Joselovitch,Female,60,Indonesia,Totness Airport,SR,Suriname,SAM,South America,8/1/2022,TOT,Frederica Joselovitch,On Time,Business,On Time
+414,a5ksag,Toni,Aiston,Female,74,Finland,Muskrat Dam Airport,CA,Canada,NAM,North America,6/13/2022,MSA,Toni Aiston,On Time,Business,On Time
+415,IRZClL,Perrine,Danton,Female,8,Indonesia,Wausau Downtown Airport,US,United States,NAM,North America,6/4/2022,AUW,Perrine Danton,Delayed,Business,On Time
+416,6P6kyL,Dominga,Denys,Female,35,Ukraine,Saumlaki/Olilit Airport,ID,Indonesia,AS,Asia,10/25/2022,SXK,Dominga Denys,On Time,Business,On Time
+417,gASI2b,Fleurette,Kenford,Female,16,Portugal,Twentynine Palms Airport,US,United States,NAM,North America,10/26/2022,TNP,Fleurette Kenford,Cancelled,Business,On Time
+418,4jadzD,Bryce,De Moreno,Male,12,Chile,Kiwayu Airport,KE,Kenya,AF,Africa,9/1/2022,KWY,Bryce De Moreno,Delayed,Business,On Time
+419,mujlut,Pavla,Matz,Female,2,Ukraine,Nuku Airport,PG,Papua New Guinea,OC,Oceania,7/8/2022,UKU,Pavla Matz,On Time,Business,On Time
+420,18Cekh,Abe,Santos,Male,40,Croatia,Vila Bela da Santíssima Trindade Airport,BR,Brazil,SAM,South America,5/5/2022,MTG,Abe Santos,Cancelled,Business,On Time
+421,I1qyGs,Randy,Greystock,Female,27,China,Palacios Municipal Airport,US,United States,NAM,North America,5/26/2022,PSX,Randy Greystock,Delayed,Business,On Time
+422,hD7mfv,Isador,Grist,Male,66,Portugal,Kaili Airport,CN,China,AS,Asia,9/17/2022,KJH,Isador Grist,On Time,Business,On Time
+423,EyVcfa,Brendan,Bockh,Male,5,Yemen,Playón Chico Airport,PA,Panama,NAM,North America,9/15/2022,PYC,Brendan Bockh,Cancelled,Business,On Time
+424,gSvBJh,Rustin,Dilrew,Male,49,Uganda,Helmuth Baungarten Airport,BR,Brazil,SAM,South America,5/12/2022,LOI,Rustin Dilrew,On Time,Business,On Time
+425,xPBtVg,Ammamaria,Gladdin,Female,4,Azerbaijan,Sesheke Airport,ZM,Zambia,AF,Africa,2/4/2022,SJQ,Ammamaria Gladdin,Cancelled,Business,On Time
+426,VfAZbk,Keen,Gleeson,Male,62,China,Delissaville Airport,AU,Australia,OC,Oceania,10/30/2022,DLV,Keen Gleeson,Cancelled,Business,On Time
+427,6Qb2w2,Francklin,Witheridge,Male,56,Syria,Tocumwal Airport,AU,Australia,OC,Oceania,10/19/2022,TCW,Francklin Witheridge,Cancelled,Business,On Time
+428,7DFy3v,Nathanael,Brockest,Male,3,Portugal,Rochester Airport,GB,United Kingdom,EU,Europe,8/1/2022,RCS,Nathanael Brockest,On Time,Business,On Time
+429,sCs3bs,Dara,Frere,Female,73,Indonesia,Uru Harbour Airport,SB,Solomon Islands,OC,Oceania,1/4/2022,ATD,Dara Frere,On Time,Business,On Time
+430,BvGnN7,Bartholemy,Reuther,Male,70,Philippines,Luis Munoz Marin International Airport,PR,Puerto Rico,NAM,North America,4/10/2022,SJU,Bartholemy Reuther,Cancelled,Business,On Time
+431,5RS1O3,Arnie,Kite,Male,63,Indonesia,Sua Pan Airport,BW,Botswana,AF,Africa,9/16/2022,SXN,Arnie Kite,On Time,Business,On Time
+432,xXXiHF,Candie,Spybey,Female,67,China,Herrera Airport,DO,Dominican Republic,NAM,North America,7/20/2022,HEX,Candie Spybey,Cancelled,Business,On Time
+433,PP1gBl,Minda,Gault,Female,86,China,Hihifo Airport,WF,Wallis and Futuna,OC,Oceania,1/22/2022,WLS,Minda Gault,Cancelled,Business,On Time
+434,oMMFOl,Aileen,Olyff,Female,48,Brazil,Carurú Airport,CO,Colombia,SAM,South America,5/8/2022,CUO,Aileen Olyff,On Time,Business,On Time
+435,4A1RW3,Yetta,Janout,Female,85,Philippines,Great Bear Lake Airport,CA,Canada,NAM,North America,6/14/2022,DAS,Yetta Janout,On Time,Business,On Time
+436,STCxLL,Stanislas,Tesauro,Male,10,Kazakhstan,Jardines Del Rey Airport,CU,Cuba,NAM,North America,2/19/2022,CCC,Stanislas Tesauro,Cancelled,Business,On Time
+437,66UOXN,Robenia,Troth,Female,49,Peru,Enfidha - Hammamet International Airport,TN,Tunisia,AF,Africa,8/8/2022,NBE,Robenia Troth,On Time,Business,On Time
+438,Y2VCjl,Marjie,Newbigging,Female,39,Vietnam,Menara Airport,MA,Morocco,AF,Africa,9/13/2022,RAK,Marjie Newbigging,Cancelled,Business,On Time
+439,69eDKE,Alexandro,Christiensen,Male,46,United States,Nambucca Heads Airport,AU,Australia,OC,Oceania,4/13/2022,NBH,Alexandro Christiensen,On Time,Business,On Time
+440,oQYt1Y,Nickolas,Raynham,Male,41,China,Wiseman Airport,US,United States,NAM,North America,1/31/2022,WSM,Nickolas Raynham,Delayed,Business,On Time
+441,cc1iuh,Burlie,Johnstone,Male,45,East Timor,Prince Mangosuthu Buthelezi Airport,ZA,South Africa,AF,Africa,2/14/2022,ULD,Burlie Johnstone,Delayed,Business,On Time
+442,ilWlNE,Glenine,Southby,Female,48,Netherlands,Wichita Eisenhower National Airport,US,United States,NAM,North America,10/18/2022,ICT,Glenine Southby,Cancelled,Business,On Time
+443,mZGTSQ,Morley,Metham,Male,22,Japan,La Tuque Airport,CA,Canada,NAM,North America,2/11/2022,YLQ,Morley Metham,Cancelled,Business,On Time
+444,J56eaX,Griffin,Farrent,Male,26,Armenia,Yibin Caiba Airport,CN,China,AS,Asia,12/28/2022,YBP,Griffin Farrent,On Time,Business,On Time
+445,avfFnG,Stearne,Arrundale,Male,79,Colombia,Coban Airport,GT,Guatemala,NAM,North America,4/9/2022,CBV,Stearne Arrundale,Cancelled,Business,On Time
+446,lVVLI3,Colver,O'Loughlin,Male,29,China,Noonkanbah Airport,AU,Australia,OC,Oceania,12/28/2022,NKB,Colver O'Loughlin,On Time,Business,On Time
+447,XK8CZE,Merilee,Boothroyd,Female,83,Greece,Zhob Airport,PK,Pakistan,AS,Asia,1/19/2022,PZH,Merilee Boothroyd,Cancelled,Business,On Time
+448,PP8FV6,Edouard,Coope,Male,10,Marshall Islands,Tumolbil Airport,PG,Papua New Guinea,OC,Oceania,3/1/2022,TLP,Edouard Coope,Delayed,Business,On Time
+449,FzQTHu,Marcellina,Wealthall,Female,16,Georgia,Konya Airport,TR,Turkey,AS,Asia,10/17/2022,KYA,Marcellina Wealthall,Delayed,Business,On Time
+450,1qzOhG,Albertina,Twiname,Female,16,Poland,Sármellék International Airport,HU,Hungary,EU,Europe,4/22/2022,SOB,Albertina Twiname,Delayed,Business,On Time
+451,MQtUGG,Steffie,Vicker,Female,70,Philippines,St Jean Airport,CA,Canada,NAM,North America,8/9/2022,YJN,Steffie Vicker,On Time,Business,On Time
+452,zDUgpC,Lamar,Tebbet,Male,53,Serbia,La Ronge Airport,CA,Canada,NAM,North America,12/5/2022,YVC,Lamar Tebbet,Cancelled,Business,On Time
+453,mDr6FP,Shell,Calderhead,Female,4,Ukraine,Wollongong Airport,AU,Australia,OC,Oceania,3/23/2022,WOL,Shell Calderhead,Delayed,Business,On Time
+454,OUClrJ,Robin,Burris,Female,39,Russia,St Louis Regional Airport,US,United States,NAM,North America,10/10/2022,ALN,Robin Burris,Delayed,Business,On Time
+455,FRF9sE,Rawley,Bowmen,Male,23,China,Haivaro Airport,PG,Papua New Guinea,OC,Oceania,11/23/2022,HIT,Rawley Bowmen,Delayed,Business,On Time
+456,joecv7,Irma,Stutely,Female,64,Gabon,Mélio Viana Airport,BR,Brazil,SAM,South America,8/9/2022,QID,Irma Stutely,On Time,Business,On Time
+457,XoA6Z1,Annora,Carmichael,Female,44,Kazakhstan,San Nicolas De Bari Airport,CU,Cuba,NAM,North America,3/20/2022,QSN,Annora Carmichael,Delayed,Business,On Time
+458,W6Q1QZ,Katey,Bew,Female,60,China,Newark Liberty International Airport,US,United States,NAM,North America,4/13/2022,EWR,Katey Bew,On Time,Business,On Time
+459,ljZV4N,Heinrik,Hemphrey,Male,81,Thailand,Waterbury Oxford Airport,US,United States,NAM,North America,9/25/2022,OXC,Heinrik Hemphrey,On Time,Business,On Time
+460,m6kvQh,Chilton,Easterling,Male,79,China,RAF Bentwaters,GB,United Kingdom,EU,Europe,2/24/2022,BWY,Chilton Easterling,Delayed,Business,On Time
+461,SDIlxU,Rafa,Stelfax,Female,73,New Caledonia,Hassi R'Mel Airport,DZ,Algeria,AF,Africa,9/16/2022,HRM,Rafa Stelfax,Cancelled,Business,On Time
+462,usnzLP,Raul,Mantha,Male,90,Argentina,Sado Airport,JP,Japan,AS,Asia,9/12/2022,SDS,Raul Mantha,Delayed,Business,On Time
+463,dTEj4K,Erena,Driffe,Female,47,South Africa,Tissa Tank Waterdrome,LK,Sri Lanka,AS,Asia,6/20/2022,TTW,Erena Driffe,Delayed,Business,On Time
+464,wuBxIs,Johnnie,Trewman,Male,88,Finland,Anthony Municipal Airport,US,United States,NAM,North America,4/25/2022,ANY,Johnnie Trewman,Cancelled,Business,On Time
+465,9eUeb2,Tripp,Docksey,Male,45,Indonesia,Bellona/Anua Airport,SB,Solomon Islands,OC,Oceania,1/10/2022,BNY,Tripp Docksey,Delayed,Business,On Time
+466,pCbB9d,Jeni,Becker,Female,62,Indonesia,Espinosa Airport,BR,Brazil,SAM,South America,7/31/2022,ESI,Jeni Becker,On Time,Business,On Time
+467,0UhAtm,Freddy,Rides,Male,49,Philippines,Tonghua Sanyuanpu Airport,CN,China,AS,Asia,10/14/2022,TNH,Freddy Rides,On Time,Business,On Time
+468,GggMv5,Petunia,Hanbury-Brown,Female,34,China,Shute Harbour Airport,AU,Australia,OC,Oceania,9/25/2022,JHQ,Petunia Hanbury-Brown,Cancelled,Business,On Time
+469,rrS7W8,Claribel,Backshall,Female,42,France,Aleknagik / New Airport,US,United States,NAM,North America,7/10/2022,WKK,Claribel Backshall,Cancelled,Business,On Time
+470,abSXSM,Stephen,Tettley,Male,57,China,Capurganá Airport,CO,Colombia,SAM,South America,9/21/2022,CPB,Stephen Tettley,Cancelled,Business,On Time
+471,UFpg9h,Moses,Walding,Male,56,China,Charlotte Amalie Harbor Seaplane Base,VI,"Virgin Islands, U.S.",NAM,North America,1/15/2022,SPB,Moses Walding,On Time,Business,On Time
+472,JTbXtH,Isaiah,St Pierre,Male,54,Russia,Mwadui Airport,TZ,"Tanzania, United Republic of",AF,Africa,5/31/2022,MWN,Isaiah St Pierre,Delayed,Business,On Time
+473,6lSPBF,Darcee,Bilbee,Female,54,Canada,Cruzeiro do Sul Airport,BR,Brazil,SAM,South America,12/20/2022,CZS,Darcee Bilbee,On Time,Business,On Time
+474,Zvr806,Brinn,Crankhorn,Female,31,Indonesia,Kirovsk-Apatity Airport,RU,Russian Federation,EU,Europe,11/23/2022,KVK,Brinn Crankhorn,On Time,Business,On Time
+475,ZjJgfw,Shanta,Learmond,Female,61,Philippines,Cheikh Larbi Tébessi Airport,DZ,Algeria,AF,Africa,9/18/2022,TEE,Shanta Learmond,Delayed,Business,On Time
+476,RrTdJK,Nonna,Lownsbrough,Female,56,Russia,Ljubljana Jože Pučnik Airport,SI,Slovenia,EU,Europe,12/7/2022,LJU,Nonna Lownsbrough,On Time,Business,On Time
+477,sIH43d,Giovanna,McKinley,Female,69,France,Land's End Airport,GB,United Kingdom,EU,Europe,2/15/2022,LEQ,Giovanna McKinley,Cancelled,Business,On Time
+478,iGivGa,D'arcy,Carratt,Male,39,Indonesia,Ivanof Bay Seaplane Base,US,United States,NAM,North America,9/30/2022,KIB,D'arcy Carratt,Cancelled,Business,On Time
+479,DJU46z,Clementina,Bernardeschi,Female,37,Yemen,Guriaso (Keraso) Airport,PG,Papua New Guinea,OC,Oceania,1/8/2022,GUE,Clementina Bernardeschi,On Time,Business,On Time
+480,L8HdTO,Batsheva,Baynes,Female,9,China,St. Anthony Airport,CA,Canada,NAM,North America,12/26/2022,YAY,Batsheva Baynes,Cancelled,Business,On Time
+481,sxwMX0,Gabriello,Ellerington,Male,19,Indonesia,Patuxent River Naval Air Station (Trapnell Field),US,United States,NAM,North America,7/20/2022,NHK,Gabriello Ellerington,Delayed,Business,On Time
+482,wlfgVY,Granthem,Ghion,Male,17,China,Maitland Airport,AU,Australia,OC,Oceania,11/5/2022,MTL,Granthem Ghion,Delayed,Business,On Time
+483,eUI0yM,Filmore,Faich,Male,76,Nigeria,Manitouwadge Airport,CA,Canada,NAM,North America,5/3/2022,YMG,Filmore Faich,Cancelled,Business,On Time
+484,9i973T,Joice,Chadbourne,Female,51,Peru,Adıyaman Airport,TR,Turkey,AS,Asia,8/30/2022,ADF,Joice Chadbourne,Delayed,Business,On Time
+485,HXoWFx,Lief,Deaton,Male,81,Argentina,Anderson Regional Airport,US,United States,NAM,North America,10/24/2022,AND,Lief Deaton,On Time,Business,On Time
+486,xQO9jo,Ephrem,Challoner,Male,62,Yemen,Orán Airport,AR,Argentina,SAM,South America,11/8/2022,ORA,Ephrem Challoner,On Time,Business,On Time
+487,33MTLm,Stacee,Dulson,Male,88,Philippines,Cortland County Chase Field,US,United States,NAM,North America,6/26/2022,CTX,Stacee Dulson,On Time,Business,On Time
+488,FotMUg,Channa,Aphale,Female,19,Canada,Jam Airport,IR,"Iran, Islamic Republic of",AS,Asia,5/26/2022,KNR,Channa Aphale,On Time,Business,On Time
+489,ob1cr3,Lon,Doogue,Male,29,Russia,Satwag Airport,PG,Papua New Guinea,OC,Oceania,9/16/2022,SWG,Lon Doogue,Delayed,Business,On Time
+490,uoyxh7,Rex,Jowsey,Male,11,South Korea,Burg Feuerstein Airport,DE,Germany,EU,Europe,4/20/2022,URD,Rex Jowsey,Delayed,Business,On Time
+491,L49UDI,Neall,Zamudio,Male,90,Czech Republic,Sandstone Airport,AU,Australia,OC,Oceania,12/15/2022,NDS,Neall Zamudio,Cancelled,Business,On Time
+492,sddYT9,Mace,Glashby,Male,28,Belarus,Merowe New Airport,SD,Sudan,AF,Africa,4/10/2022,MWE,Mace Glashby,Cancelled,Business,On Time
+493,J0jCNJ,Brett,Levecque,Male,60,Croatia,Dalanzadgad Airport,MN,Mongolia,AS,Asia,9/16/2022,DLZ,Brett Levecque,On Time,Business,On Time
+494,Ex6YCb,Sharline,Tape,Female,76,Kazakhstan,Zhoushuizi Airport,CN,China,AS,Asia,3/17/2022,DLC,Sharline Tape,Delayed,Business,On Time
+495,GVSkmF,Darrel,Diaper,Male,75,Portugal,Zhytomyr Airport,UA,Ukraine,EU,Europe,7/15/2022,ZTR,Darrel Diaper,Delayed,Business,On Time
+496,of4Q6P,Peggie,Stone,Female,11,China,Santa Maria Airport,BR,Brazil,SAM,South America,5/12/2022,AJU,Peggie Stone,Delayed,Business,On Time
+497,dcsdwa,Saw,Osorio,Male,40,China,Likiep Airport,MH,Marshall Islands,OC,Oceania,8/16/2022,LIK,Saw Osorio,On Time,Business,On Time
+498,toRBLN,Kacey,Tilford,Female,69,Poland,Khatgal Airport,MN,Mongolia,AS,Asia,4/11/2022,HTM,Kacey Tilford,On Time,Business,On Time
+499,t8yFp3,Luke,Gottelier,Male,89,Philippines,Western Neb. Rgnl/William B. Heilig Airport,US,United States,NAM,North America,1/9/2022,BFF,Luke Gottelier,On Time,Business,On Time
+500,QRtFcR,Alleyn,Facer,Male,65,China,Indiana County/Jimmy Stewart Fld/ Airport,US,United States,NAM,North America,2/12/2022,IDI,Alleyn Facer,On Time,Business,On Time
+501,mcV9Gl,Cele,Baiden,Female,17,Poland,Dong Tac Airport,VN,Viet Nam,AS,Asia,11/29/2022,TBB,Cele Baiden,Cancelled,Business,On Time
+502,W9bjuk,Rene,Mort,Male,68,Ukraine,Willoughby Lost Nation Municipal Airport,US,United States,NAM,North America,7/21/2022,LNN,Rene Mort,On Time,Business,On Time
+503,x50zPC,Newton,Minchinden,Male,77,Japan,Vista Field,US,United States,NAM,North America,6/29/2022,VSK,Newton Minchinden,On Time,Business,On Time
+504,smEhqt,Franklin,Bentham3,Male,10,Sweden,Palm Springs International Airport,US,United States,NAM,North America,6/2/2022,PSP,Franklin Bentham3,Delayed,Business,On Time
+505,5giuMa,Allyn,Waliszewski,Male,84,Serbia,Bimin Airport,PG,Papua New Guinea,OC,Oceania,8/22/2022,BIZ,Allyn Waliszewski,On Time,Business,On Time
+506,Ehesx2,Angel,Pettko,Male,22,China,Northeast Ohio Regional Airport,US,United States,NAM,North America,12/11/2022,JFN,Angel Pettko,Delayed,Business,On Time
+507,vcJf7b,Clevie,Baynon,Male,80,France,Gage Airport,US,United States,NAM,North America,6/18/2022,GAG,Clevie Baynon,On Time,Business,On Time
+508,eM3iQN,Wallis,Wones,Male,14,Indonesia,Senggo Airport,ID,Indonesia,AS,Asia,8/18/2022,ZEG,Wallis Wones,Delayed,Business,On Time
+509,irS0kG,Allyce,Rouby,Female,77,Portugal,Ahwaz Airport,IR,"Iran, Islamic Republic of",AS,Asia,9/21/2022,AWZ,Allyce Rouby,Delayed,Business,On Time
+510,IUIhgk,Evelina,MacDaid,Female,2,China,Plymouth City Airport,GB,United Kingdom,EU,Europe,11/26/2022,PLH,Evelina MacDaid,Cancelled,Business,On Time
+511,F87LSg,Deedee,Gratten,Female,51,Poland,Ouvéa Airport,NC,New Caledonia,OC,Oceania,4/5/2022,UVE,Deedee Gratten,Cancelled,Business,On Time
+512,LUhT9W,Abbye,Darville,Female,55,Brazil,Pangoa Airport,PG,Papua New Guinea,OC,Oceania,4/28/2022,PGB,Abbye Darville,Cancelled,Business,On Time
+513,Q9oBhG,Lesley,Statefield,Male,49,Indonesia,Kaufana Airport,TO,Tonga,OC,Oceania,7/2/2022,EUA,Lesley Statefield,On Time,Business,On Time
+514,hkXTye,Maitilde,Bridgstock,Female,15,Indonesia,Barranca De Upia Airport,CO,Colombia,SAM,South America,5/19/2022,BAC,Maitilde Bridgstock,Delayed,Business,On Time
+515,yLXAyX,Larissa,Clemenzo,Female,5,Vietnam,RAF Cottesmore,GB,United Kingdom,EU,Europe,6/1/2022,OKH,Larissa Clemenzo,Delayed,Business,On Time
+516,JE4pMN,Matilde,Mouatt,Female,16,France,Aguas Claras Airport,CO,Colombia,SAM,South America,2/8/2022,OCV,Matilde Mouatt,On Time,Business,On Time
+517,CHbFZs,Jori,Baignard,Female,56,France,En Nahud Airport,SD,Sudan,AF,Africa,5/9/2022,NUD,Jori Baignard,On Time,Business,On Time
+518,SeFWWL,Ring,Faughny,Male,43,Philippines,Long Island Airport,PG,Papua New Guinea,OC,Oceania,11/24/2022,LSJ,Ring Faughny,Cancelled,Business,On Time
+519,nLCaZ6,Kalina,Mathen,Female,33,Central African Republic,Köthen Airport,DE,Germany,EU,Europe,1/27/2022,KOQ,Kalina Mathen,Delayed,Business,On Time
+520,3ggxQN,Marisa,Howse,Female,7,United States,Belmonte Airport,BR,Brazil,SAM,South America,8/29/2022,BVM,Marisa Howse,On Time,Business,On Time
+521,GdZl64,Kit,Constance,Male,10,China,Nzagi Airport,AO,Angola,AF,Africa,1/19/2022,NZA,Kit Constance,On Time,Business,On Time
+522,T9EB5E,Sargent,Renachowski,Male,56,China,La Baule-Escoublac Airport,FR,France,EU,Europe,12/15/2022,LBY,Sargent Renachowski,On Time,Business,On Time
+523,40DzY7,Hewitt,Oakwood,Male,71,Peru,Hope Vale Airport,AU,Australia,OC,Oceania,9/17/2022,HPE,Hewitt Oakwood,On Time,Business,On Time
+524,xVNeER,Fernandina,Caress,Female,78,South Africa,Rocky Mountain House Airport,CA,Canada,NAM,North America,7/25/2022,YRM,Fernandina Caress,Cancelled,Business,On Time
+525,KSsj8m,Omero,Peoples,Male,59,Sweden,Nellis Air Force Base,US,United States,NAM,North America,5/20/2022,LSV,Omero Peoples,Delayed,Business,On Time
+526,QsSBn3,Elspeth,Kinzett,Female,49,Indonesia,Pu'er Simao Airport,CN,China,AS,Asia,1/17/2022,SYM,Elspeth Kinzett,On Time,Business,On Time
+527,sQ47lt,Virge,Tyt,Male,62,Indonesia,Ministro Victor Konder International Airport,BR,Brazil,SAM,South America,6/17/2022,NVT,Virge Tyt,On Time,Business,On Time
+528,KyocF1,Abram,Riddlesden,Male,36,Finland,Deputatskiy Airport,RU,Russian Federation,EU,Europe,4/12/2022,DPT,Abram Riddlesden,Cancelled,Business,On Time
+529,tHkpdf,Welbie,Baldwin,Male,9,China,El Encanto Airport,CO,Colombia,SAM,South America,7/12/2022,ECO,Welbie Baldwin,On Time,Business,On Time
+530,GaNXLU,Harper,Vlasov,Male,41,Indonesia,Seymour Johnson Air Force Base,US,United States,NAM,North America,5/16/2022,GSB,Harper Vlasov,Cancelled,Business,On Time
+531,OtUAcJ,Fitz,Harkus,Male,24,Peru,Westerland Sylt Airport,DE,Germany,EU,Europe,2/28/2022,GWT,Fitz Harkus,Delayed,Business,On Time
+532,h3V1Iu,Cletus,Achromov,Male,51,Poland,Minot Air Force Base,US,United States,NAM,North America,12/23/2022,MIB,Cletus Achromov,Cancelled,Business,On Time
+533,kNo1L4,Ethan,Antowski,Male,44,South Korea,"Pattimura Airport, Ambon",ID,Indonesia,AS,Asia,8/19/2022,AMQ,Ethan Antowski,On Time,Business,On Time
+534,Zs5EI6,Rik,Coughlan,Male,69,Sweden,Victoria Airport,CL,Chile,SAM,South America,12/12/2022,ZIC,Rik Coughlan,Cancelled,Business,On Time
+535,SurHeS,Kendall,Goodrich,Male,44,Brazil,Sharana Airstrip,AF,Afghanistan,AS,Asia,6/22/2022,OAS,Kendall Goodrich,Delayed,Business,On Time
+536,JfGaGk,Stevana,Mabee,Female,53,France,Anvik Airport,US,United States,NAM,North America,7/13/2022,ANV,Stevana Mabee,Cancelled,Business,On Time
+537,0iYv0j,Cornell,Carreck,Male,26,Argentina,San Carlos Apache Airport,US,United States,NAM,North America,12/21/2022,GLB,Cornell Carreck,Cancelled,Business,On Time
+538,5joYmi,Valdemar,Marcone,Male,7,Sri Lanka,Mungeranie Airport,AU,Australia,OC,Oceania,8/11/2022,MNE,Valdemar Marcone,Delayed,Business,On Time
+539,M7rhtD,Alleyn,Genn,Male,41,United States,Crane County Airport,US,United States,NAM,North America,1/7/2022,CCG,Alleyn Genn,On Time,Business,On Time
+540,hjKY6z,Vlad,Betteson,Male,23,Albania,Makabana Airport,CG,Congo,AF,Africa,3/11/2022,KMK,Vlad Betteson,Delayed,Business,On Time
+541,WjtgBx,Maria,Tinkham,Female,27,Czech Republic,Kuri Airport,PG,Papua New Guinea,OC,Oceania,2/20/2022,KUQ,Maria Tinkham,Delayed,Business,On Time
+542,CQmxOq,Leshia,Sweetenham,Female,18,Afghanistan,Sibu Airport,MY,Malaysia,AS,Asia,7/21/2022,SBW,Leshia Sweetenham,On Time,Business,On Time
+543,ZwD4vl,Daria,Feron,Female,75,Thailand,Corumbá International Airport,BR,Brazil,SAM,South America,3/27/2022,CMG,Daria Feron,Cancelled,Business,On Time
+544,Ln5AOI,Wash,Itshak,Male,43,China,Sawan Airport,PK,Pakistan,AS,Asia,4/24/2022,RZS,Wash Itshak,Cancelled,Business,On Time
+545,o57ZFY,Emmy,Tapsell,Female,25,Croatia,Zilfi Airport,SA,Saudi Arabia,AS,Asia,5/18/2022,ZUL,Emmy Tapsell,Delayed,Business,On Time
+546,8wSKE9,Hillery,Roke,Male,21,Mongolia,Lebakeng Airport,LS,Lesotho,AF,Africa,9/8/2022,LEF,Hillery Roke,Delayed,Business,On Time
+547,SDEniz,Anna-diane,Gosnay,Female,28,Philippines,El Nouzha Airport,EG,Egypt,AF,Africa,4/28/2022,ALY,Anna-diane Gosnay,On Time,Business,On Time
+548,40mcWS,Val,Bonas,Female,42,Poland,Masvingo International Airport,ZW,Zimbabwe,AF,Africa,6/5/2022,MVZ,Val Bonas,Delayed,Business,On Time
+549,kZf3E4,Renata,Fishbourne,Female,82,Tunisia,Erzurum International Airport,TR,Turkey,AS,Asia,6/11/2022,ERZ,Renata Fishbourne,Delayed,Business,On Time
+550,O6a6Tc,Smitty,Wrangle,Male,70,Croatia,Naval Station Mayport (Admiral David L. Mcdonald Field),US,United States,NAM,North America,9/7/2022,NRB,Smitty Wrangle,Delayed,Business,On Time
+551,tI4nje,Monroe,Gudd,Male,13,South Africa,Ghat Airport,LY,Libya,AF,Africa,6/15/2022,GHT,Monroe Gudd,Cancelled,Business,On Time
+552,KoLKKU,Jamaal,De-Ville,Male,81,Russia,Gdańsk Lech Wałęsa Airport,PL,Poland,EU,Europe,12/5/2022,GDN,Jamaal De-Ville,Delayed,Business,On Time
+553,YBGe3c,Sylvester,Lea,Male,51,China,Xiamen Gaoqi International Airport,CN,China,AS,Asia,9/19/2022,XMN,Sylvester Lea,Cancelled,Business,On Time
+554,CxzvKu,Zared,Gallego,Male,39,Germany,Magan Airport,RU,Russian Federation,EU,Europe,7/9/2022,GYG,Zared Gallego,Delayed,Business,On Time
+555,v7kOCe,Gianna,Gowen,Female,45,China,Lawrence County Airpark,US,United States,NAM,North America,3/7/2022,HTW,Gianna Gowen,On Time,Business,On Time
+556,AbSraZ,Janenna,Goozee,Female,80,United States,New Stuyahok Airport,US,United States,NAM,North America,4/15/2022,KNW,Janenna Goozee,Delayed,Business,On Time
+557,CHRnKL,Ros,Finnimore,Female,51,Russia,Black Tickle Airport,CA,Canada,NAM,North America,10/21/2022,YBI,Ros Finnimore,On Time,Business,On Time
+558,0jTnGr,Joeann,Kopman,Female,18,China,Sir Seretse Khama International Airport,BW,Botswana,AF,Africa,8/15/2022,GBE,Joeann Kopman,On Time,Business,On Time
+559,HgAJCD,Curr,Barbara,Male,26,Guinea-Bissau,Grissom Air Reserve Base,US,United States,NAM,North America,3/27/2022,GUS,Curr Barbara,Cancelled,Business,On Time
+560,Zr7OaQ,Isabeau,Libbe,Female,74,Venezuela,Passikudah Helipad,LK,Sri Lanka,AS,Asia,5/8/2022,PQD,Isabeau Libbe,Delayed,Business,On Time
+561,OZfK00,Roddy,Bach,Male,77,Brazil,Fréjus Airport,FR,France,EU,Europe,12/8/2022,FRJ,Roddy Bach,On Time,Business,On Time
+562,qTskqE,Nicolai,Sharrock,Male,78,Greece,Fallon Municipal Airport,US,United States,NAM,North America,1/23/2022,FLX,Nicolai Sharrock,Delayed,Business,On Time
+563,GrURIf,Brigit,Davidsohn,Female,85,China,Platinum Airport,US,United States,NAM,North America,9/10/2022,PTU,Brigit Davidsohn,Delayed,Business,On Time
+564,Z6mUMA,Melesa,Argo,Female,17,Philippines,Adolfo Suárez Madrid–Barajas Airport,ES,Spain,EU,Europe,8/19/2022,MAD,Melesa Argo,Delayed,Business,On Time
+565,HGslo3,Benny,MacAndreis,Male,65,France,Ciudad Real Central Airport,ES,Spain,EU,Europe,10/16/2022,CQM,Benny MacAndreis,On Time,Business,On Time
+566,BXTEN6,Sebastiano,Shingler,Male,83,Uganda,Greater Kankakee Airport,US,United States,NAM,North America,7/29/2022,IKK,Sebastiano Shingler,On Time,Business,On Time
+567,FDvSk5,Itch,Zarfai,Male,1,China,Mvuu Camp Airport,MW,Malawi,AF,Africa,9/30/2022,VUU,Itch Zarfai,Delayed,Business,On Time
+568,n7v7m2,Bertha,Faughnan,Female,73,Poland,Mettel Field,US,United States,NAM,North America,12/16/2022,CEV,Bertha Faughnan,On Time,Business,On Time
+569,BDh0Az,Alysa,Hadwen,Female,31,Mali,Cochise County Airport,US,United States,NAM,North America,10/8/2022,CWX,Alysa Hadwen,Cancelled,Business,On Time
+570,cex8wv,Foster,Trew,Male,42,Philippines,Peppimenarti Airport,AU,Australia,OC,Oceania,10/23/2022,PEP,Foster Trew,Delayed,Business,On Time
+571,QG8KE8,Whitney,Hewins,Female,63,South Africa,Rabil Airport,CV,Cabo Verde,AF,Africa,12/25/2022,BVC,Whitney Hewins,On Time,Business,On Time
+572,h0BxKH,Durward,Grove,Male,23,China,Moshoeshoe I International Airport,LS,Lesotho,AF,Africa,3/24/2022,MSU,Durward Grove,On Time,Business,On Time
+573,k1M1KO,Shayne,Tinkler,Female,41,Portugal,Twente Airport,NL,Netherlands,EU,Europe,5/7/2022,ENS,Shayne Tinkler,Delayed,Business,On Time
+574,L1ZBXS,Anthea,Blodget,Female,90,Indonesia,LTS Pulau Redang Airport,MY,Malaysia,AS,Asia,3/28/2022,RDN,Anthea Blodget,Delayed,Business,On Time
+575,X6wpMt,Henka,Clavering,Female,1,Albania,Novo Progresso Airport,BR,Brazil,SAM,South America,7/29/2022,NPR,Henka Clavering,On Time,Business,On Time
+576,P0MloP,Charmain,Genike,Female,39,Indonesia,Liupanshui Yuezhao Airport,CN,China,AS,Asia,10/1/2022,LPF,Charmain Genike,On Time,Business,On Time
+577,bZ53Ge,Zonnya,Grigorian,Female,70,Peru,Macau International Airport,MO,Macao,AS,Asia,5/17/2022,MFM,Zonnya Grigorian,Delayed,Business,On Time
+578,VVDcBx,Edee,Fullwood,Female,75,United States,Andapa Airport,MG,Madagascar,AF,Africa,9/23/2022,ZWA,Edee Fullwood,Delayed,Business,On Time
+579,o7IMlC,Maegan,MacRinn,Female,77,Paraguay,Arxan Yi'ershi Airport,CN,China,AS,Asia,6/24/2022,YIE,Maegan MacRinn,Delayed,Business,On Time
+580,8odCfY,Agathe,Wildman,Female,80,China,Tumling Tar Airport,NP,Nepal,AS,Asia,2/16/2022,TMI,Agathe Wildman,On Time,Business,On Time
+581,lgyDZo,Flss,Keenlyside,Female,64,China,Wilbarger County Airport,US,United States,NAM,North America,6/26/2022,WIB,Flss Keenlyside,On Time,Business,On Time
+582,TxcM43,Dietrich,Olivera,Male,72,Suriname,Rustaq Airport,OM,Oman,AS,Asia,8/13/2022,MNH,Dietrich Olivera,Cancelled,Business,On Time
+583,SFGmd6,Renie,Cordery,Female,34,China,Golmud Airport,CN,China,AS,Asia,8/14/2022,GOQ,Renie Cordery,On Time,Business,On Time
+584,02cYKz,Lissa,Moynihan,Female,10,Portugal,San Rafael Airport,CL,Chile,SAM,South America,2/4/2022,LOB,Lissa Moynihan,On Time,Business,On Time
+585,VNQCMW,Meris,Colter,Female,32,China,Mesa Del Rey Airport,US,United States,NAM,North America,11/21/2022,KIC,Meris Colter,Delayed,Business,On Time
+586,zOu7YO,Meggy,Shovell,Female,42,China,Biliau Airport,PG,Papua New Guinea,OC,Oceania,9/8/2022,BIJ,Meggy Shovell,Delayed,Business,On Time
+587,cKXuXk,Dean,Hillock,Male,34,Indonesia,Majkin Airport,MH,Marshall Islands,OC,Oceania,10/26/2022,MJE,Dean Hillock,Delayed,Business,On Time
+588,yyUC4t,Clara,Robbie,Female,24,Egypt,Juan H White Airport,CO,Colombia,SAM,South America,1/3/2022,CAQ,Clara Robbie,Delayed,Business,On Time
+589,QVQu8U,Gwenette,Stiell,Female,59,Argentina,River Cess Airport/Heliport,LR,Liberia,AF,Africa,1/1/2022,RVC,Gwenette Stiell,Delayed,Business,On Time
+590,hrpQmH,Arline,Gabler,Female,5,France,Bonriki International Airport,KI,Kiribati,OC,Oceania,7/1/2022,TRW,Arline Gabler,Cancelled,Business,On Time
+591,zsr4bT,Cordey,Tomczykiewicz,Female,44,United States,Syamsudin Noor Airport,ID,Indonesia,AS,Asia,9/26/2022,BDJ,Cordey Tomczykiewicz,Cancelled,Business,On Time
+592,VtfcMh,Daria,Vile,Female,3,China,Nanki Shirahama Airport,JP,Japan,AS,Asia,10/19/2022,SHM,Daria Vile,Cancelled,Business,On Time
+593,F32053,Micky,Jaqueme,Male,63,China,Sarzana-Luni Air Base,IT,Italy,EU,Europe,9/13/2022,QLP,Micky Jaqueme,Cancelled,Business,On Time
+594,e9njT1,Zenia,Craw,Female,57,Afghanistan,Van Ferit Melen Airport,TR,Turkey,AS,Asia,1/4/2022,VAN,Zenia Craw,Cancelled,Business,On Time
+595,ubPe7k,Jeramey,Lowrance,Male,23,Ukraine,Rand Airport,ZA,South Africa,AF,Africa,12/28/2022,QRA,Jeramey Lowrance,Delayed,Business,On Time
+596,2j7PZv,Evered,Cutmore,Male,86,Palestinian Territory,Tehachapi Municipal Airport,US,United States,NAM,North America,9/10/2022,TSP,Evered Cutmore,Delayed,Business,On Time
+597,99UFjd,Cyril,McLoney,Male,12,Ivory Coast,Sehonghong Airport,LS,Lesotho,AF,Africa,8/9/2022,SHK,Cyril McLoney,On Time,Business,On Time
+598,SzfrCX,Reuben,Aronstam,Male,64,Philippines,Nantucket Memorial Airport,US,United States,NAM,North America,2/22/2022,ACK,Reuben Aronstam,Cancelled,Business,On Time
+599,aA2iTM,Silvano,Derbyshire,Male,48,Poland,San Juan De Uraba Airport,CO,Colombia,SAM,South America,7/16/2022,SJR,Silvano Derbyshire,Cancelled,Business,On Time
+600,gMfrd3,Ardenia,January,Female,3,Russia,Cordillo Downs Airport,AU,Australia,OC,Oceania,10/23/2022,ODL,Ardenia January,Cancelled,Business,On Time
+601,8eAsir,Pen,Askaw,Female,18,France,Necochea Airport,AR,Argentina,SAM,South America,8/7/2022,NEC,Pen Askaw,Cancelled,Business,On Time
+602,G6sXPD,Cinnamon,Levett,Female,41,China,Hawke's Bay Airport,NZ,New Zealand,OC,Oceania,5/9/2022,NPE,Cinnamon Levett,On Time,Business,On Time
+603,NUy3sU,Aggi,Iredell,Female,12,France,Kaoma Airport,ZM,Zambia,AF,Africa,8/9/2022,KMZ,Aggi Iredell,Delayed,Business,On Time
+604,axBbaw,Ringo,Willas,Male,63,Indonesia,Churchill Airport,CA,Canada,NAM,North America,3/5/2022,YYQ,Ringo Willas,On Time,Business,On Time
+605,Vddzqe,Sutherland,Born,Male,18,Ukraine,South Goulburn Is Airport,AU,Australia,OC,Oceania,9/29/2022,GBL,Sutherland Born,Delayed,Business,On Time
+606,Ii4nwU,Ignacius,Basler,Male,8,Nigeria,Nakhon Phanom Airport,TH,Thailand,AS,Asia,11/3/2022,KOP,Ignacius Basler,Delayed,Business,On Time
+607,1YkxID,Nicoli,Mockford,Female,62,Iran,Sayaboury Airport,LA,Lao People's Democratic Republic,AS,Asia,9/27/2022,ZBY,Nicoli Mockford,Delayed,Business,On Time
+608,VCLm1w,Cherilynn,Gagin,Female,23,Canada,Bumbar Airport,CD,"Congo, The Democratic Republic of the",AF,Africa,5/21/2022,BMB,Cherilynn Gagin,On Time,Business,On Time
+609,t4Zx2k,Wadsworth,Walkingshaw,Male,29,China,Zadar Airport,HR,Croatia,EU,Europe,8/5/2022,ZAD,Wadsworth Walkingshaw,Delayed,Business,On Time
+610,wYbKpj,Ruby,Andrews,Male,22,Pakistan,Cowell Airport,AU,Australia,OC,Oceania,5/7/2022,CCW,Ruby Andrews,Delayed,Business,On Time
+611,Appp2v,Brodie,Kleinstub,Male,82,Indonesia,Coulter Field,US,United States,NAM,North America,9/13/2022,CFD,Brodie Kleinstub,Delayed,Business,On Time
+612,CMOMEW,Morry,Jankovsky,Male,4,Brazil,Kerikeri Airport,NZ,New Zealand,OC,Oceania,12/16/2022,KKE,Morry Jankovsky,Cancelled,Business,On Time
+613,tDq7ov,Datha,Skehens,Female,60,Poland,St. Peter-Ording Airport,DE,Germany,EU,Europe,5/11/2022,PSH,Datha Skehens,Cancelled,Business,On Time
+614,olYL3M,Cobb,Garaghan,Male,22,Russia,Danilo Atienza Air Base,PH,Philippines,AS,Asia,4/3/2022,SGL,Cobb Garaghan,On Time,Business,On Time
+615,WxFG15,Filmer,Jesson,Male,47,Czech Republic,Taba International Airport,EG,Egypt,AS,Asia,12/9/2022,TCP,Filmer Jesson,On Time,Business,On Time
+616,pkdrkc,Florry,Adamthwaite,Female,12,Philippines,Ibo Airport,MZ,Mozambique,AF,Africa,3/27/2022,IBO,Florry Adamthwaite,Delayed,Business,On Time
+617,CjAY9o,Valene,Megarry,Female,90,Indonesia,Broome International Airport,AU,Australia,OC,Oceania,5/31/2022,BME,Valene Megarry,On Time,Business,On Time
+618,qmZBJg,Barbette,Eagell,Female,2,Brazil,Powell River Airport,CA,Canada,NAM,North America,10/18/2022,YPW,Barbette Eagell,Cancelled,Business,On Time
+619,L6avsV,Elvera,Irnys,Female,78,Syria,RAF Lakenheath,GB,United Kingdom,EU,Europe,9/28/2022,LKZ,Elvera Irnys,Delayed,Business,On Time
+620,2eSzLQ,Cloe,Cheverell,Female,79,China,Islay Airport,GB,United Kingdom,EU,Europe,8/19/2022,ILY,Cloe Cheverell,Delayed,Business,On Time
+621,rwAPSm,Afton,Haney`,Female,64,China,Pensacola Regional Airport,US,United States,NAM,North America,12/23/2022,PNS,Afton Haney`,On Time,Business,On Time
+622,7luMXK,Clay,Bundock,Male,38,Indonesia,Banz Airport,PG,Papua New Guinea,OC,Oceania,7/18/2022,BNZ,Clay Bundock,Delayed,Business,On Time
+623,ba8mUI,Cora,Malin,Female,31,Ukraine,Taichung Ching Chuang Kang Airport,TW,"Taiwan, Province of China",AS,Asia,12/21/2022,RMQ,Cora Malin,On Time,Business,On Time
+624,ZoGyIz,Darbee,Dominka,Male,70,Indonesia,St Petersburg Clearwater International Airport,US,United States,NAM,North America,5/9/2022,PIE,Darbee Dominka,On Time,Business,On Time
+625,QjbMSa,Rodd,Greson,Male,56,China,Sahiwal Airport,PK,Pakistan,AS,Asia,7/23/2022,SWN,Rodd Greson,Cancelled,Business,On Time
+626,QQOjW0,Olivie,Sharpley,Female,51,Afghanistan,False Pass Airport,US,United States,NAM,North America,11/4/2022,KFP,Olivie Sharpley,On Time,Business,On Time
+627,wrS3Ei,Chadd,Laverenz,Male,56,Russia,Humberto Delgado Airport (Lisbon Portela Airport),PT,Portugal,EU,Europe,5/19/2022,LIS,Chadd Laverenz,Delayed,Business,On Time
+628,Xewpz6,Benji,Growcott,Male,18,Indonesia,Hattiesburg Laurel Regional Airport,US,United States,NAM,North America,1/3/2022,PIB,Benji Growcott,On Time,Business,On Time
+629,gkTuQv,Saunderson,Saturley,Male,55,China,Kerama Airport,JP,Japan,AS,Asia,3/5/2022,KJP,Saunderson Saturley,Delayed,Business,On Time
+630,vGDtns,Alvan,Laste,Male,35,Jamaica,Cabo Frio Airport,BR,Brazil,SAM,South America,8/10/2022,CFB,Alvan Laste,On Time,Business,On Time
+631,CQOnJj,Beth,Kitchin,Female,25,Palestinian Territory,Abreojos Airport,MX,Mexico,NAM,North America,8/8/2022,AJS,Beth Kitchin,Cancelled,Business,On Time
+632,YjrUta,Quentin,Bondley,Male,56,Indonesia,Zhigansk Airport,RU,Russian Federation,AS,Asia,9/7/2022,ZIX,Quentin Bondley,Cancelled,Business,On Time
+633,HOKEYY,Vanni,Davydkov,Female,62,Poland,Frank Wiley Field,US,United States,NAM,North America,9/9/2022,MLS,Vanni Davydkov,On Time,Business,On Time
+634,YAFD5n,Henry,Grafhom,Male,36,South Korea,Wellington International Airport,NZ,New Zealand,OC,Oceania,4/6/2022,WLG,Henry Grafhom,Cancelled,Business,On Time
+635,FNQhBn,Daniella,Segeswoeth,Female,1,Malaysia,Cut Bank International Airport,US,United States,NAM,North America,8/11/2022,CTB,Daniella Segeswoeth,On Time,Business,On Time
+636,nQR2Fy,Ced,Murtell,Male,19,China,Sept-Îles Airport,CA,Canada,NAM,North America,10/8/2022,YZV,Ced Murtell,On Time,Business,On Time
+637,rxkh0B,Fay,Raxworthy,Female,40,China,Hutchinson County Airport,US,United States,NAM,North America,12/25/2022,BGD,Fay Raxworthy,Delayed,Business,On Time
+638,5Wu1q7,Kial,Bestiman,Female,29,Russia,Mid Delta Regional Airport,US,United States,NAM,North America,10/10/2022,GLH,Kial Bestiman,Cancelled,Business,On Time
+639,RftSPc,Chicky,Lovelock,Male,89,China,Cologne Bonn Airport,DE,Germany,EU,Europe,1/27/2022,CGN,Chicky Lovelock,Cancelled,Business,On Time
+640,ehZ7eO,Penny,MacMickan,Female,90,Russia,Nouméa Magenta Airport,NC,New Caledonia,OC,Oceania,2/22/2022,GEA,Penny MacMickan,Delayed,Business,On Time
+641,mwPLZT,Thorndike,Bartlet,Male,90,China,Ogden Hinckley Airport,US,United States,NAM,North America,2/18/2022,OGD,Thorndike Bartlet,On Time,Business,On Time
+642,SJM3NW,Aindrea,Cazin,Female,45,Indonesia,Timmins/Victor M. Power,CA,Canada,NAM,North America,6/5/2022,YTS,Aindrea Cazin,Cancelled,Business,On Time
+643,aZXnYs,Orv,Cawthery,Male,65,Canada,Cartierville Airport,CA,Canada,NAM,North America,9/30/2022,YCV,Orv Cawthery,Cancelled,Business,On Time
+644,L8QXI3,Kimmi,Gleadle,Female,40,Argentina,Vadsø Airport,NO,Norway,EU,Europe,11/27/2022,VDS,Kimmi Gleadle,On Time,Business,On Time
+645,8hRFFa,Aldus,MacDuffie,Male,24,Indonesia,Siwo Airport,VU,Vanuatu,OC,Oceania,12/7/2022,EAE,Aldus MacDuffie,Delayed,Business,On Time
+646,z6TRLE,Clem,Wyborn,Male,61,Japan,Tinian International Airport,MP,Northern Mariana Islands,OC,Oceania,4/4/2022,TIQ,Clem Wyborn,On Time,Business,On Time
+647,ooXlin,Benjamin,Drover,Male,74,Serbia,Bay City Municipal Airport,US,United States,NAM,North America,2/16/2022,BBC,Benjamin Drover,Cancelled,Business,On Time
+648,GWeLhV,Gigi,Boyles,Female,21,Poland,Lugano Airport,CH,Switzerland,EU,Europe,1/14/2022,LUG,Gigi Boyles,On Time,Business,On Time
+649,trQdaC,Barbe,Kinney,Female,17,Syria,Punia Airport,CD,"Congo, The Democratic Republic of the",AF,Africa,2/18/2022,PUN,Barbe Kinney,Cancelled,Business,On Time
+650,j01KjX,Lindon,Fautley,Male,3,Poland,Akjoujt Airport,MR,Mauritania,AF,Africa,11/22/2022,AJJ,Lindon Fautley,Cancelled,Business,On Time
+651,Z7i0To,Tonye,Schoffel,Female,56,Norway,Kitoi Bay Seaplane Base,US,United States,NAM,North America,10/23/2022,KKB,Tonye Schoffel,Cancelled,Business,On Time
+652,0tRQbY,Abbe,Isted,Female,53,China,Cacoal Airport,BR,Brazil,SAM,South America,8/30/2022,OAL,Abbe Isted,Cancelled,Business,On Time
+653,va6EPM,Rossy,Frankish,Male,51,China,Roanoke–Blacksburg Regional Airport,US,United States,NAM,North America,4/25/2022,ROA,Rossy Frankish,Delayed,Business,On Time
+654,KJ7wjR,Kelvin,Yeardsley,Male,74,Sweden,Moanda Airport,GA,Gabon,AF,Africa,7/18/2022,MFF,Kelvin Yeardsley,Delayed,Business,On Time
+655,yKDgYc,Tiebold,Lamperti,Male,78,Russia,Duncan Town Airport,BS,Bahamas,NAM,North America,4/17/2022,DCT,Tiebold Lamperti,Cancelled,Business,On Time
+656,xzYk1q,Kath,Korejs,Female,66,Canada,Chinchilla Airport,AU,Australia,OC,Oceania,12/17/2022,CCL,Kath Korejs,On Time,Business,On Time
+657,cYqNHH,Bronny,Sefton,Male,89,Czech Republic,Komatsu Airport,JP,Japan,AS,Asia,2/17/2022,KMQ,Bronny Sefton,On Time,Business,On Time
+658,K4hhru,Neda,Schroter,Female,3,Germany,Klagenfurt Airport,AT,Austria,EU,Europe,12/30/2022,KLU,Neda Schroter,On Time,Business,On Time
+659,KNmyFJ,Farleigh,Brunnen,Male,90,Russia,Kamur Airport,ID,Indonesia,AS,Asia,9/11/2022,KCD,Farleigh Brunnen,Cancelled,Business,On Time
+660,9cLs9Z,Wanda,Lief,Female,78,Mexico,Sardar Vallabhbhai Patel International Airport,IN,India,AS,Asia,10/6/2022,AMD,Wanda Lief,Delayed,Business,On Time
+661,kUpopd,Adore,Girke,Female,23,Saint Lucia,Indian Mountain LRRS Airport,US,United States,NAM,North America,7/25/2022,UTO,Adore Girke,Delayed,Business,On Time
+662,nX947g,Akim,Bugg,Male,85,Indonesia,Lomé-Tokoin Airport,TG,Togo,AF,Africa,8/10/2022,LFW,Akim Bugg,Cancelled,Business,On Time
+663,MNKFwG,Neala,Gumm,Female,49,China,Itokama Airport,PG,Papua New Guinea,OC,Oceania,6/28/2022,ITK,Neala Gumm,On Time,Business,On Time
+664,QXu0kA,Alika,Mateiko,Female,81,China,Kanainj Airport,PG,Papua New Guinea,OC,Oceania,11/27/2022,KNE,Alika Mateiko,On Time,Business,On Time
+665,AfAErC,Mallory,Greenshiels,Female,51,Kazakhstan,Bhadrapur Airport,NP,Nepal,AS,Asia,4/17/2022,BDP,Mallory Greenshiels,Cancelled,Business,On Time
+666,mq0TcU,Jinny,Brounfield,Female,41,Belarus,Orange-Caritat (BA 115) Air Base,FR,France,EU,Europe,1/18/2022,XOG,Jinny Brounfield,Cancelled,Business,On Time
+667,YqlyqH,Alvinia,Maruszewski,Female,13,China,Colorado Creek Airport,US,United States,NAM,North America,2/7/2022,KCR,Alvinia Maruszewski,Delayed,Business,On Time
+668,pTGVYC,Aguistin,Forsyde,Male,2,China,Ten. Cel. Aviador César Bombonato Airport,BR,Brazil,SAM,South America,3/28/2022,UDI,Aguistin Forsyde,Delayed,Business,On Time
+669,39Tqj6,Nolie,Gatiss,Female,20,Russia,Clinton Creek Airport,CA,Canada,NAM,North America,12/23/2022,YLM,Nolie Gatiss,Cancelled,Business,On Time
+670,bdysPm,Lizette,De Andisie,Female,44,Israel,Guymon Municipal Airport,US,United States,NAM,North America,9/2/2022,GUY,Lizette De Andisie,On Time,Business,On Time
+671,82FzRb,Ashley,Caudle,Male,81,Sweden,Sintang(Susilo) Airport,ID,Indonesia,AS,Asia,2/5/2022,SQG,Ashley Caudle,Delayed,Business,On Time
+672,idmL7X,Fitzgerald,Cuthbert,Male,67,Mozambique,Sarasota Bradenton International Airport,US,United States,NAM,North America,11/30/2022,SRQ,Fitzgerald Cuthbert,Delayed,Business,On Time
+673,QcQsDn,Caralie,Billanie,Female,59,Argentina,Tehachapi Municipal Airport,US,United States,NAM,North America,7/9/2022,TSP,Caralie Billanie,On Time,Business,On Time
+674,T1Vzaa,Lind,Kovacs,Male,62,China,Logan-Cache Airport,US,United States,NAM,North America,8/14/2022,LGU,Lind Kovacs,Delayed,Business,On Time
+675,dJ6iQe,Daven,Marchant,Male,2,Indonesia,Lakeland-Noble F. Lee Memorial field,US,United States,NAM,North America,5/31/2022,ARV,Daven Marchant,Cancelled,Business,On Time
+676,06VAWv,Ayn,Feacham,Female,16,Brazil,Fasa Airport,IR,"Iran, Islamic Republic of",AS,Asia,1/18/2022,FAZ,Ayn Feacham,Delayed,Business,On Time
+677,ENVwKV,Barri,Veal,Male,9,Indonesia,"Rewa Airport, Chorhata, REWA",IN,India,AS,Asia,9/2/2022,REW,Barri Veal,Delayed,Business,On Time
+678,bphqUt,Ardelis,Sagrott,Female,88,Ukraine,Jiri Airport,NP,Nepal,AS,Asia,11/22/2022,JIR,Ardelis Sagrott,Delayed,Business,On Time
+679,gfOMRL,Siward,Foukx,Male,32,Bangladesh,Fort Yukon Airport,US,United States,NAM,North America,2/7/2022,FYU,Siward Foukx,Delayed,Business,On Time
+680,2VVTSS,Jannel,Somerton,Female,75,China,Marawaka Airport,PG,Papua New Guinea,OC,Oceania,2/12/2022,MWG,Jannel Somerton,Delayed,Business,On Time
+681,tACxwZ,Bernard,Collett,Male,57,China,Windsor Airport,CA,Canada,NAM,North America,5/26/2022,YQG,Bernard Collett,Cancelled,Business,On Time
+682,NVYtg8,Hunfredo,Siggins,Male,71,Uzbekistan,Windorah Airport,AU,Australia,OC,Oceania,6/17/2022,WNR,Hunfredo Siggins,Delayed,Business,On Time
+683,EBPEWm,Rakel,Vargas,Female,79,Canada,Outer Skerries Airport,GB,United Kingdom,EU,Europe,11/18/2022,OUK,Rakel Vargas,Delayed,Business,On Time
+684,OS96ft,Gloriana,Ottewill,Female,49,Sweden,Buta Zega Airport,CD,"Congo, The Democratic Republic of the",AF,Africa,8/1/2022,BZU,Gloriana Ottewill,On Time,Business,On Time
+685,PgYzws,Oswell,Danford,Male,12,Brazil,Inukjuak Airport,CA,Canada,NAM,North America,11/20/2022,YPH,Oswell Danford,On Time,Business,On Time
+686,hqdBgr,Niven,Axelbee,Male,80,China,Waldronaire Airport,US,United States,NAM,North America,7/31/2022,WDN,Niven Axelbee,Cancelled,Business,On Time
+687,3DP2Fs,Binky,Croisdall,Male,23,China,Tselserleg Airport,MN,Mongolia,AS,Asia,8/16/2022,TSZ,Binky Croisdall,Cancelled,Business,On Time
+688,HjBLFd,Calla,Rapport,Female,81,Nicaragua,Lamerd Airport,IR,"Iran, Islamic Republic of",AS,Asia,6/15/2022,LFM,Calla Rapport,Cancelled,Business,On Time
+689,3YlAnG,Giffer,Upstone,Male,73,China,Huangyan Luqiao Airport,CN,China,AS,Asia,6/17/2022,HYN,Giffer Upstone,On Time,Business,On Time
+690,RlR60N,Josias,Carstairs,Male,9,Czech Republic,Shimla Airport,IN,India,AS,Asia,1/13/2022,SLV,Josias Carstairs,On Time,Business,On Time
+691,5yFklS,Alfy,Yu,Male,48,Indonesia,Rocha Airport,UY,Uruguay,SAM,South America,1/12/2022,RCH,Alfy Yu,Delayed,Business,On Time
+692,II6rah,Jannelle,Riseley,Female,48,Indonesia,Winston Field,US,United States,NAM,North America,8/2/2022,SNK,Jannelle Riseley,Cancelled,Business,On Time
+693,9PrAeJ,Albina,Stranger,Female,9,Croatia,Zachar Bay Seaplane Base,US,United States,NAM,North America,11/12/2022,KZB,Albina Stranger,Delayed,Business,On Time
+694,sIEez1,Dela,Kitchingman,Female,52,Zambia,Anthony Municipal Airport,US,United States,NAM,North America,3/18/2022,ANY,Dela Kitchingman,Cancelled,Business,On Time
+695,XvJG2M,Gothart,Denmead,Male,90,Indonesia,Limon International Airport,CR,Costa Rica,NAM,North America,5/20/2022,LIO,Gothart Denmead,Cancelled,Business,On Time
+696,H4nzul,Georgianna,Krollmann,Female,5,Portugal,Indagen Airport,PG,Papua New Guinea,OC,Oceania,3/9/2022,IDN,Georgianna Krollmann,Delayed,Business,On Time
+697,d2obq1,Mychal,Kibbee,Male,9,China,Zaranj Airport,AF,Afghanistan,AS,Asia,10/23/2022,ZAJ,Mychal Kibbee,Cancelled,Business,On Time
+698,PdvnCd,Juieta,Daville,Female,26,Philippines,Silistra Polkovnik Lambrinovo Air Base,BG,Bulgaria,EU,Europe,3/25/2022,SLS,Juieta Daville,Delayed,Business,On Time
+699,o2GAhZ,Norbie,Kefford,Male,51,China,Paiela Airport,PG,Papua New Guinea,OC,Oceania,11/17/2022,PLE,Norbie Kefford,Delayed,Business,On Time
+700,S77oxy,Ailina,Dhillon,Female,7,Thailand,Mekoryuk Airport,US,United States,NAM,North America,11/3/2022,MYU,Ailina Dhillon,Delayed,Business,On Time
+701,UQvdkW,Hillary,Coleyshaw,Male,39,Iran,Poum Airport,NC,New Caledonia,OC,Oceania,5/23/2022,PUV,Hillary Coleyshaw,Cancelled,Business,On Time
+702,sccOID,Tomlin,Daughtery,Male,5,France,Gabala International Airport,AZ,Azerbaijan,AS,Asia,5/5/2022,GBB,Tomlin Daughtery,Cancelled,Business,On Time
+703,TFjMgQ,Luce,Eassom,Female,46,Indonesia,Wanigela Airport,PG,Papua New Guinea,OC,Oceania,11/1/2022,AGL,Luce Eassom,Cancelled,Business,On Time
+704,mr3oxT,Edmon,Killingworth,Male,71,Russia,Norfolk Island International Airport,NF,Norfolk Island,OC,Oceania,7/1/2022,NLK,Edmon Killingworth,On Time,Business,On Time
+705,L4Z9If,Gasparo,Pittem,Male,27,Nigeria,Al-Bough Airport,YE,Yemen,AS,Asia,12/16/2022,BUK,Gasparo Pittem,Cancelled,Business,On Time
+706,YAqTPN,Jobyna,Sore,Female,79,Afghanistan,Ellisras Matimba Airport,ZA,South Africa,AF,Africa,9/24/2022,ELL,Jobyna Sore,Cancelled,Business,On Time
+707,61ISGK,Oralie,Halfhead,Female,70,Indonesia,Mc Entire Joint National Guard Base,US,United States,NAM,North America,8/20/2022,MMT,Oralie Halfhead,Delayed,Business,On Time
+708,QP7qvH,Buckie,Ivoshin,Male,14,Thailand,Gwalior Airport,IN,India,AS,Asia,4/19/2022,GWL,Buckie Ivoshin,Delayed,Business,On Time
+709,c5WiFB,Shepperd,Tattersdill,Male,13,Norway,Madeira Airport,PT,Portugal,EU,Europe,9/20/2022,FNC,Shepperd Tattersdill,On Time,Business,On Time
+710,XjArTs,Dennison,Churn,Male,10,Russia,Ulan-Ude Airport (Mukhino),RU,Russian Federation,AS,Asia,2/4/2022,UUD,Dennison Churn,Delayed,Business,On Time
+711,IedE0l,Andie,Darko,Male,28,Turkmenistan,Aribinda Airport,BF,Burkina Faso,AF,Africa,7/20/2022,XAR,Andie Darko,On Time,Business,On Time
+712,zXCzxR,Giulio,Polden,Male,76,Sweden,Lastourville Airport,GA,Gabon,AF,Africa,4/21/2022,LTL,Giulio Polden,On Time,Business,On Time
+713,JnGSJY,Jeannie,Ajean,Female,24,Indonesia,Aek Godang Airport,ID,Indonesia,AS,Asia,1/3/2022,AEG,Jeannie Ajean,On Time,Business,On Time
+714,DdmofF,Kyla,Scouse,Female,53,Philippines,Indagen Airport,PG,Papua New Guinea,OC,Oceania,4/4/2022,IDN,Kyla Scouse,Cancelled,Business,On Time
+715,7U7TIZ,Alexis,Gasgarth,Male,65,Russia,Ubatuba Airport,BR,Brazil,SAM,South America,1/24/2022,UBT,Alexis Gasgarth,Delayed,Business,On Time
+716,hbEyjg,Raddy,Ormonde,Male,87,China,Arapahoe Municipal Airport,US,United States,NAM,North America,6/25/2022,AHF,Raddy Ormonde,Delayed,Business,On Time
+717,C6thbk,Constantin,Romanetti,Male,28,Sweden,Beaver County Airport,US,United States,NAM,North America,5/15/2022,BFP,Constantin Romanetti,Delayed,Business,On Time
+718,HqYIR2,Dore,Coleiro,Female,88,China,Cascavel Airport,BR,Brazil,SAM,South America,8/28/2022,CAC,Dore Coleiro,Delayed,Business,On Time
+719,waCcop,Elmer,Drover,Male,75,Tanzania,Honiara International Airport,SB,Solomon Islands,OC,Oceania,10/9/2022,HIR,Elmer Drover,Cancelled,Business,On Time
+720,zjteoZ,Shirlene,Jaskiewicz,Female,43,North Korea,Lobatse Airport,BW,Botswana,AF,Africa,1/4/2022,LOQ,Shirlene Jaskiewicz,On Time,Business,On Time
+721,EE8GGd,Judas,Watterson,Male,34,Peru,RAF Wyton,GB,United Kingdom,EU,Europe,3/20/2022,QUY,Judas Watterson,Cancelled,Business,On Time
+722,8eyj90,Hardy,Gerardi,Male,55,Philippines,Kagi Airport,PG,Papua New Guinea,OC,Oceania,12/19/2022,KGW,Hardy Gerardi,Cancelled,Business,On Time
+723,PyzQJ4,Liv,Roback,Female,3,United States,Athens Ben Epps Airport,US,United States,NAM,North America,4/1/2022,AHN,Liv Roback,Cancelled,Business,On Time
+724,sY4HhC,Korella,Capoun,Female,41,Philippines,Pastos Bons Airport,BR,Brazil,SAM,South America,6/19/2022,0,Korella Capoun,On Time,Business,On Time
+725,rcW5mz,Marj,Yegorkin,Female,8,Japan,Wiarton Airport,CA,Canada,NAM,North America,11/8/2022,YVV,Marj Yegorkin,On Time,Business,On Time
+726,Z2n6on,Ofelia,Petrovsky,Female,81,Mongolia,Immokalee Regional Airport,US,United States,NAM,North America,10/19/2022,IMM,Ofelia Petrovsky,Delayed,Business,On Time
+727,6Grlie,Vidovik,Delves,Male,46,Czech Republic,New Bedford Regional Airport,US,United States,NAM,North America,4/28/2022,EWB,Vidovik Delves,On Time,Business,On Time
+728,0XYbUw,Rooney,Fear,Male,84,Colombia,Port Gentil Airport,GA,Gabon,AF,Africa,10/27/2022,POG,Rooney Fear,Cancelled,Business,On Time
+729,TrY2WC,Shane,Burgoyne,Male,2,United States,Chapleau Airport,CA,Canada,NAM,North America,7/7/2022,YLD,Shane Burgoyne,Cancelled,Business,On Time
+730,yrAELY,Pebrook,Hanse,Male,84,Portugal,Warukin Airport,ID,Indonesia,AS,Asia,9/9/2022,TJG,Pebrook Hanse,Delayed,Business,On Time
+731,7kFhBR,Percy,Barthrop,Male,58,Guatemala,Amman-Marka International Airport,JO,Jordan,AS,Asia,4/10/2022,ADJ,Percy Barthrop,Cancelled,Business,On Time
+732,ZZ1dfg,Hunt,Geerling,Male,82,France,Bardufoss Airport,NO,Norway,EU,Europe,3/18/2022,BDU,Hunt Geerling,On Time,Business,On Time
+733,Jfqh6T,Hirsch,Harland,Male,23,Peru,Hope Vale Airport,AU,Australia,OC,Oceania,8/26/2022,HPE,Hirsch Harland,Cancelled,Business,On Time
+734,4jYnHy,Shep,Pass,Male,76,Japan,Stevens Village Airport,US,United States,NAM,North America,2/9/2022,SVS,Shep Pass,On Time,Business,On Time
+735,rJGEfN,Ted,Davidovsky,Male,18,Guatemala,Pulau Tioman Airport,MY,Malaysia,AS,Asia,10/31/2022,TOD,Ted Davidovsky,Cancelled,Business,On Time
+736,kGg8IG,Latisha,Dobey,Female,64,Burkina Faso,Malda Airport,IN,India,AS,Asia,6/12/2022,LDA,Latisha Dobey,Cancelled,Business,On Time
+737,A5tLNi,Kristel,Kensy,Female,4,United States,San Sebastian Airport,ES,Spain,EU,Europe,9/7/2022,EAS,Kristel Kensy,Cancelled,Business,On Time
+738,WLYs1Z,Davina,MacGibbon,Female,1,Japan,Richmond International Airport,US,United States,NAM,North America,12/19/2022,RIC,Davina MacGibbon,Delayed,Business,On Time
+739,hLKPXU,Sylvia,Heyward,Female,16,Malaysia,Middle Georgia Regional Airport,US,United States,NAM,North America,10/14/2022,MCN,Sylvia Heyward,On Time,Business,On Time
+740,6RuZ3w,Carlye,Cawdron,Female,37,Finland,Fort Smith Airport,CA,Canada,NAM,North America,6/3/2022,YSM,Carlye Cawdron,On Time,Business,On Time
+741,3nCm6t,Antonius,McCourt,Male,84,China,Bella Coola Airport,CA,Canada,NAM,North America,7/15/2022,QBC,Antonius McCourt,On Time,Business,On Time
+742,cv1KLh,Bronny,Paute,Male,60,Philippines,Cannon Air Force Base,US,United States,NAM,North America,4/1/2022,CVS,Bronny Paute,Cancelled,Business,On Time
+743,KVpV3R,Carrol,Springthorp,Male,64,China,Bob Hope Airport,US,United States,NAM,North America,11/27/2022,BUR,Carrol Springthorp,On Time,Business,On Time
+744,3KHuYT,Rogers,Papps,Male,60,Albania,Tikehau Airport,PF,French Polynesia,OC,Oceania,4/10/2022,TIH,Rogers Papps,Delayed,Business,On Time
+745,8LpFPl,Filbert,Melloi,Male,87,Indonesia,Georgetown Airport,AU,Australia,OC,Oceania,4/4/2022,GTT,Filbert Melloi,Cancelled,Business,On Time
+746,fX0Piu,Thorndike,Whiteland,Male,4,Russia,Buin Airport,PG,Papua New Guinea,OC,Oceania,8/22/2022,UBI,Thorndike Whiteland,On Time,Business,On Time
+747,xta5tY,Carrie,Vlasin,Female,74,China,Wick Airport,GB,United Kingdom,EU,Europe,6/21/2022,WIC,Carrie Vlasin,Cancelled,Business,On Time
+748,zafANb,Salomone,Abbess,Male,81,Jordan,Loring Seaplane Base,US,United States,NAM,North America,11/10/2022,WLR,Salomone Abbess,On Time,Business,On Time
+749,Xd7ZeF,Elwood,Fonteyne,Male,22,Indonesia,Lambarene Airport,GA,Gabon,AF,Africa,3/6/2022,LBQ,Elwood Fonteyne,Delayed,Business,On Time
+750,MonaQO,Hort,Seary,Male,12,Philippines,Akure Airport,NG,Nigeria,AF,Africa,10/24/2022,AKR,Hort Seary,Delayed,Business,On Time
+751,D3ocQN,Whitney,Branson,Female,22,Iran,Mekele Airport,ET,Ethiopia,AF,Africa,9/28/2022,MQX,Whitney Branson,Cancelled,Business,On Time
+752,VFVgge,Tobe,Rosenstock,Male,62,United States,RAF Northolt,GB,United Kingdom,EU,Europe,10/31/2022,NHT,Tobe Rosenstock,On Time,Business,On Time
+753,sgobTP,Dew,Pock,Male,17,Belarus,Lethbridge County Airport,CA,Canada,NAM,North America,1/31/2022,YQL,Dew Pock,On Time,Business,On Time
+754,QdE1tL,Obed,Rawstorne,Male,11,Czech Republic,Ein Yahav Airfield,IL,Israel,AS,Asia,7/22/2022,EIY,Obed Rawstorne,Delayed,Business,On Time
+755,bsmcOE,Corbin,Jedraszczyk,Male,75,Czech Republic,Stevens Village Airport,US,United States,NAM,North America,3/12/2022,SVS,Corbin Jedraszczyk,Cancelled,Business,On Time
+756,Zko0Mi,Annamarie,Davydochkin,Female,61,Laos,Shaikh Zaid Airport,PK,Pakistan,AS,Asia,7/27/2022,RYK,Annamarie Davydochkin,Delayed,Business,On Time
+757,dOQvaL,Jemmie,Wrathmall,Female,27,China,Rennell/Tingoa Airport,SB,Solomon Islands,OC,Oceania,8/12/2022,RNL,Jemmie Wrathmall,On Time,Business,On Time
+758,0DWkhM,Emmalynne,Woolard,Female,49,New Zealand,Osmanabad Airport,IN,India,AS,Asia,9/7/2022,OMN,Emmalynne Woolard,Cancelled,Business,On Time
+759,rMQEZn,Flin,MacGilpatrick,Male,48,Peru,La Guaira Airport,VE,"Venezuela, Bolivarian Republic of",SAM,South America,7/23/2022,LAG,Flin MacGilpatrick,On Time,Business,On Time
+760,thEkRv,Britta,Ardron,Female,28,Indonesia,Warracknabeal Airport,AU,Australia,OC,Oceania,11/20/2022,WKB,Britta Ardron,Delayed,Business,On Time
+761,svqahq,Maury,Fitkin,Male,5,Japan,El Alto International Airport,BO,"Bolivia, Plurinational State of",SAM,South America,11/30/2022,LPB,Maury Fitkin,Delayed,Business,On Time
+762,e8T2XI,My,Dutnall,Male,3,China,Futuna Airport,VU,Vanuatu,OC,Oceania,1/27/2022,FTA,My Dutnall,Cancelled,Business,On Time
+763,CXPrAk,Sigismundo,Faiers,Male,66,Philippines,Decatur HI-Way Airfield,US,United States,NAM,North America,1/18/2022,DCR,Sigismundo Faiers,Delayed,Business,On Time
+764,4lA6x0,Ted,Simcox,Female,31,Netherlands,Marion Municipal Airport,US,United States,NAM,North America,1/25/2022,MNN,Ted Simcox,Delayed,Business,On Time
+765,50j4Ns,Carmine,Erb,Female,79,Indonesia,Cozumel International Airport,MX,Mexico,NAM,North America,12/8/2022,CZM,Carmine Erb,Cancelled,Business,On Time
+766,rP1Xg4,Georgia,Hodcroft,Female,65,China,Morristown Municipal Airport,US,United States,NAM,North America,9/14/2022,MMU,Georgia Hodcroft,Cancelled,Business,On Time
+767,l8ZqkK,Joycelin,Rowbrey,Female,65,China,Durango La Plata County Airport,US,United States,NAM,North America,6/11/2022,DRO,Joycelin Rowbrey,On Time,Business,On Time
+768,BSRZoq,Lucio,Bassham,Male,68,Russia,Mesa Del Rey Airport,US,United States,NAM,North America,10/19/2022,KIC,Lucio Bassham,Cancelled,Business,On Time
+769,7GD9er,Glenine,Winning,Female,33,Sweden,Brig. Lysias Augusto Rodrigues Airport,BR,Brazil,SAM,South America,6/19/2022,CLN,Glenine Winning,Cancelled,Business,On Time
+770,GrLe13,Blanca,Mustin,Female,48,Indonesia,Topeka Regional Airport - Forbes Field,US,United States,NAM,North America,1/1/2022,FOE,Blanca Mustin,On Time,Business,On Time
+771,D5ZK3s,Grantley,Camm,Male,44,Indonesia,Mtwara Airport,TZ,"Tanzania, United Republic of",AF,Africa,11/22/2022,MYW,Grantley Camm,On Time,Business,On Time
+772,M6TH8l,Muhammad,Furbank,Male,2,France,Viru Harbour Airstrip,SB,Solomon Islands,OC,Oceania,2/2/2022,VIU,Muhammad Furbank,Delayed,Business,On Time
+773,V4HUiY,Ardisj,Goodrich,Female,11,Albania,Ohkay Owingeh Airport,US,United States,NAM,North America,9/21/2022,ESO,Ardisj Goodrich,Cancelled,Business,On Time
+774,yHFY8V,Sheppard,Balkwill,Male,21,China,Bergen Airport Flesland,NO,Norway,EU,Europe,11/27/2022,BGO,Sheppard Balkwill,Cancelled,Business,On Time
+775,9tYijf,Calvin,Godwyn,Male,25,China,Gerardo Tobar López Airport,CO,Colombia,SAM,South America,10/9/2022,BUN,Calvin Godwyn,On Time,Business,On Time
+776,eFZb2Y,Durward,Bennike,Male,8,Russia,Timber Creek Airport,AU,Australia,OC,Oceania,2/12/2022,TBK,Durward Bennike,On Time,Business,On Time
+777,HprbCJ,Phillipe,Foxen,Male,82,Russia,Kambuaya Airport,ID,Indonesia,AS,Asia,10/7/2022,KBX,Phillipe Foxen,Cancelled,Business,On Time
+778,2YAqDu,Herc,Taffs,Male,17,China,Avalon Airport,AU,Australia,OC,Oceania,7/28/2022,AVV,Herc Taffs,Delayed,Business,On Time
+779,WdyyHw,Richart,Maddinon,Male,78,Afghanistan,Tribhuvan International Airport,NP,Nepal,AS,Asia,11/2/2022,KTM,Richart Maddinon,On Time,Business,On Time
+780,LCUE4A,Claybourne,Inold,Male,9,China,Palmas del Mar Airstrip,PR,Puerto Rico,NAM,North America,1/20/2022,PPD,Claybourne Inold,On Time,Business,On Time
+781,TWIOI6,Marlowe,Chagg,Male,67,Canada,Stella Maris Airport,BS,Bahamas,NAM,North America,4/17/2022,SML,Marlowe Chagg,Delayed,Business,On Time
+782,461YEa,Lorenza,Spiniello,Female,5,Dominican Republic,Neumünster Airport,DE,Germany,EU,Europe,6/21/2022,EUM,Lorenza Spiniello,Cancelled,Business,On Time
+783,foawIc,Gayla,Minghetti,Female,82,Iran,Tamana Island Airport,KI,Kiribati,OC,Oceania,5/1/2022,TMN,Gayla Minghetti,Cancelled,Business,On Time
+784,hzEw8P,Corena,Gowen,Female,11,China,Ely Airport Yelland Field,US,United States,NAM,North America,9/17/2022,ELY,Corena Gowen,On Time,Business,On Time
+785,UT5ZZU,Hew,Alekhov,Male,59,China,Treviso-Sant'Angelo Airport,IT,Italy,EU,Europe,4/7/2022,TSF,Hew Alekhov,Cancelled,Business,On Time
+786,YuLCd1,Pearce,Casali,Male,1,Ireland,Hector Silva Airstrip,BZ,Belize,NAM,North America,8/8/2022,BCV,Pearce Casali,Cancelled,Business,On Time
+787,YagJYn,Jasper,Akaster,Male,1,Poland,Del Bajío International Airport,MX,Mexico,NAM,North America,10/20/2022,BJX,Jasper Akaster,Cancelled,Business,On Time
+788,kEBGic,Tiena,Leaf,Female,69,China,Jinja Airport,UG,Uganda,AF,Africa,7/20/2022,JIN,Tiena Leaf,On Time,Business,On Time
+789,HpI7gn,Timmy,Menichino,Female,58,Poland,Brunette Downs Airport,AU,Australia,OC,Oceania,7/18/2022,BTD,Timmy Menichino,On Time,Business,On Time
+790,8zlNg1,Wilbur,Grangier,Male,15,Indonesia,Valladolid Airport,ES,Spain,EU,Europe,10/22/2022,VLL,Wilbur Grangier,Cancelled,Business,On Time
+791,59ty6k,Cris,Youngs,Female,48,China,Lawrence County Airpark,US,United States,NAM,North America,5/17/2022,HTW,Cris Youngs,Delayed,Business,On Time
+792,S8QMfg,Erma,Lomasna,Female,83,Greece,Columbia Metropolitan Airport,US,United States,NAM,North America,5/25/2022,CAE,Erma Lomasna,Cancelled,Business,On Time
+793,dC4C1m,Ahmad,Leedal,Male,51,Russia,Eugenio Maria De Hostos Airport,PR,Puerto Rico,NAM,North America,10/15/2022,MAZ,Ahmad Leedal,Cancelled,Business,On Time
+794,fUBqRi,Dan,Pareman,Male,90,Indonesia,Jefferson City Memorial Airport,US,United States,NAM,North America,8/12/2022,JEF,Dan Pareman,Cancelled,Business,On Time
+795,fFdBd9,Agosto,Chiverton,Male,64,Thailand,Wuhan Tianhe International Airport,CN,China,AS,Asia,9/26/2022,WUH,Agosto Chiverton,Delayed,Business,On Time
+796,iaMAob,Kinny,Farryn,Male,74,Indonesia,Bakel Airport,SN,Senegal,AF,Africa,12/26/2022,BXE,Kinny Farryn,On Time,Business,On Time
+797,CIHNuV,Preston,Rochelle,Male,30,China,Sultan Azlan Shah Airport,MY,Malaysia,AS,Asia,4/15/2022,IPH,Preston Rochelle,Cancelled,Business,On Time
+798,4Mox2R,Riobard,Squibbes,Male,8,China,Phaplu Airport,NP,Nepal,AS,Asia,8/17/2022,PPL,Riobard Squibbes,Cancelled,Business,On Time
+799,Djt2K3,Barny,Elan,Male,72,China,Nantes Atlantique Airport,FR,France,EU,Europe,2/1/2022,NTE,Barny Elan,On Time,Business,On Time
+800,uDAUOI,Rosabelle,Easun,Female,25,China,Huntsville International Carl T Jones Field,US,United States,NAM,North America,12/1/2022,HSV,Rosabelle Easun,Delayed,Business,On Time
+801,DHRf3x,Jamima,Volkers,Female,57,Honduras,Tusi AHP (Hunter Liggett) Heliport,US,United States,NAM,North America,3/21/2022,HGT,Jamima Volkers,On Time,Business,On Time
+802,WA2DpX,Pegeen,Clementet,Female,44,China,Luang Phabang International Airport,LA,Lao People's Democratic Republic,AS,Asia,1/3/2022,LPQ,Pegeen Clementet,Cancelled,Business,On Time
+803,kLV5oN,Tracey,Rickell,Female,44,China,Çıldır Airport,TR,Turkey,AS,Asia,8/10/2022,CII,Tracey Rickell,Cancelled,Business,On Time
+804,y8Cfi6,Flin,Buttwell,Male,25,China,Zonguldak Airport,TR,Turkey,AS,Asia,12/13/2022,ONQ,Flin Buttwell,Delayed,Business,On Time
+805,AlSSjy,Del,Goldstein,Male,4,Portugal,Ampanihy Airport,MG,Madagascar,AF,Africa,3/29/2022,AMP,Del Goldstein,Delayed,Business,On Time
+806,1XuT06,Nathanial,Smallpeice,Male,77,Libya,José Leonardo Chirinos Airport,VE,"Venezuela, Bolivarian Republic of",SAM,South America,2/19/2022,CZE,Nathanial Smallpeice,Delayed,Business,On Time
+807,k9xRcG,Kerr,Guinane,Male,68,Indonesia,Biskra Airport,DZ,Algeria,AF,Africa,6/7/2022,BSK,Kerr Guinane,Cancelled,Business,On Time
+808,hgsNM0,Giana,Aldren,Female,5,Indonesia,Nanjing Lukou Airport,CN,China,AS,Asia,12/15/2022,NKG,Giana Aldren,Delayed,Business,On Time
+809,tGf4om,Maximilien,Bezant,Male,21,Azerbaijan,La Baule-Escoublac Airport,FR,France,EU,Europe,1/2/2022,LBY,Maximilien Bezant,Delayed,Business,On Time
+810,vHent6,Karlik,Bertot,Male,90,Finland,Butare Airport,RW,Rwanda,AF,Africa,8/9/2022,BTQ,Karlik Bertot,Delayed,Business,On Time
+811,pjO4mu,Felipa,Nizet,Female,54,Indonesia,Roy Hurd Memorial Airport,US,United States,NAM,North America,5/30/2022,MIF,Felipa Nizet,Cancelled,Business,On Time
+812,b0A3ad,Ceil,Gozard,Female,12,Armenia,Lamezia Terme Airport,IT,Italy,EU,Europe,9/1/2022,SUF,Ceil Gozard,Cancelled,Business,On Time
+813,KAiTA9,Rawley,Baurerich,Male,81,France,Falcone–Borsellino Airport,IT,Italy,EU,Europe,12/17/2022,PMO,Rawley Baurerich,On Time,Business,On Time
+814,xSENH2,Barbabas,Deekes,Male,87,China,Coveñas Airport,CO,Colombia,SAM,South America,9/17/2022,CVE,Barbabas Deekes,On Time,Business,On Time
+815,1Fc0mJ,Milty,Clemmensen,Male,14,Ivory Coast,Kaadedhdhoo Airport,MV,Maldives,AS,Asia,6/29/2022,KDM,Milty Clemmensen,Delayed,Business,On Time
+816,EZnK6u,Addi,Footitt,Female,38,Zambia,Olsobip Airport,PG,Papua New Guinea,OC,Oceania,7/13/2022,OLQ,Addi Footitt,Delayed,Business,On Time
+817,kVkaKJ,Paco,Birks,Male,45,Indonesia,Gangneung Airport (K-18),KR,"Korea, Republic of",AS,Asia,2/19/2022,KAG,Paco Birks,Delayed,Business,On Time
+818,3lCR6q,Neala,Tacey,Female,15,Mauritius,Beersheba (Teyman) Airport,IL,Israel,AS,Asia,10/21/2022,BEV,Neala Tacey,Delayed,Business,On Time
+819,VfXpLT,Lawrence,Bolderstone,Male,87,Syria,Latina Air Base,IT,Italy,EU,Europe,6/16/2022,QLT,Lawrence Bolderstone,Cancelled,Business,On Time
+820,LYdV9c,Michal,Dhennin,Female,47,Philippines,Itapetinga Airport,BR,Brazil,SAM,South America,1/4/2022,QIT,Michal Dhennin,On Time,Business,On Time
+821,N55SUz,Jerry,Leman,Male,52,Philippines,Ambatondrazaka Airport,MG,Madagascar,AF,Africa,12/6/2022,WAM,Jerry Leman,Cancelled,Business,On Time
+822,93QYUY,Alaine,Jaye,Female,38,Guatemala,Sawan Airport,PK,Pakistan,AS,Asia,4/6/2022,RZS,Alaine Jaye,On Time,Business,On Time
+823,Npcp21,Kevyn,MacCaughan,Female,68,Russia,Param Airport,PG,Papua New Guinea,OC,Oceania,9/13/2022,PPX,Kevyn MacCaughan,On Time,Business,On Time
+824,OcfUxA,Ludvig,Kelcey,Male,46,China,Rif Airport,IS,Iceland,EU,Europe,6/25/2022,OLI,Ludvig Kelcey,On Time,Business,On Time
+825,YRmTTC,Samuele,Lobell,Male,2,Indonesia,Barra do Garças Airport,BR,Brazil,SAM,South America,9/11/2022,BPG,Samuele Lobell,Delayed,Business,On Time
+826,uMrTH6,Petronilla,Risbrough,Female,77,Indonesia,Bukhovtsi Airfield,BG,Bulgaria,EU,Europe,7/19/2022,TGV,Petronilla Risbrough,Cancelled,Business,On Time
+827,s51xAh,Tanney,MacCarter,Male,43,China,El Fasher Airport,SD,Sudan,AF,Africa,4/4/2022,ELF,Tanney MacCarter,On Time,Business,On Time
+828,BZUnIc,Darrell,Devin,Male,31,Portugal,Manono Airport,CD,"Congo, The Democratic Republic of the",AF,Africa,9/29/2022,MNO,Darrell Devin,Cancelled,Business,On Time
+829,4C0gjd,Rhodie,Le Galle,Female,66,Russia,General Enrique Mosconi Airport,AR,Argentina,SAM,South America,4/24/2022,TTG,Rhodie Le Galle,On Time,Business,On Time
+830,Ce7CNH,Abby,Maslin,Male,37,Greece,Kithira Airport,GR,Greece,EU,Europe,11/2/2022,KIT,Abby Maslin,Delayed,Business,On Time
+831,F4jnPL,Merrick,Neames,Male,75,Indonesia,Northern Aroostook Regional Airport,US,United States,NAM,North America,10/31/2022,WFK,Merrick Neames,Delayed,Business,On Time
+832,oNVufu,Cozmo,Jillins,Male,40,Finland,Palmarito Airport,VE,"Venezuela, Bolivarian Republic of",SAM,South America,6/17/2022,PTM,Cozmo Jillins,Delayed,Business,On Time
+833,m0XxE9,Barri,Barrim,Male,32,Canada,Jackpot Airport/Hayden Field,US,United States,NAM,North America,8/13/2022,KPT,Barri Barrim,On Time,Business,On Time
+834,krp68m,Sofia,Gaymar,Female,72,Ukraine,Stockholm-Arlanda Airport,SE,Sweden,EU,Europe,12/11/2022,ARN,Sofia Gaymar,Delayed,Business,On Time
+835,PXbfdY,Amy,Castard,Female,34,Philippines,Libertador Gral D Jose De San Martin Airport,AR,Argentina,SAM,South America,7/9/2022,PSS,Amy Castard,Cancelled,Business,On Time
+836,DdN3ia,Philly,Charpin,Female,29,Brazil,Jönköping Airport,SE,Sweden,EU,Europe,11/26/2022,JKG,Philly Charpin,Cancelled,Business,On Time
+837,h475d0,Danell,Bannerman,Female,50,United States,Jodhpur Airport,IN,India,AS,Asia,2/8/2022,JDH,Danell Bannerman,On Time,Business,On Time
+838,7XHP7I,Skipp,Andrez,Male,27,Czech Republic,Nullabor Motel Airport,AU,Australia,OC,Oceania,8/16/2022,NUR,Skipp Andrez,Cancelled,Business,On Time
+839,m4ulM9,Zara,Armytage,Female,66,Netherlands,Half Moon Bay Airport,US,United States,NAM,North America,3/26/2022,HAF,Zara Armytage,Delayed,Business,On Time
+840,QxLrDD,Obadiah,Brabham,Male,40,Vietnam,L M Clayton Airport,US,United States,NAM,North America,10/3/2022,OLF,Obadiah Brabham,Cancelled,Business,On Time
+841,tAr8Pl,Bette,Kubik,Female,80,Colombia,Kolwezi Airport,CD,"Congo, The Democratic Republic of the",AF,Africa,5/14/2022,KWZ,Bette Kubik,On Time,Business,On Time
+842,04feAx,Christye,Caddens,Female,9,Philippines,Vagar Airport,FO,Faroe Islands,EU,Europe,6/29/2022,FAE,Christye Caddens,Delayed,Business,On Time
+843,XioVri,Kandy,Baylie,Female,22,Honduras,Fangatau Airport,PF,French Polynesia,OC,Oceania,5/20/2022,FGU,Kandy Baylie,Delayed,Business,On Time
+844,xdJKyU,Carmella,Hadlow,Female,23,Indonesia,Lathrop Wells Airport / Jackass Aeropark,US,United States,NAM,North America,1/14/2022,LTH,Carmella Hadlow,Delayed,Business,On Time
+845,Pb3Rms,Dmitri,Readett,Male,44,China,Auvergne Airport,AU,Australia,OC,Oceania,12/8/2022,AVG,Dmitri Readett,On Time,Business,On Time
+846,tDHlnC,Concettina,Bulcock,Female,31,Philippines,Cat Cay Airport,BS,Bahamas,NAM,North America,2/21/2022,CXY,Concettina Bulcock,On Time,Business,On Time
+847,sO29P8,Zak,Riddles,Male,15,North Korea,San Luis Valley Regional Bergman Field,US,United States,NAM,North America,2/6/2022,ALS,Zak Riddles,Cancelled,Business,On Time
+848,BlKaFl,Barnabas,Currier,Male,41,Ghana,Maya-Maya Airport,CG,Congo,AF,Africa,7/29/2022,BZV,Barnabas Currier,Cancelled,Business,On Time
+849,ebqUlj,Berrie,Jancy,Female,1,Portugal,Rome State Airport,US,United States,NAM,North America,8/2/2022,REO,Berrie Jancy,Delayed,Business,On Time
+850,sM8Pif,Harold,Scarfe,Male,70,Indonesia,Mayor PNP Nancy Flores Paucar Airport,PE,Peru,SAM,South America,1/1/2022,MZA,Harold Scarfe,Delayed,Business,On Time
+851,GBgvMR,Daune,Mathely,Female,68,China,Tucson International Airport,US,United States,NAM,North America,8/12/2022,TUS,Daune Mathely,Cancelled,Business,On Time
+852,PYzSw6,Roldan,Blaszkiewicz,Male,33,Philippines,Lastourville Airport,GA,Gabon,AF,Africa,9/25/2022,LTL,Roldan Blaszkiewicz,On Time,Business,On Time
+853,E2b9dZ,Cleavland,O'Fairy,Male,46,Germany,Fazenda Vassoural Airport,BR,Brazil,SAM,South America,2/22/2022,0,Cleavland O'Fairy,Delayed,Business,On Time
+854,fmaWyi,Wenonah,Clover,Female,62,Russia,Limbunya Airport,AU,Australia,OC,Oceania,12/24/2022,LIB,Wenonah Clover,Cancelled,Business,On Time
+855,rwcsMq,Noelyn,Curbishley,Female,22,Spain,Tambillos Airport,CL,Chile,SAM,South America,5/14/2022,COW,Noelyn Curbishley,Delayed,Business,On Time
+856,NlJ3io,Keri,O'Dea,Female,69,China,Moyale Airport,ET,Ethiopia,AF,Africa,3/19/2022,MYS,Keri O'Dea,On Time,Business,On Time
+857,hcaLwZ,Correy,Aldrin,Male,80,China,Agostinho Neto Airport,CV,Cabo Verde,AF,Africa,8/5/2022,NTO,Correy Aldrin,Cancelled,Business,On Time
+858,4q0p43,Rachael,Kersley,Female,57,Croatia,Linz Hörsching Airport,AT,Austria,EU,Europe,7/29/2022,LNZ,Rachael Kersley,Cancelled,Business,On Time
+859,0Caj7m,Gibb,Snoddy,Male,48,Croatia,Kaunas International Airport,LT,Lithuania,EU,Europe,6/7/2022,KUN,Gibb Snoddy,Cancelled,Business,On Time
+860,BcZEdT,Harper,Mullenger,Male,28,Indonesia,Sandstone Airport,AU,Australia,OC,Oceania,1/3/2022,NDS,Harper Mullenger,Delayed,Business,On Time
+861,sifAR0,Georgie,Kilcullen,Male,68,Yemen,Springdale Municipal Airport,US,United States,NAM,North America,10/11/2022,SPZ,Georgie Kilcullen,Cancelled,Business,On Time
+862,BkqSbc,Hayes,Martinson,Male,5,United States,Reading Regional Carl A Spaatz Field,US,United States,NAM,North America,6/25/2022,RDG,Hayes Martinson,Cancelled,Business,On Time
+863,DCFQ6r,Gwenore,Liles,Female,72,Portugal,Hazyview Airport,ZA,South Africa,AF,Africa,1/17/2022,HZV,Gwenore Liles,Cancelled,Business,On Time
+864,QzwCeq,Adara,Kydde,Female,61,Armenia,Oslo Gardermoen Airport,NO,Norway,EU,Europe,6/20/2022,OSL,Adara Kydde,On Time,Business,On Time
+865,3xjVRm,Olva,Broszkiewicz,Female,44,Indonesia,Persian Gulf International Airport,IR,"Iran, Islamic Republic of",AS,Asia,10/25/2022,PGU,Olva Broszkiewicz,Delayed,Business,On Time
+866,GRAJWL,Nathalie,McUre,Female,73,Somalia,Sullivan Bay Seaplane Base,CA,Canada,NAM,North America,1/31/2022,YTG,Nathalie McUre,On Time,Business,On Time
+867,GXPfV4,Willabella,Chellenham,Female,52,Poland,Kosipe Airport,PG,Papua New Guinea,OC,Oceania,11/24/2022,KSP,Willabella Chellenham,On Time,Business,On Time
+868,kQB3Ja,Royal,Crayk,Male,41,Honduras,Rif Airport,IS,Iceland,EU,Europe,9/21/2022,OLI,Royal Crayk,Delayed,Business,On Time
+869,dWTfXI,Alonso,Cardenosa,Male,58,Peru,Spichenkovo Airport,RU,Russian Federation,EU,Europe,1/29/2022,NOZ,Alonso Cardenosa,On Time,Business,On Time
+870,rQyvgk,Kayne,Kilpatrick,Male,68,Iran,Clinton Regional Airport,US,United States,NAM,North America,8/4/2022,CLK,Kayne Kilpatrick,Cancelled,Business,On Time
+871,rQMML7,Thatcher,Oldland,Male,26,Indonesia,Zonalnoye Airport,RU,Russian Federation,AS,Asia,4/25/2022,ZZO,Thatcher Oldland,Delayed,Business,On Time
+872,iHLPxB,Sara,Arrigucci,Female,87,Argentina,Bella Yella Airport,LR,Liberia,AF,Africa,5/10/2022,BYL,Sara Arrigucci,Cancelled,Business,On Time
+873,Zd3YbV,Guglielmo,Lerer,Male,26,Colombia,Ibo Airport,MZ,Mozambique,AF,Africa,7/27/2022,IBO,Guglielmo Lerer,On Time,Business,On Time
+874,8PN0cY,Madge,Onge,Female,16,Russia,Moreton Airport,AU,Australia,OC,Oceania,8/12/2022,MET,Madge Onge,Cancelled,Business,On Time
+875,kfWVjT,Lynn,Hassard,Male,19,Thailand,Ruby Airport,US,United States,NAM,North America,12/23/2022,RBY,Lynn Hassard,On Time,Business,On Time
+876,dMAKbW,Shoshanna,Kamiyama,Female,67,Portugal,Graciosa Airport,PT,Portugal,EU,Europe,9/11/2022,GRW,Shoshanna Kamiyama,On Time,Business,On Time
+877,nHsxnB,Kenn,Sheber,Male,68,Libya,Whitsunday Island Airport,AU,Australia,OC,Oceania,10/21/2022,WSY,Kenn Sheber,On Time,Business,On Time
+878,br8MUU,Garrek,Brookton,Male,16,Thailand,Coleman Municipal Airport,US,United States,NAM,North America,4/26/2022,COM,Garrek Brookton,On Time,Business,On Time
+879,mu9yyW,Angy,Buckett,Female,33,Indonesia,Jutigalpa airport,HN,Honduras,NAM,North America,10/21/2022,JUT,Angy Buckett,Cancelled,Business,On Time
+880,T06PKp,Gabey,Rushbrooke,Female,8,France,Chuuk International Airport,FM,"Micronesia, Federated States of",OC,Oceania,11/9/2022,TKK,Gabey Rushbrooke,Delayed,Business,On Time
+881,vrVOYZ,Fifine,Rillstone,Female,56,United States,Lekhwair Airport,OM,Oman,AS,Asia,2/21/2022,LKW,Fifine Rillstone,Cancelled,Business,On Time
+882,QC47zs,Drusy,Coulthard,Female,69,Kiribati,Ramstein Air Base,DE,Germany,EU,Europe,2/21/2022,RMS,Drusy Coulthard,On Time,Business,On Time
+883,5g8BAs,Georgetta,Mayor,Female,53,Japan,Takhli Airport,TH,Thailand,AS,Asia,6/15/2022,TKH,Georgetta Mayor,Cancelled,Business,On Time
+884,SWE5vv,Cassie,Echelle,Female,13,China,Carson Airport,US,United States,NAM,North America,10/6/2022,CSN,Cassie Echelle,On Time,Business,On Time
+885,FqvaIS,Fonz,Bonafant,Male,75,Poland,Cincinnati Municipal Airport Lunken Field,US,United States,NAM,North America,3/16/2022,LUK,Fonz Bonafant,On Time,Business,On Time
+886,1SynDR,Tomasine,Diehn,Female,51,China,Masalembo Airport,ID,Indonesia,AS,Asia,6/16/2022,MSI,Tomasine Diehn,Delayed,Business,On Time
+887,UPOYUF,Sawyere,Danis,Male,26,South Africa,Bartica A Airport,GY,Guyana,SAM,South America,6/21/2022,GFO,Sawyere Danis,Cancelled,Business,On Time
+888,y69fwq,Ellery,Walthew,Male,66,France,Cartierville Airport,CA,Canada,NAM,North America,8/15/2022,YCV,Ellery Walthew,Cancelled,Business,On Time
+889,SOOBwa,Hirsch,Flook,Male,89,Indonesia,Portland International Airport,US,United States,NAM,North America,6/30/2022,PDX,Hirsch Flook,On Time,Business,On Time
+890,cnm2hX,Katti,Gotts,Female,51,Ukraine,Estevan Airport,CA,Canada,NAM,North America,1/17/2022,YEN,Katti Gotts,On Time,Business,On Time
+891,tjt1eg,Henry,Goodluck,Male,35,Ethiopia,Kamusi Airport,PG,Papua New Guinea,OC,Oceania,5/4/2022,KUY,Henry Goodluck,Cancelled,Business,On Time
+892,z37vM5,Ettore,Housiaux,Male,20,Mongolia,Zweibrücken Airport,DE,Germany,EU,Europe,1/5/2022,ZQW,Ettore Housiaux,Delayed,Business,On Time
+893,OhqVot,Chaim,Carvill,Male,19,Philippines,Bismarck Municipal Airport,US,United States,NAM,North America,5/12/2022,BIS,Chaim Carvill,Delayed,Business,On Time
+894,TmNqRp,Ulric,Suffield,Male,85,Greece,Iffley Airport,AU,Australia,OC,Oceania,4/4/2022,IFF,Ulric Suffield,On Time,Business,On Time
+895,AOokW1,Jamill,Wadhams,Male,57,Indonesia,Mejit Atoll Airport,MH,Marshall Islands,OC,Oceania,1/13/2022,MJB,Jamill Wadhams,Delayed,Business,On Time
+896,lADxOm,Brandais,Maccaig,Female,37,Indonesia,Sodankyla Airport,FI,Finland,EU,Europe,3/27/2022,SOT,Brandais Maccaig,On Time,Business,On Time
+897,BuaZDb,Jessamyn,Dulin,Female,12,China,Hudiksvall Airport,SE,Sweden,EU,Europe,10/16/2022,HUV,Jessamyn Dulin,Delayed,Business,On Time
+898,0EVIhv,Lief,Messingham,Male,82,Ukraine,Great Harbour Cay Airport,BS,Bahamas,NAM,North America,11/21/2022,GHC,Lief Messingham,On Time,Business,On Time
+899,jAunaR,Nicol,Levane,Male,47,Norway,Stanthorpe Airport,AU,Australia,OC,Oceania,9/24/2022,SNH,Nicol Levane,Delayed,Business,On Time
+900,sw7Auq,Ebba,Thursby,Female,90,Argentina,Tippi Airport,ET,Ethiopia,AF,Africa,6/23/2022,TIE,Ebba Thursby,Delayed,Business,On Time
+901,ZUgdBI,Erl,Engeham,Male,70,Brazil,Ruston Regional Airport,US,United States,NAM,North America,4/5/2022,RSN,Erl Engeham,Delayed,Business,On Time
+902,TVhX7L,Roma,Lux,Male,56,Tanzania,Port Williams Seaplane Base,US,United States,NAM,North America,5/17/2022,KPR,Roma Lux,Cancelled,Business,On Time
+903,GmaPJu,Ebony,Perfitt,Female,16,Japan,Grajaú Airport,BR,Brazil,SAM,South America,4/15/2022,0,Ebony Perfitt,Delayed,Business,On Time
+904,87xwXL,Minda,Skurray,Female,56,Norway,Sharana Airstrip,AF,Afghanistan,AS,Asia,4/6/2022,OAS,Minda Skurray,Cancelled,Business,On Time
+905,WvxlHQ,Wynny,Foystone,Female,30,Russia,RAF Benson,GB,United Kingdom,EU,Europe,1/26/2022,BEX,Wynny Foystone,Delayed,Business,On Time
+906,SQMMmz,Orville,Karolowski,Male,64,Argentina,Nadzab Airport,PG,Papua New Guinea,OC,Oceania,11/29/2022,LAE,Orville Karolowski,Delayed,Business,On Time
+907,2ROpnA,Jordon,Sallowaye,Male,43,Sri Lanka,Aneityum Airport,VU,Vanuatu,OC,Oceania,9/30/2022,AUY,Jordon Sallowaye,Cancelled,Business,On Time
+908,GTEwgZ,Bartolemo,McGowran,Male,29,Indonesia,John H Batten Airport,US,United States,NAM,North America,8/29/2022,RAC,Bartolemo McGowran,Cancelled,Business,On Time
+909,8fXFOv,Haze,Shapiro,Male,12,Philippines,Henderson Field,UM,United States Minor Outlying Islands,OC,Oceania,2/6/2022,MDY,Haze Shapiro,Cancelled,Business,On Time
+910,CKY3LG,Damaris,Lavens,Female,73,Portugal,Alfredo Vásquez Cobo International Airport,CO,Colombia,SAM,South America,7/12/2022,LET,Damaris Lavens,On Time,Business,On Time
+911,RpGuw1,Yevette,Coare,Female,74,Madagascar,Massawa International Airport,ER,Eritrea,AF,Africa,8/23/2022,MSW,Yevette Coare,On Time,Business,On Time
+912,H98JY9,Godfry,Russell,Male,59,Indonesia,Beira Airport,MZ,Mozambique,AF,Africa,9/19/2022,BEW,Godfry Russell,Cancelled,Business,On Time
+913,qJsplM,Branden,Froom,Male,79,China,Kon Airport,TL,Timor-Leste,AS,Asia,6/10/2022,KCI,Branden Froom,Delayed,Business,On Time
+914,iZGWRN,Hildegaard,Grimsdike,Female,46,Russia,Biaugunu Airport,FJ,Fiji,OC,Oceania,3/14/2022,AQS,Hildegaard Grimsdike,Delayed,Business,On Time
+915,lFUwoO,Neall,Beccero,Male,51,Greece,Wrotham Park Airport,AU,Australia,OC,Oceania,2/24/2022,WPK,Neall Beccero,Cancelled,Business,On Time
+916,qhReUl,Harriett,Nore,Female,53,Japan,Harriet Alexander Field,US,United States,NAM,North America,12/17/2022,SLT,Harriett Nore,Delayed,Business,On Time
+917,cLidBB,Winny,Delgadillo,Male,24,Peru,Ubari Airport,LY,Libya,AF,Africa,5/25/2022,QUB,Winny Delgadillo,Cancelled,Business,On Time
+918,aqptBF,Hasheem,Mabee,Male,90,Indonesia,CFB Cold Lake,CA,Canada,NAM,North America,4/28/2022,YOD,Hasheem Mabee,On Time,Business,On Time
+919,RIc3Cc,Germana,McAllan,Female,70,Ecuador,Tibú Airport,CO,Colombia,SAM,South America,9/7/2022,TIB,Germana McAllan,Cancelled,Business,On Time
+920,doAYCq,Reuven,Kilpin,Male,30,China,Chachoán Airport,EC,Ecuador,SAM,South America,11/6/2022,ATF,Reuven Kilpin,Cancelled,Business,On Time
+921,YSBsxJ,Leann,Pyrke,Female,34,Namibia,EMBRAER - Unidade Gavião Peixoto Airport,BR,Brazil,SAM,South America,7/10/2022,0,Leann Pyrke,Cancelled,Business,On Time
+922,1ENOOh,Rossy,Frewer,Male,17,Ukraine,Manitoulin East Municipal Airport,CA,Canada,NAM,North America,3/4/2022,YEM,Rossy Frewer,Delayed,Business,On Time
+923,KMY9ZT,Ernesto,Fort,Male,46,Philippines,Syukuran Aminuddin Amir Airport,ID,Indonesia,AS,Asia,9/6/2022,LUW,Ernesto Fort,On Time,Business,On Time
+924,zYXKEs,Chloris,Frankiewicz,Female,56,Argentina,"Châteauroux-Déols ""Marcel Dassault"" Airport",FR,France,EU,Europe,1/13/2022,CHR,Chloris Frankiewicz,On Time,Business,On Time
+925,uMHDmC,Leonore,Ruvel,Female,14,South Africa,Smara Airport,EH,Western Sahara,AF,Africa,12/19/2022,SMW,Leonore Ruvel,Delayed,Business,On Time
+926,wGyb0B,Quintus,Curnok,Male,90,Indonesia,Busselton Regional Airport,AU,Australia,OC,Oceania,11/20/2022,BQB,Quintus Curnok,On Time,Business,On Time
+927,wrrGsq,Alva,Sellen,Male,51,Indonesia,Namsos Høknesøra Airport,NO,Norway,EU,Europe,4/1/2022,OSY,Alva Sellen,Delayed,Business,On Time
+928,3i0lfs,Jorey,Winslett,Female,73,Malaysia,Michigan City Municipal Airport,US,United States,NAM,North America,5/11/2022,MGC,Jorey Winslett,On Time,Business,On Time
+929,6lAWZM,Lenka,Dunbar,Female,11,China,Lord Howe Island Airport,AU,Australia,OC,Oceania,2/19/2022,LDH,Lenka Dunbar,Delayed,Business,On Time
+930,LMErLs,Benton,Sinott,Male,66,Guatemala,Dedougou Airport,BF,Burkina Faso,AF,Africa,11/4/2022,DGU,Benton Sinott,On Time,Business,On Time
+931,A9753n,Selig,Mathwen,Male,85,Belarus,Melbourne Essendon Airport,AU,Australia,OC,Oceania,11/8/2022,MEB,Selig Mathwen,On Time,Business,On Time
+932,XS96Qs,Rosemarie,Burleigh,Female,9,Poland,Glasgow Municipal Airport,US,United States,NAM,North America,5/5/2022,GLW,Rosemarie Burleigh,On Time,Business,On Time
+933,M2lkMI,Bel,Muncer,Female,12,Indonesia,Manitouwadge Airport,CA,Canada,NAM,North America,8/9/2022,YMG,Bel Muncer,On Time,Business,On Time
+934,uVKg9U,Rock,Champkins,Male,15,Colombia,Chinggis Khaan International Airport,MN,Mongolia,AS,Asia,10/17/2022,ULN,Rock Champkins,Delayed,Business,On Time
+935,FRMBOa,Lothario,Ettles,Male,16,Estonia,Ceres Airport,BR,Brazil,SAM,South America,11/22/2022,0,Lothario Ettles,On Time,Business,On Time
+936,MMxtvA,Lazarus,Brimley,Male,70,Myanmar,Greater Kankakee Airport,US,United States,NAM,North America,1/17/2022,IKK,Lazarus Brimley,On Time,Business,On Time
+937,ejdU1j,Vinny,Ipwell,Male,44,Kazakhstan,Kerema Airport,PG,Papua New Guinea,OC,Oceania,12/1/2022,KMA,Vinny Ipwell,On Time,Business,On Time
+938,Ir6PtC,Britta,Wavish,Female,42,Nicaragua,Tofino Harbour Seaplane Base,CA,Canada,NAM,North America,4/30/2022,YTP,Britta Wavish,Cancelled,Business,On Time
+939,lnNS9f,Andris,Overstone,Male,49,Philippines,Cincinnati Northern Kentucky International Airport,US,United States,NAM,North America,6/18/2022,CVG,Andris Overstone,On Time,Business,On Time
+940,Cm3s9A,Abagail,Patman,Female,42,Indonesia,Læsø Airport,DK,Denmark,EU,Europe,12/15/2022,BYR,Abagail Patman,On Time,Business,On Time
+941,L3P8Qb,Nancy,Mountfort,Female,79,Serbia,Sedalia Memorial Airport,US,United States,NAM,North America,4/28/2022,DMO,Nancy Mountfort,On Time,Business,On Time
+942,avEBse,Josselyn,Lomb,Female,85,China,Rajiv Gandhi International Airport,IN,India,AS,Asia,7/11/2022,HYD,Josselyn Lomb,Cancelled,Business,On Time
+943,dXS74l,Joell,Winchurch,Female,17,China,Thumrait Air Base,OM,Oman,AS,Asia,1/3/2022,TTH,Joell Winchurch,Cancelled,Business,On Time
+944,gCLNCJ,Salvador,Labbati,Male,25,China,Zhongwei Shapotou Airport,CN,China,AS,Asia,5/12/2022,ZHY,Salvador Labbati,Cancelled,Business,On Time
+945,yg0qLt,Waylen,Mushett,Male,68,Nigeria,Muskrat Dam Airport,CA,Canada,NAM,North America,10/9/2022,MSA,Waylen Mushett,Delayed,Business,On Time
+946,EwxV61,Langsdon,Lowne,Male,64,Thailand,Sissano Airport,PG,Papua New Guinea,OC,Oceania,12/22/2022,SIZ,Langsdon Lowne,On Time,Business,On Time
+947,lUubeP,Randee,Hutchin,Female,23,Indonesia,Sri Guru Ram Dass Jee International Airport,IN,India,AS,Asia,12/15/2022,ATQ,Randee Hutchin,Cancelled,Business,On Time
+948,0E9geT,Ludovika,Oultram,Female,71,United States,Osmany International Airport,BD,Bangladesh,AS,Asia,12/9/2022,ZYL,Ludovika Oultram,Delayed,Business,On Time
+949,vcbujP,Wat,Giorgio,Male,11,Argentina,Moree Airport,AU,Australia,OC,Oceania,4/17/2022,MRZ,Wat Giorgio,On Time,Business,On Time
+950,HBY83g,Henry,Diable,Male,20,Georgia,Yotvata Airfield,IL,Israel,AS,Asia,5/22/2022,YOT,Henry Diable,On Time,Business,On Time
+951,sX3XZb,Eric,Goretti,Male,4,France,Taisha Airport,EC,Ecuador,SAM,South America,12/21/2022,TSC,Eric Goretti,On Time,Business,On Time
+952,9NsGzr,Tome,Bohills,Male,6,Colombia,Reims-Champagne (BA 112) Air Base,FR,France,EU,Europe,5/13/2022,RHE,Tome Bohills,On Time,Business,On Time
+953,tT1nLS,Garrik,Ricoald,Male,76,Poland,Aswan International Airport,EG,Egypt,AF,Africa,12/27/2022,ASW,Garrik Ricoald,Delayed,Business,On Time
+954,awFWBf,Ardyce,Calendar,Female,10,Russia,Gage Airport,US,United States,NAM,North America,6/12/2022,GAG,Ardyce Calendar,Delayed,Business,On Time
+955,UeMbFT,Judie,Street,Female,52,Canada,Tikchik Lodge Seaplane Base,US,United States,NAM,North America,9/19/2022,KTH,Judie Street,On Time,Business,On Time
+956,SSXbxi,Marysa,Lynch,Female,28,Philippines,Brest Airport,BY,Belarus,EU,Europe,2/3/2022,BQT,Marysa Lynch,Delayed,Business,On Time
+957,3rtWHb,Matthias,Overill,Male,53,Indonesia,San Miguel Airport,PA,Panama,NAM,North America,3/24/2022,NMG,Matthias Overill,Cancelled,Business,On Time
+958,q2zKkk,Rey,Ginn,Female,59,Russia,Ponta do Ouro Airport,MZ,Mozambique,AF,Africa,8/25/2022,PDD,Rey Ginn,Cancelled,Business,On Time
+959,fJP8wW,Claresta,Hensmans,Female,3,United States,Perryville Airport,US,United States,NAM,North America,4/14/2022,KPV,Claresta Hensmans,On Time,Business,On Time
+960,inCyXC,Chrissie,Rathke,Male,17,Iran,Marmul Airport,OM,Oman,AS,Asia,2/11/2022,OMM,Chrissie Rathke,Delayed,Business,On Time
+961,8XFXET,Welsh,Joinson,Male,24,Portugal,Magnitogorsk International Airport,RU,Russian Federation,EU,Europe,7/14/2022,MQF,Welsh Joinson,On Time,Business,On Time
+962,QyNwAl,Tudor,Sawforde,Male,59,Brazil,Turkmenabat Airport,TM,Turkmenistan,AS,Asia,4/28/2022,CRZ,Tudor Sawforde,On Time,Business,On Time
+963,byv836,Theodore,Stratton,Male,32,Serbia,Holy Cross Airport,US,United States,NAM,North America,10/30/2022,HCR,Theodore Stratton,On Time,Business,On Time
+964,RaAfco,Faun,Dodshon,Female,45,Indonesia,Deauville-Saint-Gatien Airport,FR,France,EU,Europe,7/29/2022,DOL,Faun Dodshon,Cancelled,Business,On Time
+965,cjvyqP,Clio,Mergue,Female,65,Spain,Allen C Perkinson Blackstone Army Air Field,US,United States,NAM,North America,6/9/2022,BKT,Clio Mergue,Delayed,Business,On Time
+966,S6flsI,Eachelle,Eglese,Female,17,Guatemala,Campo Fontenelle Airport,BR,Brazil,SAM,South America,10/18/2022,QPS,Eachelle Eglese,Cancelled,Business,On Time
+967,tewM6s,Melvyn,Broxup,Male,86,China,Show Low Regional Airport,US,United States,NAM,North America,12/17/2022,SOW,Melvyn Broxup,Cancelled,Business,On Time
+968,Y24DAB,Carin,Selwood,Female,85,Czech Republic,Kuito Airport,AO,Angola,AF,Africa,11/13/2022,SVP,Carin Selwood,Cancelled,Business,On Time
+969,7jgOGW,Isa,Anthill,Female,84,Portugal,Juneau International Airport,US,United States,NAM,North America,11/14/2022,JNU,Isa Anthill,Cancelled,Business,On Time
+970,ZxCORF,Kat,Francescone,Female,8,Philippines,Glacier Creek Airport,US,United States,NAM,North America,10/17/2022,KGZ,Kat Francescone,On Time,Business,On Time
+971,E73qYY,Bertie,Gitthouse,Female,27,Poland,Minot International Airport,US,United States,NAM,North America,1/4/2022,MOT,Bertie Gitthouse,Cancelled,Business,On Time
+972,Zw2LTW,Evin,Lamers,Male,6,Afghanistan,El Alamein International Airport,EG,Egypt,AF,Africa,1/24/2022,DBB,Evin Lamers,Cancelled,Business,On Time
+973,kPjnwW,Berny,Ubee,Female,30,South Korea,Walgett Airport,AU,Australia,OC,Oceania,4/8/2022,WGE,Berny Ubee,Delayed,Business,On Time
+974,qdNPN3,Walsh,Currier,Male,4,New Zealand,Anthony Lagoon Airport,AU,Australia,OC,Oceania,5/18/2022,AYL,Walsh Currier,Delayed,Business,On Time
+975,XGj87S,Marve,Ranner,Male,37,Pakistan,Allah Valley Airport,PH,Philippines,AS,Asia,1/4/2022,AAV,Marve Ranner,On Time,Business,On Time
+976,huUAZq,Hansiain,Genike,Male,46,Canada,Limoges Airport,FR,France,EU,Europe,10/27/2022,LIG,Hansiain Genike,On Time,Business,On Time
+977,dZkhz9,Kariotta,Tersay,Female,59,Portugal,Ononge Airport,PG,Papua New Guinea,OC,Oceania,10/26/2022,ONB,Kariotta Tersay,Cancelled,Business,On Time
+978,TqN3QE,Vivie,Ameer-Beg,Female,67,Portugal,Dillant Hopkins Airport,US,United States,NAM,North America,9/25/2022,EEN,Vivie Ameer-Beg,Cancelled,Business,On Time
+979,y4T7Ja,Gerri,Dibbe,Female,65,China,El Dorado Airport,VE,"Venezuela, Bolivarian Republic of",SAM,South America,8/14/2022,EOR,Gerri Dibbe,On Time,Business,On Time
+980,GxhKuh,Damian,Garnsey,Male,43,Ukraine,Buka Airport,PG,Papua New Guinea,OC,Oceania,8/2/2022,BUA,Damian Garnsey,Cancelled,Business,On Time
+981,JfO6N9,Dick,Cattonnet,Male,89,Indonesia,Gaoua Airport,BF,Burkina Faso,AF,Africa,8/12/2022,XGA,Dick Cattonnet,Cancelled,Business,On Time
+982,PbU8S7,Evania,Freen,Female,5,Guam,Hugo Cantergiani Regional Airport,BR,Brazil,SAM,South America,6/7/2022,CXJ,Evania Freen,On Time,Business,On Time
+983,VCb18n,Bram,Thorneywork,Male,79,Netherlands,Prince Rupert Airport,CA,Canada,NAM,North America,9/11/2022,YPR,Bram Thorneywork,Cancelled,Business,On Time
+984,gJv4qe,Levy,Walrond,Male,48,Costa Rica,Trent Lott International Airport,US,United States,NAM,North America,12/24/2022,PGL,Levy Walrond,Delayed,Business,On Time
+985,um1bGI,Netti,Burtt,Female,47,Tanzania,Wewak International Airport,PG,Papua New Guinea,OC,Oceania,4/9/2022,WWK,Netti Burtt,On Time,Business,On Time
+986,uLwv9I,Caleb,Crumbleholme,Male,34,United States,L'Espérance Airport,MF,Saint Martin (French part),NAM,North America,8/22/2022,SFG,Caleb Crumbleholme,Cancelled,Business,On Time
+987,YtmAbd,Annnora,Raywood,Female,66,China,Santa Maria da Vitória Airport,BR,Brazil,SAM,South America,5/6/2022,0,Annnora Raywood,Delayed,Business,On Time
+988,NToDFZ,Farlay,Cast,Male,38,China,Sierra Maestra Airport,CU,Cuba,NAM,North America,6/10/2022,MZO,Farlay Cast,On Time,Business,On Time
+989,dOQhEL,Jaquith,Hudless,Female,50,Indonesia,Yeosu Airport,KR,"Korea, Republic of",AS,Asia,6/7/2022,RSU,Jaquith Hudless,Cancelled,Business,On Time
+990,XYxI94,Otha,Ainge,Female,59,Philippines,Mitchell Municipal Airport,US,United States,NAM,North America,5/2/2022,MHE,Otha Ainge,Delayed,Business,On Time
+991,zzTHM5,Rollo,Simnor,Male,64,Russia,Rupsi India Airport,IN,India,AS,Asia,6/7/2022,RUP,Rollo Simnor,Delayed,Business,On Time
+992,0h6j03,Meredith,Jaffra,Male,12,Mexico,Gray Army Air Field,US,United States,NAM,North America,1/4/2022,GRF,Meredith Jaffra,Cancelled,Business,On Time
+993,xWU5nL,Florenza,Trotton,Female,85,France,Yasser Arafat International Airport,PS,"Palestine, State of",AS,Asia,6/26/2022,GZA,Florenza Trotton,Cancelled,Business,On Time
+994,tgb4rm,Barney,Vasechkin,Male,48,Russia,Zabré Airport,BF,Burkina Faso,AF,Africa,3/11/2022,XZA,Barney Vasechkin,On Time,Business,On Time
+995,uce7MV,Maude,Paternoster,Female,70,Indonesia,Zagreb Airport,HR,Croatia,EU,Europe,3/26/2022,ZAG,Maude Paternoster,Cancelled,Business,On Time
+996,WbEQUN,Mario,Maseyk,Male,79,Bangladesh,Ouzinkie Airport,US,United States,NAM,North America,2/4/2022,KOZ,Mario Maseyk,On Time,Business,On Time
+997,cpGpVH,Anastassia,Slaney,Female,25,China,Jefferson City Memorial Airport,US,United States,NAM,North America,10/9/2022,JEF,Anastassia Slaney,On Time,Business,On Time
+998,pRmHXi,Gallagher,McFarlan,Male,70,Russia,Castres-Mazamet Airport,FR,France,EU,Europe,7/11/2022,DCM,Gallagher McFarlan,Cancelled,Business,On Time
+999,a4WDUS,Drew,Mingard,Male,56,Philippines,Åre Östersund Airport,SE,Sweden,EU,Europe,10/2/2022,OSD,Drew Mingard,Cancelled,Business,On Time

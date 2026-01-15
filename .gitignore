@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+# Airflow
+airflow/logs/
+airflow/plugins/__pycache__/
+# Snowflake
+*.pem
+*.key
+# OS
+.DS_Store

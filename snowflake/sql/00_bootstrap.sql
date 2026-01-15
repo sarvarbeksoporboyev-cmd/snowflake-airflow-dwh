@@ -1,0 +1,44 @@
+-- ============================================================
+-- 00_bootstrap.sql
+-- One-time environment setup
+-- ============================================================
+
+-- Recommended role: ACCOUNTADMIN (or a role with CREATE DATABASE/SCHEMA privileges)
+
+CREATE DATABASE IF NOT EXISTS AIRLINE_DWH;
+ALTER DATABASE AIRLINE_DWH SET DATA_RETENTION_TIME_IN_DAYS = 1;
+
+USE DATABASE AIRLINE_DWH;
+
+CREATE SCHEMA IF NOT EXISTS LANDING;
+CREATE SCHEMA IF NOT EXISTS STAGING;
+CREATE SCHEMA IF NOT EXISTS DWH;
+CREATE SCHEMA IF NOT EXISTS UTIL;
+CREATE SCHEMA IF NOT EXISTS SECURITY;
+
+-- File format for the CSV
+CREATE OR REPLACE FILE FORMAT LANDING.FF_AIRLINE_CSV
+  TYPE = CSV
+  FIELD_DELIMITER = ','
+  SKIP_HEADER = 1
+  FIELD_OPTIONALLY_ENCLOSED_BY = '"'
+  TRIM_SPACE = TRUE
+  NULL_IF = ('', 'NULL', 'null');
+
+-- Internal stage (you will PUT the file here from Airflow)
+CREATE OR REPLACE STAGE LANDING.AIRLINE_INT_STAGE
+  FILE_FORMAT = LANDING.FF_AIRLINE_CSV;
+
+-- Optional: create demo roles for Row Level Security
+-- (If you don't have permission, skip and use ACCOUNTADMIN/SYSADMIN.)
+CREATE ROLE IF NOT EXISTS ROLE_US_ANALYST;
+CREATE ROLE IF NOT EXISTS ROLE_CA_ANALYST;
+
+-- Grant basic usage (adjust to your org policy)
+GRANT USAGE ON DATABASE AIRLINE_DWH TO ROLE ROLE_US_ANALYST;
+GRANT USAGE ON DATABASE AIRLINE_DWH TO ROLE ROLE_CA_ANALYST;
+
+GRANT USAGE ON SCHEMA AIRLINE_DWH.DWH TO ROLE ROLE_US_ANALYST;
+GRANT USAGE ON SCHEMA AIRLINE_DWH.DWH TO ROLE ROLE_CA_ANALYST;
+
+-- You will later grant SELECT on the secure view (not on base fact table).
